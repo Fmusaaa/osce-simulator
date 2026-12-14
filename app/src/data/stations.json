@@ -1,0 +1,4487 @@
+{
+ "versi": 1,
+ "modul": [
+  {
+   "id": "3.1",
+   "nama": "Modul 3.1",
+   "judul": "Mekanisme Penyakit Infeksi dan Dasar Penatalaksanaannya"
+  },
+  {
+   "id": "3.2",
+   "nama": "Modul 3.2",
+   "judul": "Mekanisme Penyakit Non Infeksi dan Dasar Penatalaksanaannya"
+  },
+  {
+   "id": "3.3",
+   "nama": "Modul 3.3",
+   "judul": "Keterampilan klinik neurologi dan psikiatri"
+  }
+ ],
+ "stations": [
+  {
+   "id": "3.1-1",
+   "modul": "3.1",
+   "no": 1,
+   "nama": "Anamnesis penyakit infeksi",
+   "tipe": "anamnesis",
+   "deskripsi": "Menggali riwayat penyakit infeksi secara sistematis (fundamental four, sacred seven).",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 30",
+   "catatanSumber": "Butir 13, 15, 17, 18 tersusun ulang dari teks PDF yang tertumpuk coretan; cocokkan urutannya dengan buku cetak.",
+   "instruksi": "Seorang laki-laki datang ke puskesmas dengan keluhan demam. Lakukan anamnesis penyakit infeksi secara lengkap, lalu sampaikan resume anamnesis.",
+   "pasien": "Tn. Andi, 28 tahun, karyawan swasta, tinggal di Semarang.",
+   "fakta": [
+    "Keluhan utama: demam sejak 4 hari, terus-menerus",
+    "Nyeri kepala, mual, muntah, nafsu makan menurun",
+    "Hari ini mimisan dari kedua hidung",
+    "Tidak ada riwayat sakit sebelumnya",
+    "Tidak ada anggota keluarga dengan keluhan sama",
+    "Tidak ada riwayat alergi",
+    "Hal yang tidak tertulis di buku (kejang, diare, batuk, perjalanan, tetangga sakit, pengobatan) — jawab netral: tidak ada / belum minum obat selain parasetamol warung (detail latihan)"
+   ],
+   "temuan": [
+    "Compos mentis; TD 110/70 mmHg; suhu 38°C; nadi 100x/menit; RR 20x/menit",
+    "Lab: Hb 14,9 g/dL; leukosit 4.700/mm³; trombosit 95.000/mm³; hematokrit 41,2%"
+   ],
+   "kasusSumber": "buku",
+   "kasusCatatan": "Diadaptasi dari Skenario 1 Buku Panduan 3.1 (demam tinggi).",
+   "checklist": [
+    {
+     "id": "3.1-1-c1",
+     "t": "Mengucapkan salam kepada pasien dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c2",
+     "t": "Menjelaskan kepada pasien tujuan anamnesis",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c3",
+     "t": "Menanyakan identitas pasien: nama, umur, alamat, dan pekerjaan",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c4",
+     "t": "Menanyakan keluhan utama datang ke dokter",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c5",
+     "t": "Menanyakan sejak kapan timbul keluhan",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c6",
+     "t": "Menanyakan sifat keluhan (terus-menerus, hilang timbul)",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c7",
+     "t": "Apakah disertai gejala demam, menggigil, nyeri kepala",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c8",
+     "t": "Apabila terdapat demam, apakah disertai kejang? Jika terdapat kejang, lama kejang, kapan terjadi dan apakah kejang pernah terjadi sebelumnya?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c9",
+     "t": "Menanyakan apakah ada keluhan atau gejala klinis yang memiliki hubungan dengan organ tubuh tertentu",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c10",
+     "t": "Apakah disertai mencret? Jika ya, frekuensi defekasi sehari, konsistensi tinja, warna, apakah disertai lendir/darah?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c11",
+     "t": "Apakah terdapat nyeri? Apakah disertai mual, muntah? Berapa kali frekuensi muntah?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c12",
+     "t": "Apakah disertai batuk, sesak napas?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c13",
+     "t": "Apakah terdapat manifestasi perdarahan (mimisan, petekie, hematemesis, melena)?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c14",
+     "t": "Menanyakan riwayat penyakit dahulu",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c15",
+     "t": "Menanyakan riwayat penyakit yang sama dalam keluarga atau lingkungan sekitar tempat tinggal",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c16",
+     "t": "Menanyakan riwayat imunisasi (terutama pasien anak)",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c17",
+     "t": "Menanyakan riwayat bepergian atau pernah tinggal di daerah endemik penyakit tertentu",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c18",
+     "t": "Menanyakan riwayat kontak dengan penderita penyakit dengan keluhan yang sama, riwayat kontak dengan hewan, terutama golongan avian (unggas)",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c19",
+     "t": "Menanyakan keadaan lingkungan tempat tinggal penderita",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c20",
+     "t": "Menanyakan riwayat pengobatan yang pernah diterima",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c21",
+     "t": "Menyampaikan hasil resume anamnesis",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-1-c22",
+     "t": "Mengucapkan salam dan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak menanyakan keluhan utama",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-2",
+   "modul": "3.1",
+   "no": 2,
+   "nama": "Komunikasi pengumpulan sampel urin dan feses",
+   "tipe": "komunikasi",
+   "deskripsi": "Edukasi pasien agar mengumpulkan sampel urin (midstream clean-catch) dan feses dengan benar.",
+   "kesulitan": "Mudah",
+   "durasi": 7,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 35",
+   "catatanSumber": "Butir 4–6 tertumpuk di PDF; isi butir benar, urutan 4–6 perlu dicek di buku cetak.",
+   "instruksi": "Dokter meminta pemeriksaan urin rutin dan feses lengkap. Edukasi pasien cara mengumpulkan sampel urin dan feses dengan benar.",
+   "pasien": "Ny. Rina, 32 tahun, ibu rumah tangga.",
+   "fakta": [
+    "Diminta periksa urin dan feses karena nyeri saat BAK dan diare 2 hari",
+    "Belum pernah mengumpulkan sampel sendiri",
+    "Bingung urin yang ditampung yang mana"
+   ],
+   "temuan": [],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-2-c1",
+     "t": "Mengucapkan salam kepada pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c2",
+     "t": "Memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c3",
+     "t": "Menjelaskan kepada pasien tentang tujuan edukasi pengumpulan sampel",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c4",
+     "t": "Menjelaskan prosedur pengumpulan sampel urin/feses dan penyerahan kembali ke laboratorium",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c5",
+     "t": "Memberikan wadah pengumpul urine/feses",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c6",
+     "t": "Memberikan kesempatan pasien untuk menanyakan hal yang belum dipahami",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-2-c7",
+     "t": "Mengucapkan salam, terima kasih dan mempersilakan menuju kamar kecil",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memberi kesempatan pasien bertanya",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-3",
+   "modul": "3.1",
+   "no": 3,
+   "nama": "Pemeriksaan kelenjar getah bening",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Inspeksi dan palpasi KGB leher, aksila, dan epitrochlear.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 37",
+   "catatanSumber": null,
+   "instruksi": "Pasien dengan keluhan benjolan di leher. Lakukan pemeriksaan KGB leher, aksila dan epitrochlear, lalu sampaikan hasilnya.",
+   "pasien": "Tn. Budi, 24 tahun, mahasiswa.",
+   "fakta": [
+    "Benjolan di leher kanan sejak 2 minggu",
+    "Agak nyeri, sempat demam ringan dan sakit tenggorokan"
+   ],
+   "temuan": [
+    "KGB leher: inspeksi tampak benjolan kecil submandibula kanan",
+    "Palpasi KGB submandibula kanan: 1 buah, ±1 cm, kenyal, mobile, nyeri tekan (+)",
+    "KGB aksila kanan-kiri: tidak teraba pembesaran",
+    "KGB epitrochlear kanan-kiri: tidak teraba pembesaran"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-3-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c2",
+     "t": "Menginformasikan kepada pasien tentang indikasi dan tujuan pemeriksaan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c3",
+     "t": "Melakukan cuci tangan sesuai prosedur hand hygiene",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c4",
+     "t": "Meminta pasien untuk bersedia mengikuti instruksi pemeriksa",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c5",
+     "t": "Berdiri di hadapan pasien, posisi pasien duduk",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c6",
+     "t": "Meminta pasien untuk membuka pakaian sesuai keperluan (leher dan aksila saat pemeriksaan pada daerah tersebut akan dilakukan)",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c7",
+     "t": "Menjelaskan daerah-daerah predileksi KGB (berbagai daerah di leher, aksila, epitrochlear dan inguinal)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c8",
+     "t": "Melakukan inspeksi KGB leher. Apakah terdapat massa atau pembengkakan?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c9",
+     "t": "Menyampaikan hasil inspeksi KGB leher",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c10",
+     "t": "Melakukan palpasi pada seluruh daerah predileksi KGB leher. Nilai jumlah, ukuran, konsistensi, mobilitas, dan nyeri tekan bila terdapat pembesaran",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c11",
+     "t": "Menyampaikan hasil pemeriksaan palpasi KGB leher",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c12",
+     "t": "Melakukan inspeksi KGB aksila (kanan dan kiri). Apakah terdapat massa atau pembengkakan?",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c13",
+     "t": "Menyampaikan hasil inspeksi KGB aksila",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c14",
+     "t": "Melakukan palpasi KGB aksila (kanan dan kiri). Nilai jumlah, ukuran, konsistensi, mobilitas, dan nyeri tekan bila terdapat pembesaran",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c15",
+     "t": "Menyampaikan hasil palpasi KGB aksila",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c16",
+     "t": "Melakukan palpasi KGB epitrochlear (kanan dan kiri). Nilai jumlah, ukuran, konsistensi, mobilitas, dan nyeri tekan bila terdapat pembesaran",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-3-c17",
+     "t": "Menyampaikan hasil palpasi KGB epitrochlear",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-4",
+   "modul": "3.1",
+   "no": 4,
+   "nama": "Tes Rumple-Leede",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Uji pembendungan untuk menilai ketahanan kapiler dan fungsi trombosit.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 40",
+   "catatanSumber": "Di bagian teori buku ini tertulis tekanan dipertahankan 10 menit, sedangkan daftar tiliknya 5 menit. Ikuti yang diminta instruktur.",
+   "instruksi": "Pasien dengan demam hari ke-4. Lakukan tes Rumple-Leede, interpretasikan dan sampaikan hasilnya.",
+   "pasien": "Nn. Sari, 20 tahun, mahasiswi.",
+   "fakta": [
+    "Demam 4 hari",
+    "Tidak ada bintik merah sebelumnya"
+   ],
+   "temuan": [
+    "TD 110/70 mmHg",
+    "Setelah pembendungan: petekie 24 buah di lingkaran diameter 5 cm volar lengan bawah"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-4-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c2",
+     "t": "Menginformasikan kepada pasien tentang indikasi dan tujuan pemeriksaan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c3",
+     "t": "Melakukan persiapan alat dengan benar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c4",
+     "t": "Memasang manset sfigmomanometer di lengan atas dengan benar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c5",
+     "t": "Mengukur tekanan darah (TD) sistolik dan diastolik pasien",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c6",
+     "t": "Memompa sfigmomanometer hingga tekanan setengah dari jumlah TD sistolik dan diastolik",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c7",
+     "t": "Mempertahankan tekanan tersebut selama 5 menit",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c8",
+     "t": "Melepaskan manset sfigmomanometer dan menunggu sampai tanda stasis darah lenyap",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c9",
+     "t": "Membuat lingkaran imajiner sekitar 2 inci (5 cm) pada daerah paling banyak terdapat bintik petekie, di lengan yang telah dibendung",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c10",
+     "t": "Mampu menginterpretasikan hasil tes RL; dinyatakan RL (+) bila bintik petekie > 20",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-4-c11",
+     "t": "Menyampaikan hasil pemeriksaan kepada pasien",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-5",
+   "modul": "3.1",
+   "no": 5,
+   "nama": "Pengambilan darah vena",
+   "tipe": "prosedur",
+   "deskripsi": "Venipunktur v. mediana cubiti dengan spuit, termasuk penanganan sampel.",
+   "kesulitan": "Sulit",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 42",
+   "catatanSumber": "Sudut tusukan di PDF terbaca \"150 – 300\", dibaca sebagai 15–30°.",
+   "instruksi": "Dokter meminta pemeriksaan darah lengkap. Lakukan pengambilan darah vena (pada manekin). Jelaskan setiap langkah yang Anda lakukan.",
+   "pasien": "Tn. Hadi, 40 tahun.",
+   "fakta": [
+    "Takut jarum tapi bersedia",
+    "Tidak ada riwayat gangguan pembekuan darah",
+    "Tidak sedang minum pengencer darah"
+   ],
+   "temuan": [
+    "V. mediana cubiti kanan teraba jelas setelah torniket",
+    "Darah teraspirasi lancar"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-5-c1",
+     "t": "Menyapa pasien, mempersilakan pasien untuk duduk",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c2",
+     "t": "Menjelaskan tindakan yang akan dilakukan dan meminta persetujuan pasien",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c3",
+     "t": "Mengenakan sarung tangan dengan benar",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c4",
+     "t": "Menyiapkan kontainer sampel sesuai kebutuhan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c5",
+     "t": "Memberi identitas sampel pada kontainer sampel dengan jelas",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c6",
+     "t": "Memilih lokasi pungsi dengan benar dan sesuai kondisi pasien",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c7",
+     "t": "Melakukan pemasangan torniket dengan benar (lokasi, kekencangan, lama)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c8",
+     "t": "Melakukan desinfeksi lokasi pungsi dengan benar",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c9",
+     "t": "Melakukan pungsi vena dengan benar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c10",
+     "t": "Mengeluarkan udara dari dalam spuit",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c11",
+     "t": "Spuit dipegang dengan tangan kanan, bevel jarum menghadap ke atas",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c12",
+     "t": "Jarum ditusukkan dengan sudut 15–30°",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c13",
+     "t": "Darah diaspirasi perlahan-lahan dengan tangan kanan menarik plunger spuit, tangan kiri memfiksasi jarum supaya tidak bergerak",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c14",
+     "t": "Setelah darah tampak teraspirasi, segera melepaskan torniket",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c15",
+     "t": "Setelah darah teraspirasi sesuai kebutuhan, letakkan kapas kering pada tempat pungsi, jarum ditarik perlahan lurus, pasien diminta menekan lokasi pungsi dengan kapas selama beberapa menit",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c16",
+     "t": "Melepas jarum dari spuit dengan benar dan aman",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c17",
+     "t": "Mengalirkan darah perlahan melalui dinding tabung; spuit bekas dibuang ke tempat sampah infeksius",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c18",
+     "t": "Segera menghomogenkan tabung kontainer berantikoagulan dengan cara membalik tabung beberapa kali (tidak mengocok)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c19",
+     "t": "Melakukan kontrol perdarahan sampai perdarahan benar-benar berhenti",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c20",
+     "t": "Menutup luka dengan kapas baru, kemudian memasang plester",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-5-c21",
+     "t": "Mengucapkan salam dan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    },
+    {
+     "t": "Recapping jarum atau membuang jarum tidak aman",
+     "src": "usulan"
+    },
+    {
+     "t": "Spesimen tanpa identitas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-6",
+   "modul": "3.1",
+   "no": 6,
+   "nama": "Pengumpulan dan pengiriman sputum",
+   "tipe": "prosedur",
+   "deskripsi": "Persiapan pasien, pengumpulan sputum SPS, dan pengiriman spesimen.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 45",
+   "catatanSumber": null,
+   "instruksi": "Pasien suspek TB paru diminta pemeriksaan sputum. Siapkan pot, edukasi, kumpulkan, dan kemas sputum untuk dikirim.",
+   "pasien": "Tn. Joko, 45 tahun, buruh.",
+   "fakta": [
+    "Batuk berdahak lebih dari 2 minggu",
+    "Berkeringat malam",
+    "Merokok",
+    "Memakai gigi palsu"
+   ],
+   "temuan": [
+    "Sputum pertama tampak kental kuning kehijauan ±4 ml"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-6-c1",
+     "t": "Mencuci kedua tangan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c2",
+     "t": "Menyiapkan 3 buah pot sputum yang ideal dan memberi label identitas pasien yang jelas (nama, jenis kelamin, umur) pada dinding pot, bukan pada tutupnya",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c3",
+     "t": "Menyapa pasien dengan ramah dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c4",
+     "t": "Mempersilakan pasien untuk duduk",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c5",
+     "t": "Memberikan informasi kepada pasien tentang tindakan yang akan dilakukan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c6",
+     "t": "Menjelaskan bahwa sputum akan diambil sebanyak 3 kali (SPS), sesuai jumlah pot yang disiapkan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c7",
+     "t": "Menjelaskan kepada pasien untuk tidak makan, minum atau merokok sebelum sputum pagi (P) dibatukkan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c8",
+     "t": "Menjelaskan kemungkinan hasil yang akan diperoleh",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c9",
+     "t": "Memakai handscoen dan masker",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c10",
+     "t": "Meminta pasien membatukkan sputum di ruang terbuka dengan sinar matahari langsung atau ruangan berventilasi baik, jauh dari orang sekitar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c11",
+     "t": "Memberi petunjuk: berkumur dengan air (tidak ditelan), melepas gigi palsu, tarik napas dalam 2–3 kali, buka pot dan dekatkan ke mulut, batuk dalam dari dada, ulangi hingga sputum berkualitas baik 3–5 ml, tutup rapat pot dan masukkan ke kantong plastik; bila sulit dikeluarkan lakukan olahraga ringan lalu tarik napas dalam dan tahan sebelum batuk",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c12",
+     "t": "Apabila spesimen jelek, pemeriksaan tetap dilakukan dengan mengambil bagian paling mukopurulen (kental kuning kehijauan) dan memberi catatan \"spesimen tidak memenuhi syarat/air liur\"",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c13",
+     "t": "Mengulang pengumpulan sputum apabila spesimen jelas air liur",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c14",
+     "t": "Mengingatkan pasien untuk mengumpulkan sputum ke-2 setelah bangun pagi keesokan hari dan datang lagi membawa sputum",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c15",
+     "t": "Meminta pasien minum air putih secukupnya pada malam hari sebelum tidur; jika dahak sulit dikeluarkan, pasien diminta menelan 1 tablet gliseril guaiakolat 200 mg malam hari sebelum tidur",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c16",
+     "t": "Memastikan pot sputum sudah memiliki label nama",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c17",
+     "t": "Memastikan sputum segera dikirim setelah pengumpulan (sebaiknya tidak lebih dari 24 jam); selama pengiriman disimpan dalam cool box",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c18",
+     "t": "Memberi parafilm (selotip) pada pinggir tutup pot untuk mencegah cairan dahak keluar dari celah tutup ulir",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c19",
+     "t": "Memasukkan ke dalam plastik (kotak)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c20",
+     "t": "Memasukkan ke dalam cool box berisi ice gel atau es batu, spesimen tegak tidak terbalik, lalu menutup cool box",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-6-c21",
+     "t": "Melepaskan sarung tangan dan mencuci kedua tangan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    },
+    {
+     "t": "Pot sputum tanpa label identitas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-7",
+   "modul": "3.1",
+   "no": 7,
+   "nama": "Usap tenggorok",
+   "tipe": "prosedur",
+   "deskripsi": "Pengambilan swab nasofaring dan orofaring dengan kewaspadaan universal.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 49",
+   "catatanSumber": "Penomoran di buku bergeser (butir 1 berupa judul). Butir 23 di buku menyebut suhu kamar; ikuti instruksi instruktur.",
+   "instruksi": "Pasien demam dan nyeri tenggorok, diminta pemeriksaan swab. Lakukan pengambilan usap nasofaring dan orofaring beserta pengemasannya.",
+   "pasien": "Tn. Rizal, 30 tahun.",
+   "fakta": [
+    "Demam, pilek, nyeri tenggorok 3 hari",
+    "Tidak ada sesak"
+   ],
+   "temuan": [
+    "Faring hiperemis"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-7-c1",
+     "t": "Memperhatikan universal precaution (kewaspadaan universal) untuk mencegah penularan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c2",
+     "t": "Menggunakan APD: jas laboratorium lengan panjang, sarung tangan karet, kacamata plastik (goggle), masker (N95), tutup kepala plastik, penutup kaki",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c3",
+     "t": "Melakukan cuci tangan dengan desinfektan sebelum dan setelah tindakan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c4",
+     "t": "Menyiapkan alat spesimen sekret saluran napas: swab dacron/rayon tangkai plastik, cryotube, media Hanks (VTM)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c5",
+     "t": "Menyapa klien atau keluarganya dengan ramah, memperkenalkan diri, dan menanyakan keadaannya",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c6",
+     "t": "Memberikan informasi umum tentang pengambilan usap tenggorok, tujuan dan manfaatnya",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c7",
+     "t": "Memberikan jaminan tentang keamanan tindakan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c8",
+     "t": "Memberikan jaminan tentang kerahasiaan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c9",
+     "t": "Menjelaskan hak-hak klien, misalnya hak untuk menolak tindakan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c10",
+     "t": "Meminta kesediaan lisan klien untuk pemeriksaan usap tenggorok",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c11",
+     "t": "Melakukan pengambilan swab nasofaring dan orofaring",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c12",
+     "t": "Menyiapkan dan memeriksa alat dan bahan yang akan digunakan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c13",
+     "t": "Meminta klien duduk santai menyandarkan kepala pada sandaran kursi (anak: dipangku pengantar)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c14",
+     "t": "Memasukkan swab ke lubang hidung sejajar rahang atas, biarkan beberapa detik, putar sekali atau dua kali; usap kedua lubang hidung dengan sedikit penekanan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c15",
+     "t": "Melakukan usapan pada dinding belakang faring dan daerah tonsil, hindari menyentuh lidah",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c16",
+     "t": "Segera memasukkan swab ke dalam cryotube berisi 2 ml media transport virus (Hanks BSS + antibiotika)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c17",
+     "t": "Mematahkan tangkai plastik di daerah mulut tabung agar tabung dapat ditutup rapat",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c18",
+     "t": "Membungkus tabung dengan tisu bersih dan memasukkan ke kemasan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c19",
+     "t": "Memasukkan kertas koran yang diremas untuk menghindari benturan saat pengiriman",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c20",
+     "t": "Memasukkan tabung ke kotak pengiriman primer dan memberi label identitas lengkap",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c21",
+     "t": "Melepaskan alat pelindung setelah pengambilan spesimen",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c22",
+     "t": "Menulis surat pengantar lengkap: tanggal permintaan, tanggal-jam pengambilan, identitas penderita, identitas pengirim, jenis spesimen, pemeriksaan yang diminta, media transport, keterangan klinis",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c23",
+     "t": "Mengirimkan media transport bersama surat pengantar ke laboratorium dalam suhu kamar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-7-c24",
+     "t": "Bila laboratorium jauh, memastikan tabung di tempat pengiriman dan spesimen tidak tumpah",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memakai APD",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-8",
+   "modul": "3.1",
+   "no": 8,
+   "nama": "Swab vagina",
+   "tipe": "prosedur",
+   "deskripsi": "Pengambilan sekret (discharge) vagina dengan kapas lidi steril dan medium transport.",
+   "kesulitan": "Sulit",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 53",
+   "catatanSumber": null,
+   "instruksi": "Pasien dengan keputihan diminta pemeriksaan sekret vagina. Lakukan pengambilan swab vagina (manekin).",
+   "pasien": "Ny. Dewi, 30 tahun, sudah menikah.",
+   "fakta": [
+    "Keputihan berbau sejak 1 minggu",
+    "Gatal",
+    "Tidak sedang haid",
+    "Tidak hamil"
+   ],
+   "temuan": [
+    "Tampak sekret keputihan di dinding vagina"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-8-c1",
+     "t": "Memberi salam kepada pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c2",
+     "t": "Menjelaskan tujuan tindakan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c3",
+     "t": "Meminta persetujuan pasien",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c4",
+     "t": "Melakukan cuci tangan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c5",
+     "t": "Memakai sarung tangan steril",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c6",
+     "t": "Berdiri di sebelah kanan penderita",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c7",
+     "t": "Pasien diminta melepaskan celana yang menutupi organ genital dan tidur telentang",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c8",
+     "t": "Pasien diminta dalam posisi litotomi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c9",
+     "t": "Menerapkan prosedur umum pengambilan vaginal discharge",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c10",
+     "t": "Membuka sebagian pembungkus kapas lidi steril dan mengambilnya lege artis tanpa menyentuh bagian kapas atau sisi luar pembungkus",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c11",
+     "t": "Memegang kapas lidi di antara ibu jari dan jari telunjuk",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c12",
+     "t": "Memasukkan spekulum",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c13",
+     "t": "Memasukkan kapas lidi steril ke vagina sekitar 2 inci (±5 cm) melalui introitus, memutar hati-hati 10–30 detik hingga spesimen meresap",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c14",
+     "t": "Mengeluarkan kapas lidi perlahan tanpa menyentuh vulva dan kulit",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c15",
+     "t": "Sambil memegang swab, membuka penutup tabung tanpa menumpahkan isinya (jika tumpah, ambil kit baru)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c16",
+     "t": "Segera memasukkan kapas lidi ke medium transport tanpa mengenai dinding tabung; seluruh kapas terendam",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c17",
+     "t": "Mematahkan ujung atas kapas lidi dengan hati-hati",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c18",
+     "t": "Menutup medium transport dengan erat",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-8-c19",
+     "t": "Membuang ujung kapas lidi ke tempat sampah",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-9",
+   "modul": "3.1",
+   "no": 9,
+   "nama": "Rectal swab",
+   "tipe": "prosedur",
+   "deskripsi": "Pengambilan usap dubur dengan lidi kapas steril untuk pemeriksaan mikrobiologi.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 56",
+   "catatanSumber": "Butir 7 dan 8 di buku sebagian berulang; dipertahankan sesuai buku.",
+   "instruksi": "Pasien diare akut diminta pemeriksaan kultur. Lakukan rectal swab (manekin) dan pengiriman sampel.",
+   "pasien": "Tn. Agus, 35 tahun.",
+   "fakta": [
+    "Diare cair 6x/hari sejak 2 hari",
+    "Belum minum antibiotik"
+   ],
+   "temuan": [],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-9-c1",
+     "t": "Memberikan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c2",
+     "t": "Menjelaskan tujuan tindakan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c3",
+     "t": "Meminta persetujuan pasien",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c4",
+     "t": "Meminta pasien membuka celana untuk keperluan pemeriksaan",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c5",
+     "t": "Menggunakan sarung tangan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c6",
+     "t": "Mengatur posisi pasien menungging dengan kedua tangan memegang pinggul, atau tengkurap",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c7",
+     "t": "Tangan kiri memegang dan melebarkan lubang anus ke samping kiri-kanan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c8",
+     "t": "Tangan kanan menyiapkan lidi kapas steril yang telah dibasahi medium transport lalu memasukkannya ke anus",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c9",
+     "t": "Memasukkan lidi kapas sepanjang 1 inci (2,5 cm) melewati sfingter anus, memutar hati-hati pada kripte anus",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c10",
+     "t": "Memutar searah jarum jam lalu menarik lidi kapas keluar sambil terus memutar ke arah yang sama",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c11",
+     "t": "Segera memasukkan lidi kapas ke botol berisi larutan NaCl 0,9% secara steril",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c12",
+     "t": "Menggunting kelebihan lidi setinggi tutup botol, memflambir bibir botol dengan api spiritus, lalu menutup rapat",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c13",
+     "t": "Memberi kode sesuai lembar formulir",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-9-c14",
+     "t": "Memasukkan botol sampel ke termos dan segera mengirim ke laboratorium",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.1-10",
+   "modul": "3.1",
+   "no": 10,
+   "nama": "Penulisan resep",
+   "tipe": "resep",
+   "deskripsi": "Menulis resep lengkap dan rasional untuk kasus infeksi.",
+   "kesulitan": "Sulit",
+   "durasi": 15,
+   "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 65",
+   "catatanSumber": null,
+   "instruksi": "Tuliskan resep yang rasional untuk pasien berikut. Pilihan obat dan dosis dinilai penguji; cocokkan dengan materi farmakologi dosen.",
+   "pasien": "An. Bima, 8 tahun, BB 25 kg.",
+   "fakta": [
+    "Diagnosis kerja dari dokter: faringitis akut bakterial (contoh latihan)",
+    "Tidak ada alergi obat",
+    "Bisa minum tablet? belum, lebih suka sirup"
+   ],
+   "temuan": [
+    "Suhu 38,5°C",
+    "Faring hiperemis, tonsil T2-T2 dengan eksudat"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.1-10-c1",
+     "t": "Superscriptio",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c2",
+     "t": "Inscriptio",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c3",
+     "t": "Subscriptio",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c4",
+     "t": "Signatura",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c5",
+     "t": "Pertanggungjawaban pemilihan obat",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c6",
+     "t": "Resep untuk siapa (pro)",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c7",
+     "t": "Memilih obat yang tepat sesuai diagnosis",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c8",
+     "t": "Memilih obat sesuai patofisiologi",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c9",
+     "t": "Memilih obat sesuai indikasi",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c10",
+     "t": "Memilih bentuk sediaan sesuai kondisi pasien",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c11",
+     "t": "Dosis sesuai dengan kondisi penyakit",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c12",
+     "t": "Dosis sesuai dengan usia atau berat badan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c13",
+     "t": "Menentukan cara/rute pemberian dengan tepat",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c14",
+     "t": "Menentukan frekuensi pemberian obat dengan tepat",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c15",
+     "t": "Menentukan waktu pemberian obat dengan tepat",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.1-10-c16",
+     "t": "Polifarmasi dalam resep (menghindari polifarmasi yang tidak perlu)",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Menulis obat/dosis yang membahayakan pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Resep tanpa identitas pasien",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-1",
+   "modul": "3.2",
+   "no": 1,
+   "nama": "Anamnesa benjolan pada payudara",
+   "tipe": "anamnesis",
+   "deskripsi": "Anamnesis terarah benjolan payudara: tumor, KGB, metastasis, riwayat reproduksi dan keluarga.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
+   "catatanSumber": null,
+   "instruksi": "Pasien datang ke poli bedah dengan benjolan di payudara. Lakukan anamnesis terkait benjolan.",
+   "pasien": "Ny. Wulan, 35 tahun.",
+   "fakta": [
+    "Benjolan payudara kiri sejak sekitar 1 tahun, awalnya kecil, kini sebesar bola bekel",
+    "Kadang nyeri",
+    "Nafsu makan baik, berat badan tidak turun",
+    "Anak 1",
+    "Sekarang memakai kontrasepsi pil",
+    "Riwayat keluarga disangkal",
+    "Suka makanan cepat saji, jarang olahraga",
+    "Detail lain (menarche, menyusui, cairan puting, benjolan ketiak) tidak tertulis di buku — jawab wajar dan konsisten"
+   ],
+   "temuan": [],
+   "kasusSumber": "buku",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-1-c1",
+     "t": "Mengucapkan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c3",
+     "t": "Keluhan utama: sejak kapan benjolan muncul, seberapa besar ukurannya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Tumor"
+    },
+    {
+     "id": "3.2-1-c4",
+     "t": "Berapa jumlahnya dan di mana lokasi pertama kali ditemukan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c5",
+     "t": "Apakah benjolan hilang timbul atau menetap",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c6",
+     "t": "Apakah benjolan bertambah besar dan seberapa cepat pembesarannya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c7",
+     "t": "Apakah disertai luka di kulit, sejak kapan",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c8",
+     "t": "Apakah ada cairan keluar dari puting dan apa warnanya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c9",
+     "t": "Apakah ada puting retraksi, meninggi atau melipat",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c10",
+     "t": "Apakah ada rasa nyeri, demam dan/atau gejala lain yang menyertai",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c11",
+     "t": "Apakah ada benjolan di ketiak kanan atau kiri",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Nodus limfatikus"
+    },
+    {
+     "id": "3.2-1-c12",
+     "t": "Apakah ada benjolan di supraklavikula kanan atau kiri",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c13",
+     "t": "Apakah ada benjolan di parasternum",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c14",
+     "t": "Berapa jumlah benjolan (KGB), ukuran, mobile atau terfiksir",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c15",
+     "t": "Adakah luka/ulserasi, rasa nyeri",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c16",
+     "t": "Apakah terdapat sakit tulang, sakit punggung, sakit kepala hebat",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Metastasis"
+    },
+    {
+     "id": "3.2-1-c17",
+     "t": "Adakah batuk dan sesak napas",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c18",
+     "t": "Adakah benjolan di tempat lain",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c19",
+     "t": "Apakah pernah melakukan biopsi atau operasi payudara atau tempat lain",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Riwayat sebelumnya"
+    },
+    {
+     "id": "3.2-1-c20",
+     "t": "Apakah pernah menderita tumor lain",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c21",
+     "t": "Apakah ada riwayat radiasi daerah dada",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c22",
+     "t": "Pada usia berapa menarche",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Riwayat reproduksi"
+    },
+    {
+     "id": "3.2-1-c23",
+     "t": "Bagaimana frekuensi dan lama menstruasi, teratur atau tidak",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c24",
+     "t": "Berapa usia melahirkan anak pertama",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c25",
+     "t": "Bagaimana riwayat menyusui dan lamanya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c26",
+     "t": "Bagaimana pemakaian kontrasepsi hormonal, jenis, lama pemakaian",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c27",
+     "t": "Apabila telah menopause, pada usia berapa dan sudah berapa lama",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-1-c28",
+     "t": "Apakah ada anggota keluarga (ibu, adik, kakak, bibi) yang pernah menderita kanker payudara atau kanker lainnya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Riwayat keluarga"
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak menanyakan keluhan utama",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-2",
+   "modul": "3.2",
+   "no": 2,
+   "nama": "Anamnesa terkait endokrin (DM)",
+   "tipe": "anamnesis",
+   "deskripsi": "Anamnesis keluhan klasik dan komplikasi diabetes melitus.",
+   "kesulitan": "Mudah",
+   "durasi": 7,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
+   "catatanSumber": null,
+   "instruksi": "Pasien datang ke poli penyakit dalam dengan penurunan berat badan. Lakukan anamnesis terkait endokrin lalu simpulkan diagnosis dan beri edukasi singkat.",
+   "pasien": "Tn. Slamet, 45 tahun.",
+   "fakta": [
+    "Berat badan turun sejak 2 bulan terakhir meski nafsu makan meningkat",
+    "Mudah lelah, sering lapar",
+    "Kencing malam 3–4 kali",
+    "Seminggu terakhir kesemutan kedua tungkai dan penglihatan makin kabur",
+    "BB sekarang 90 kg",
+    "Hobi makan manis, jarang olahraga"
+   ],
+   "temuan": [],
+   "kasusSumber": "buku",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-2-c1",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c2",
+     "t": "Menanyakan keluhan utama dan onset",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c3",
+     "t": "Keluhan sering kencing: kapan dirasakan, berapa lama, disertai nyeri atau tidak",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": "Keluhan penyerta"
+    },
+    {
+     "id": "3.2-2-c4",
+     "t": "Keluhan mudah lelah/sering lapar: sejak kapan, berapa lama",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c5",
+     "t": "Keluhan sering haus: sejak kapan, berapa lama",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c6",
+     "t": "Menanyakan keluhan terkait komplikasi: kesemutan, pandangan kabur, penurunan libido, gatal di badan, luka sulit sembuh",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c7",
+     "t": "Menanyakan riwayat penyakit dahulu",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c8",
+     "t": "Menanyakan riwayat keluarga",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c9",
+     "t": "Menanyakan riwayat pengobatan dan alergi",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c10",
+     "t": "Menanyakan riwayat kebiasaan/sosial",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-2-c11",
+     "t": "Menyimpulkan diagnosis dan memberikan edukasi terkait penyakit pasien",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak menanyakan keluhan utama",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-3",
+   "modul": "3.2",
+   "no": 3,
+   "nama": "Konseling DM",
+   "tipe": "komunikasi",
+   "deskripsi": "Konseling pengendalian DM: farmakologi dan nonfarmakologi.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
+   "catatanSumber": null,
+   "instruksi": "Pasien baru didiagnosis DM tipe 2. Lakukan konseling DM.",
+   "pasien": "Tn. Slamet, 45 tahun (lanjutan kasus anamnesis endokrin).",
+   "fakta": [
+    "Baru tahu kena gula",
+    "Khawatir harus minum obat seumur hidup",
+    "Bekerja sebagai pegawai kantor"
+   ],
+   "temuan": [
+    "GDP 180 mg/dL (latihan)"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-3-c1",
+     "t": "Melakukan persiapan konseling",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c2",
+     "t": "Memberikan penjelasan tentang terjadinya DM pada pasien",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c3",
+     "t": "Memberikan penjelasan latihan fisik yang sesuai untuk penderita DM",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c4",
+     "t": "Memberikan penjelasan diet yang tepat untuk penderita DM",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c5",
+     "t": "Memberikan penjelasan tentang pengobatan yang akan diberikan",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c6",
+     "t": "Memberikan penjelasan tentang komplikasi DM",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c7",
+     "t": "Memberikan penjelasan tentang target pengendalian gula darah dan teknik monitoringnya",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c8",
+     "t": "Memberikan kesempatan pasien untuk bertanya",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-3-c9",
+     "t": "Memberikan kesimpulan dan menutup sesi konseling",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memberi kesempatan pasien bertanya",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-4",
+   "modul": "3.2",
+   "no": 4,
+   "nama": "Pemeriksaan fisik payudara dan KGB aksila",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Inspeksi dan palpasi payudara, KGB aksila dan supraklavikula.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 26",
+   "catatanSumber": null,
+   "instruksi": "Pasien dengan benjolan payudara kiri. Lakukan pemeriksaan fisik payudara dan KGB aksila-supraklavikula (manekin), lalu sampaikan hasil.",
+   "pasien": "Ny. Wulan, 35 tahun.",
+   "fakta": [
+    "Benjolan payudara kiri ±1 tahun"
+   ],
+   "temuan": [
+    "Inspeksi: payudara asimetris ringan, tidak ada perubahan warna, luka, dimpling, maupun retraksi puting",
+    "Palpasi: benjolan kuadran lateral atas payudara kiri ±3 cm, kenyal padat, batas tegas, permukaan rata, mobile, tidak keluar cairan",
+    "KGB aksila dan supraklavikula: tidak teraba pembesaran"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-4-c1",
+     "t": "Memberi salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c2",
+     "t": "Memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c3",
+     "t": "Menjelaskan tujuan pemeriksaan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c4",
+     "t": "Mencuci tangan dengan antiseptik",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c5",
+     "t": "Menilai simetri pada posisi duduk, tangan di pinggang dan membungkuk",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": "Inspeksi"
+    },
+    {
+     "id": "3.2-4-c6",
+     "t": "Menilai adanya nodul dan jumlahnya",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c7",
+     "t": "Menilai adanya perubahan warna kulit",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c8",
+     "t": "Menilai adanya luka/borok",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c9",
+     "t": "Menilai adanya bengkak pada kulit",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c10",
+     "t": "Menilai adanya dimpling pada saat mengangkat tangan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c11",
+     "t": "Menilai adanya nipple discharge dan nipple inverted",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c12",
+     "t": "Menilai perubahan kulit dan benjolan di aksila dan supraklavikula",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c13",
+     "t": "Menilai hasil inspeksi pada manuver pektoralis",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c14",
+     "t": "Pasien telentang, bahu dinaikkan sedikit dengan mengganjal punggung atas dengan bantal",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Palpasi payudara"
+    },
+    {
+     "id": "3.2-4-c15",
+     "t": "Palpasi dimulai dari lateral atas tiap payudara, melingkar searah jarum jam ke dalam sampai tengah dengan tekanan ringan",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c16",
+     "t": "Bila mendapatkan benjolan, interpretasi mobilitas, ukuran, jumlah, konsistensi, batas, permukaan dan keluar cairan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c17",
+     "t": "Melaporkan hasil pemeriksaan palpasi dengan benar",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c18",
+     "t": "Lengan penderita ditahan/disangga tangan pemeriksa; aksila kanan diperiksa dengan tangan kiri dokter dan sebaliknya",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": "Palpasi limfonodi aksila dan supraklavikula"
+    },
+    {
+     "id": "3.2-4-c19",
+     "t": "Bila mendapatkan benjolan aksila, interpretasi mobilitas, ukuran, jumlah, konsistensi, batas, permukaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c20",
+     "t": "Memeriksa limfonodi supraklavikularis dengan pemeriksa berdiri di belakang penderita",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c21",
+     "t": "Bila mendapatkan benjolan supraklavikula, interpretasi mobilitas, ukuran, jumlah, konsistensi, batas, permukaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c22",
+     "t": "Mencuci tangan dengan antiseptik",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-4-c23",
+     "t": "Memberitahukan hasil pemeriksaan kepada pasien, saran dan rujukan",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-5",
+   "modul": "3.2",
+   "no": 5,
+   "nama": "Edukasi periksa payudara sendiri (SADARI)",
+   "tipe": "komunikasi",
+   "deskripsi": "Mengajarkan pasien langkah SADARI untuk deteksi dini.",
+   "kesulitan": "Mudah",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
+   "catatanSumber": null,
+   "instruksi": "Seorang ibu ingin belajar memeriksa payudara sendiri. Lakukan edukasi SADARI.",
+   "pasien": "Ny. Fitri, 30 tahun.",
+   "fakta": [
+    "Belum pernah SADARI",
+    "Siklus haid teratur"
+   ],
+   "temuan": [],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-5-c1",
+     "t": "Memberi salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c2",
+     "t": "Memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c4",
+     "t": "Menjelaskan waktu dilakukan SADARI",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c5",
+     "t": "Menjelaskan prosedur SADARI",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c6",
+     "t": "Meminta pasien melepas pakaian bagian atas",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c7",
+     "t": "Mengatur posisi berdiri atau duduk di depan cermin dengan dada terbuka, bahu tegak",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c8",
+     "t": "Memperhatikan perubahan payudara: ukuran, bentuk, tekstur kulit, warna, kemerahan, benjolan, kerutan atau retraksi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c9",
+     "t": "Memperhatikan perubahan puting susu (tertarik ke satu sisi, berubah arah ke samping atau ke dalam)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c10",
+     "t": "Tangan di pinggang dan merunduk, payudara menggantung, perhatikan perubahan bentuk",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c11",
+     "t": "Tangan di pinggang, dada dibusungkan, kedua siku ditarik ke belakang, amati ulang",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c12",
+     "t": "Mengangkat kedua lengan lurus ke atas dan perhatikan tarikan pada kulit",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c13",
+     "t": "Memperhatikan cairan dari puting (juga di bra/pakaian), tanpa memencet puting",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c14",
+     "t": "Meraba daerah atas dan bawah klavikula untuk benjolan atau penebalan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c15",
+     "t": "Meraba benjolan atau penebalan di bawah lengan sekitar ketiak ke arah bawah dan depan secara merata",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c16",
+     "t": "Berbaring dengan bantal/handuk di bawah bahu, lengan sisi yang diperiksa di belakang kepala, payudara dijangkau tangan sisi berlawanan",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c17",
+     "t": "Meraba mulai dari ketiak dengan tiga jari, tekanan ringan-sedang-kuat, melingkar searah jarum jam dari tepi luar ke tengah sampai puting",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-5-c18",
+     "t": "Mengedukasi pasien segera periksa ke dokter jika menemukan benjolan atau hasil abnormal lainnya",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memberi kesempatan pasien bertanya",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-6",
+   "modul": "3.2",
+   "no": 6,
+   "nama": "Penghitungan kebutuhan kalori pada DM",
+   "tipe": "resep",
+   "deskripsi": "Menghitung BBI, kebutuhan kalori dan pembagian makan pasien DM.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
+   "catatanSumber": null,
+   "instruksi": "Hitung kebutuhan kalori pasien berikut dan sampaikan pembagian makannya.",
+   "pasien": "Pasien perempuan, 55 tahun, guru madrasah (Kasus 2 buku panduan).",
+   "fakta": [
+    "DM sejak 10 tahun, minum metformin 3x500 mg",
+    "Hipertensi, minum amlodipin 1x5 mg",
+    "Bekerja sebagai guru madrasah, mengajar 4 hari seminggu",
+    "BB 60 kg, TB 155 cm, TD 130/85 mmHg"
+   ],
+   "temuan": [],
+   "kasusSumber": "buku",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-6-c1",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-6-c2",
+     "t": "Menghitung berat badan ideal pasien",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-6-c3",
+     "t": "Menghitung kebutuhan kalori berdasarkan jenis kelamin, usia, aktivitas, stres metabolik dan berat badan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-6-c4",
+     "t": "Menentukan dan menyampaikan jumlah kalori ke pasien",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-6-c5",
+     "t": "Membagi kebutuhan kalori berdasarkan jadwal makan per hari",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-6-c6",
+     "t": "Mengucapkan salam dan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Menulis obat/dosis yang membahayakan pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Resep tanpa identitas pasien",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-7",
+   "modul": "3.2",
+   "no": 7,
+   "nama": "Edukasi persiapan sebelum pap smear",
+   "tipe": "komunikasi",
+   "deskripsi": "Edukasi persiapan pasien sebelum pemeriksaan pap smear.",
+   "kesulitan": "Mudah",
+   "durasi": 7,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
+   "catatanSumber": null,
+   "instruksi": "Pasien akan menjalani pap smear minggu depan. Edukasi persiapan sebelum pemeriksaan.",
+   "pasien": "Ny. Lina, 34 tahun, menikah sejak usia 22 tahun.",
+   "fakta": [
+    "Belum pernah pap smear",
+    "HPHT 5 hari lalu",
+    "Masih rutin berhubungan dengan suami"
+   ],
+   "temuan": [],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-7-c1",
+     "t": "Memberi salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c2",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c3",
+     "t": "Menyampaikan sebaiknya skrining 3 tahun setelah pertama kali aktif secara seksual",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c4",
+     "t": "Menyampaikan pap smear tidak dilakukan saat menstruasi",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c5",
+     "t": "Menyampaikan waktu paling tepat 10–20 hari setelah hari pertama haid terakhir",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c6",
+     "t": "Menyampaikan 2 hari sebelum tes sebaiknya tidak melakukan kontak seksual, douching vagina, atau penggunaan tampon",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c7",
+     "t": "Memberikan kesempatan untuk bertanya",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-7-c8",
+     "t": "Mengakhiri sesi konseling dan mengucapkan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memberi kesempatan pasien bertanya",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-8",
+   "modul": "3.2",
+   "no": 8,
+   "nama": "Pemeriksaan pap smear",
+   "tipe": "prosedur",
+   "deskripsi": "Pengambilan sampel ektoserviks dan endoserviks untuk sitologi.",
+   "kesulitan": "Sulit",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
+   "catatanSumber": null,
+   "instruksi": "Lakukan pemeriksaan pap smear pada manekin dan jelaskan setiap langkah.",
+   "pasien": "Ny. Lina, 34 tahun.",
+   "fakta": [
+    "Sudah diedukasi, tidak haid, 2 hari tidak berhubungan"
+   ],
+   "temuan": [
+    "Vulva-perineum tenang",
+    "Porsio licin, sekret sedikit"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-8-c1",
+     "t": "Mengucapkan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c2",
+     "t": "Menjelaskan tujuan dan prosedur pemeriksaan serta informed consent",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c3",
+     "t": "Mempersiapkan alat yang akan dipakai",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Persiapan"
+    },
+    {
+     "id": "3.2-8-c4",
+     "t": "Meminta pasien mengosongkan kandung kemih dan melepas pakaian dalam",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c5",
+     "t": "Mengatur pasien pada posisi litotomi dan menghidupkan lampu sorot",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c6",
+     "t": "Melakukan cuci tangan dan memakai sarung tangan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c7",
+     "t": "Pemeriksa duduk menghadap aspekus genitalis",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Pemeriksaan"
+    },
+    {
+     "id": "3.2-8-c8",
+     "t": "Melakukan inspeksi daerah vulva dan perineum",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c9",
+     "t": "Memasang spekulum cocor bebek",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c10",
+     "t": "Jika sekret vagina banyak, membersihkan secara hati-hati",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c11",
+     "t": "Mengambil sampel porsio (ektoserviks) dengan spatula Ayre diputar 360°",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c12",
+     "t": "Mengoleskan sampel pada gelas objek",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c13",
+     "t": "Mengambil sampel endoserviks dengan cytobrush diputar 360° satu atau dua putaran",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c14",
+     "t": "Mengoleskan sampel pada gelas objek yang sama di tempat berbeda",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c15",
+     "t": "Segera memfiksasi sampel sebelum mengering (spray jarak 20–25 cm atau rendam etil alkohol 95% selama 15 menit), keringkan, beri label",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c16",
+     "t": "Melepaskan spekulum dan meletakkan di tempatnya",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c17",
+     "t": "Mengusapkan larutan antiseptik pada area vulva/perineum",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-8-c18",
+     "t": "Menjelaskan pemeriksaan selesai, meminta pasien berpakaian dan mengucapkan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-9",
+   "modul": "3.2",
+   "no": 9,
+   "nama": "Penyampaian berita buruk (breaking bad news)",
+   "tipe": "komunikasi",
+   "deskripsi": "Menyampaikan berita buruk dengan strategi SPIKES.",
+   "kesulitan": "Sulit",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
+   "catatanSumber": null,
+   "instruksi": "Sampaikan hasil pemeriksaan kepada pasien dengan teknik breaking bad news.",
+   "pasien": "Ny. Anjar, 45 tahun (Kasus 1 buku panduan).",
+   "fakta": [
+    "Datang ke poli bedah untuk mengetahui hasil biopsi benjolan payudara kiri",
+    "Sebelumnya dokter sudah menjelaskan tumor dicurigai ganas",
+    "Hasil PA: karsinoma mammae sinistra",
+    "Perlu mastektomi kiri dan kemoterapi",
+    "Pasien cemas, datang sendiri; reaksi emosional saat mendengar berita"
+   ],
+   "temuan": [],
+   "kasusSumber": "buku",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-9-c1",
+     "t": "Memberi salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c2",
+     "t": "Menjelaskan tujuan pertemuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c3",
+     "t": "Menunjukkan perilaku verbal dan nonverbal: duduk sejajar tanpa penghalang meja, menjaga privasi, mematikan HP, menyediakan tisu",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c4",
+     "t": "Menanyakan apakah pasien butuh pendamping atau sendiri",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c5",
+     "t": "Menanyakan hal yang diketahui pasien tentang penyakitnya dan perasaannya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c6",
+     "t": "Menanyakan sejauh mana pasien ingin mengetahui informasi (umum atau detail)",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c7",
+     "t": "Menanyakan apakah informasi dijelaskan sekarang atau di waktu lain yang tepat",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c8",
+     "t": "Menjelaskan informasi sistematis dengan bahasa sederhana, mudah dimengerti, dan empati",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c9",
+     "t": "Menanggapi komunikasi nonverbal pasien",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c10",
+     "t": "Memberi waktu pasien bereaksi (hening sejenak)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c11",
+     "t": "Mendorong pasien memberi tanggapan dan mengungkapkan keprihatinan serta perasaannya",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c12",
+     "t": "Memberikan kesempatan pasien bertanya",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c13",
+     "t": "Menyimpulkan informasi berita buruk dan tanggapan pasien",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c14",
+     "t": "Menyusun rencana tindak lanjut bersama pasien",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-9-c15",
+     "t": "Menutup sesi dengan salam dan ucapan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak memberi kesempatan pasien bertanya",
+     "src": "usulan"
+    },
+    {
+     "t": "Menyampaikan berita buruk tanpa menanyakan persepsi dan kesiapan pasien",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.2-10",
+   "modul": "3.2",
+   "no": 10,
+   "nama": "Pemeriksaan IVA",
+   "tipe": "prosedur",
+   "deskripsi": "Inspeksi visual serviks dengan asam asetat 3–5%.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
+   "catatanSumber": null,
+   "instruksi": "Lakukan pemeriksaan IVA pada manekin dan sampaikan hasilnya.",
+   "pasien": "Ny. Tari, 38 tahun.",
+   "fakta": [
+    "Ingin skrining kanker serviks",
+    "Tidak haid"
+   ],
+   "temuan": [
+    "Setelah asam asetat 1 menit: tidak tampak lesi putih (IVA negatif)"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.2-10-c1",
+     "t": "Mengucapkan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c2",
+     "t": "Menjelaskan tujuan dan prosedur pemeriksaan serta informed consent",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c3",
+     "t": "Meminta pasien mengosongkan kandung kencing",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c4",
+     "t": "Meminta ibu membuka pakaian bawah dan berbaring posisi litotomi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c5",
+     "t": "Melakukan cuci tangan dan memakai sarung tangan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c6",
+     "t": "Menghidupkan lampu sorot dan mengarahkan ke introitus vagina",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c7",
+     "t": "Memasang spekulum dengan benar",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c8",
+     "t": "Membersihkan porsio dengan kasa memakai tampon tang dan membuang kasa ke bengkok",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c9",
+     "t": "Mencelupkan cotton swab ke asam asetat 3–5%, mengoleskan ke leher rahim memutar 360° searah jarum jam, membuang swab ke kantong plastik",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c10",
+     "t": "Menunggu minimal 1 menit dan melihat perubahan porsio; positif bila tampak lesi putih",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c11",
+     "t": "Setelah selesai, melepas spekulum dan meletakkan di tempatnya",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c12",
+     "t": "Memberitahu hasil: bila ada perubahan warna porsio minta datang untuk pemeriksaan lanjut; bila tidak ada, anjurkan menjaga kebersihan alat kelamin",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.2-10-c13",
+     "t": "Menjelaskan pemeriksaan selesai, meminta pasien berpakaian dan mengucapkan terima kasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-1",
+   "modul": "3.3",
+   "no": 1,
+   "nama": "Anamnesa psikiatri",
+   "tipe": "anamnesis",
+   "deskripsi": "Memperoleh informasi kondisi dan riwayat psikiatrik pasien melalui wawancara yang sistematis.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 27",
+   "catatanSumber": null,
+   "instruksi": "Pasien dibawa keluarga ke poli jiwa. Lakukan anamnesis psikiatri lalu rangkum hasil wawancara.",
+   "pasien": "Tn. Dimas, 23 tahun, diantar ibunya.",
+   "fakta": [
+    "Mendengar bisikan yang mengomentari dirinya sejak 3 bulan",
+    "Yakin tetangga ingin mencelakainya",
+    "Mengurung diri, berhenti kuliah",
+    "Pencetus: gagal skripsi",
+    "Belum pernah berobat",
+    "Tidak ada riwayat penyakit medis",
+    "Merokok, tidak minum alkohol/narkoba",
+    "Paman pernah dirawat di RSJ",
+    "Masa kecil pendiam"
+   ],
+   "temuan": [],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-1-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c3",
+     "t": "Menjelaskan tujuan wawancara dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c4",
+     "t": "Menanyakan keluhan utama pasien",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c5",
+     "t": "Menanyakan onset munculnya gejala",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c6",
+     "t": "Menanyakan kronologi faktor pencetus sampai timbulnya gejala",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c7",
+     "t": "Menanyakan perkembangan gejala dan perubahan perilaku pasien",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c8",
+     "t": "Menanyakan dampak gejala dengan kehidupan sekarang",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c9",
+     "t": "Menanyakan keluhan penyerta termasuk gejala fisik yang muncul",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c10",
+     "t": "Menanyakan pengobatan saat ini; jika sudah berobat, tanyakan obatnya dan respon terapinya",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c11",
+     "t": "Menanyakan riwayat psikiatri sebelumnya, termasuk riwayat pengobatan meliputi nama obat, tempat berobat dan respon terapi",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c12",
+     "t": "Menanyakan riwayat penyakit medis",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c13",
+     "t": "Menanyakan riwayat penggunaan zat psikotropika, narkotika, alkohol",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c14",
+     "t": "Menanyakan riwayat perkembangan perilaku pada masa anak, remaja sampai dewasa",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c15",
+     "t": "Menanyakan riwayat penyakit psikiatri pada keluarga",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c16",
+     "t": "Menanyakan kebiasaan perilaku buruk pasien seperti antisosial, temperamental, terlibat kekerasan, berjudi dan perilaku lain yang melanggar norma hukum dan sosial",
+     "kat": "Anamnesis",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c17",
+     "t": "Merangkum hasil wawancara",
+     "kat": "Edukasi & penyampaian hasil",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-1-c18",
+     "t": "Mengakhiri sesi wawancara, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak menanyakan keluhan utama",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-2",
+   "modul": "3.3",
+   "no": 2,
+   "nama": "Pemeriksaan status psikiatri",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai status mental pasien secara sistematis, dari deskripsi umum sampai tilikan.",
+   "kesulitan": "Sulit",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 35",
+   "catatanSumber": null,
+   "instruksi": "Lakukan pemeriksaan status psikiatri pada pasien dan laporkan hasilnya per komponen.",
+   "pasien": "Tn. Dimas, 23 tahun.",
+   "fakta": [
+    "Pasien kooperatif sebagian, kontak mata kurang"
+   ],
+   "temuan": [
+    "Penampilan: laki-laki sesuai usia, kurang rawat diri",
+    "Psikomotor: tenang, sesekali menoleh ke samping",
+    "Mood disforik, afek tumpul, serasi",
+    "Bentuk pikir: non-realistik; arus: sirkumstansial",
+    "Isi pikir: waham kejar",
+    "Persepsi: halusinasi auditorik (komentar)",
+    "Orientasi baik",
+    "Daya ingat baik",
+    "Daya nilai realita terganggu; tilikan derajat 1"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-2-c1",
+     "t": "Memberi salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": "Deskripsi umum — penampilan"
+    },
+    {
+     "id": "3.3-2-c4",
+     "t": "Ekspresi wajah",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c5",
+     "t": "Postur dan gerakan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c6",
+     "t": "Kerapihan (pakaian dan dandanan)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Perilaku dan aktivitas psikomotorik"
+    },
+    {
+     "id": "3.3-2-c7",
+     "t": "Sikap terhadap pemeriksa",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Mood, afek, keserasian"
+    },
+    {
+     "id": "3.3-2-c8",
+     "t": "Mood",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c9",
+     "t": "Afek",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c10",
+     "t": "Keserasian",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Bentuk pikiran"
+    },
+    {
+     "id": "3.3-2-c11",
+     "t": "Produktivitas pikiran",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c12",
+     "t": "Arus pikiran",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c13",
+     "t": "Gangguan pengucapan/bahasa",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Gangguan persepsi"
+    },
+    {
+     "id": "3.3-2-c14",
+     "t": "Halusinasi (persepsi tanpa objek)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c15",
+     "t": "Ilusi (kesalahan mempersepsikan objek)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c16",
+     "t": "Depersonalisasi (persepsi diri yang salah)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c17",
+     "t": "Derealisasi (persepsi terhadap lingkungan yang salah)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Isi pikiran"
+    },
+    {
+     "id": "3.3-2-c18",
+     "t": "Isi pikiran: waham, obsesi, preokupasi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Orientasi"
+    },
+    {
+     "id": "3.3-2-c19",
+     "t": "Orientasi waktu",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c20",
+     "t": "Orientasi tempat",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c21",
+     "t": "Orientasi orang",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Daya ingat"
+    },
+    {
+     "id": "3.3-2-c22",
+     "t": "Daya ingat segera",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c23",
+     "t": "Daya ingat jangka pendek",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c24",
+     "t": "Daya ingat jangka panjang",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c25",
+     "t": "Konsentrasi dan perhatian",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c26",
+     "t": "Pikiran abstrak",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c27",
+     "t": "Intelegensi dan kemampuan informasi (tingkat pengetahuan)",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": "Daya nilai"
+    },
+    {
+     "id": "3.3-2-c28",
+     "t": "Daya nilai sosial",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c29",
+     "t": "Daya nilai realitas",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c30",
+     "t": "Uji daya nilai",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c31",
+     "t": "Tilikan",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-2-c32",
+     "t": "Mengucapkan salam dan terimakasih",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-3",
+   "modul": "3.3",
+   "no": 3,
+   "nama": "Pemeriksaan patriks dan kontrapatriks",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai kelainan sendi sakroiliaka dan koksae.",
+   "kesulitan": "Mudah",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 39",
+   "catatanSumber": null,
+   "instruksi": "Pasien nyeri pinggul. Lakukan pemeriksaan Patrick dan kontra-Patrick lalu interpretasikan.",
+   "pasien": "Tn. Hasan, 50 tahun.",
+   "fakta": [
+    "Nyeri pinggang-pinggul kanan 1 bulan"
+   ],
+   "temuan": [
+    "Patrick kanan (+) nyeri di sendi panggul kanan; kiri (−)",
+    "Kontra-Patrick kanan (−), kiri (−)"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-3-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c4",
+     "t": "Minta pasien berbaring di meja periksa dengan kedua tungkai diluruskan",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c5",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": "Patrick's sign"
+    },
+    {
+     "id": "3.3-3-c6",
+     "t": "Lakukan fleksi sendi lutut, abduksi dan internal rotasi pada salah satu tungkai pasien",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c7",
+     "t": "Satu tangan pemeriksa menahan bagian anterior superior os iliaka, sementara tangan satunya menekan lutut pasien yang sedang dalam posisi fleksi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c8",
+     "t": "Nilai adakah nyeri dan lokasinya, bandingkan tungkai kanan dan kiri",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": "Contra-patrick's sign"
+    },
+    {
+     "id": "3.3-3-c9",
+     "t": "Lakukan fleksi sendi lutut, abduksi dan eksternal rotasi pada salah satu tungkai pasien",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c10",
+     "t": "Satu tangan pemeriksa menahan bagian anterior superior os iliaka, sementara tangan satunya menekan lutut pasien yang sedang dalam posisi fleksi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c11",
+     "t": "Nilai adakah nyeri dan lokasinya, bandingkan tungkai kanan dan kiri",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c12",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-3-c13",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-4",
+   "modul": "3.3",
+   "no": 4,
+   "nama": "Pemeriksaan kesadaran pada psikiatri",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai kesadaran secara kuantitatif dan kualitatif, termasuk orientasi dan fluktuasi kesadaran.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 45",
+   "catatanSumber": null,
+   "instruksi": "Lakukan pemeriksaan kesadaran kuantitatif (GCS) dan kualitatif pada pasien, lalu laporkan.",
+   "pasien": "Tn. Yusuf, 60 tahun.",
+   "fakta": [
+    "Dibawa keluarga karena tampak bingung sejak pagi"
+   ],
+   "temuan": [
+    "Membuka mata terhadap suara (E3)",
+    "Bicara kacau, disorientasi (V4)",
+    "Melokalisasi nyeri (M5)",
+    "Kualitatif: somnolen/apatis — sesuaikan dengan penjelasan buku"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-4-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c4",
+     "t": "Lakukan observasi pada pasien meliputi kontak mata, respons terhadap sapaan, postur tubuh, dan kewaspadaan terhadap lingkungan sekitar",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c5",
+     "t": "Melakukan pemeriksaan kesadaran kuantitatif dengan respon verbal dan respon nyeri jika tidak ada respon dengan verbal",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": "Pemeriksaan derajat kesadaran kuantitatif"
+    },
+    {
+     "id": "3.3-4-c6",
+     "t": "Tentukan derajat kesadaran pada pasien: komposmentis/apatis/somnolen/sopor/koma. Jika sopor atau koma, segera cek GCS, tanda vital, dan pemeriksaan fisik lainnya. Jika tidak sopor atau koma, lanjutkan dengan pemeriksaan kesadaran kualitatif",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": "Pemeriksaan derajat kesadaran kualitatif"
+    },
+    {
+     "id": "3.3-4-c7",
+     "t": "Lakukan penilaian kejernihan sensorium",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c8",
+     "t": "Lakukan penilaian atensi/perhatian",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c9",
+     "t": "Lakukan penilaian orientasi",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c10",
+     "t": "Lakukan penilaian fluktuasi kesadaran",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c11",
+     "t": "Lakukan interpretasi hasil pemeriksaan untuk menentukan kategori kesadaran",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-4-c12",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-5",
+   "modul": "3.3",
+   "no": 5,
+   "nama": "Pemeriksaan sensorik",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai rasa raba, nyeri, suhu, rasa gerak dan posisi, getar, serta sensibilitas diskriminasi.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 53",
+   "catatanSumber": null,
+   "instruksi": "Pasien kesemutan pada tungkai. Lakukan pemeriksaan sensorik eksteroseptif dan proprioseptif.",
+   "pasien": "Ny. Sumi, 55 tahun, riwayat DM.",
+   "fakta": [
+    "Kesemutan kedua kaki 6 bulan"
+   ],
+   "temuan": [
+    "Raba halus dan nyeri menurun pada kedua kaki pola stocking",
+    "Suhu menurun distal",
+    "Posisi sendi ibu jari kaki baik",
+    "Getar menurun di maleolus"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-5-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": "Pemeriksaan sensibilitas eksteroseptif"
+    },
+    {
+     "id": "3.3-5-c5",
+     "t": "Melakukan pemeriksaan sensorik raba",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c6",
+     "t": "Melakukan pemeriksaan sensorik nyeri",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c7",
+     "t": "Melakukan pemeriksaan sensorik suhu",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": "Pemeriksaan sensibilitas proprioseptif"
+    },
+    {
+     "id": "3.3-5-c8",
+     "t": "Melakukan pemeriksaan rasa gerak dan rasa sikap/posisi",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c9",
+     "t": "Melakukan pemeriksaan rasa getar",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c10",
+     "t": "Melakukan pemeriksaan rasa tekan dalam",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c11",
+     "t": "Melakukan pemeriksaan rasa nyeri dalam",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c12",
+     "t": "Melakukan pemeriksaan sensibilitas diskriminasi",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c13",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c14",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-5-c15",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-6",
+   "modul": "3.3",
+   "no": 6,
+   "nama": "Pemeriksaan refleks fisiologis",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Mengevaluasi refleks superfisial dan refleks dalam serta mendeteksi gangguannya.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 61",
+   "catatanSumber": null,
+   "instruksi": "Lakukan pemeriksaan refleks fisiologis superfisial dan dalam, lalu laporkan.",
+   "pasien": "Tn. Rudi, 35 tahun (pemeriksaan rutin).",
+   "fakta": [
+    "Tidak ada keluhan neurologis"
+   ],
+   "temuan": [
+    "Refleks dinding perut (+) normal",
+    "Biseps, triseps, brakioradialis, patela, Achilles: +2 simetris"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-6-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": "Pemeriksaan refleks superfisial"
+    },
+    {
+     "id": "3.3-6-c5",
+     "t": "Melakukan pemeriksaan refleks abdomen",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c6",
+     "t": "Melakukan pemeriksaan refleks anal",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c7",
+     "t": "Melakukan pemeriksaan refleks kremaster",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": "Pemeriksaan refleks dalam"
+    },
+    {
+     "id": "3.3-6-c8",
+     "t": "Melakukan pemeriksaan refleks biseps",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c9",
+     "t": "Melakukan pemeriksaan refleks triseps",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c10",
+     "t": "Melakukan pemeriksaan refleks brachioradialis",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c11",
+     "t": "Melakukan pemeriksaan refleks patella",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c12",
+     "t": "Melakukan pemeriksaan refleks achiles",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c13",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c14",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-6-c15",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-7",
+   "modul": "3.3",
+   "no": 7,
+   "nama": "Pemeriksaan refleks patologis 1",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Mendeteksi refleks patologis kelompok pertama: Hoffman, Tromner, klonus, Rossolimo, Mendel-Bechterew.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 67",
+   "catatanSumber": null,
+   "instruksi": "Pasien pasca stroke. Lakukan pemeriksaan refleks patologis kelompok 1 sesuai buku dan laporkan.",
+   "pasien": "Tn. Bambang, 62 tahun, kelemahan sisi kiri.",
+   "fakta": [
+    "Lemah tubuh sisi kiri sejak 2 minggu"
+   ],
+   "temuan": [
+    "Babinski kiri (+), kanan (−)",
+    "Chaddock kiri (+), kanan (−)",
+    "Refleks lain sesuai buku: sisi kiri (+) — sesuaikan nama refleks dengan buku"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-7-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c5",
+     "t": "Melakukan pemeriksaan refleks hoffman",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c6",
+     "t": "Melakukan pemeriksaan refleks tromner",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c7",
+     "t": "Melakukan pemeriksaan klonus patella",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c8",
+     "t": "Melakukan pemeriksaan klonus achilles",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c9",
+     "t": "Melakukan pemeriksaan refleks rossolimo",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c10",
+     "t": "Melakukan pemeriksaan refleks Mendel Beckhterew",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c11",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c12",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-7-c13",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-8",
+   "modul": "3.3",
+   "no": 8,
+   "nama": "Pemeriksaan refleks patologis 2",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Mendeteksi kelompok refleks Babinski: Babinski, Chaddock, Oppenheim, Gordon, Gonda, Schaeffer.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 73",
+   "catatanSumber": null,
+   "instruksi": "Lanjutkan pemeriksaan refleks patologis kelompok 2 sesuai buku dan laporkan.",
+   "pasien": "Tn. Bambang, 62 tahun.",
+   "fakta": [
+    "Lemah tubuh sisi kiri"
+   ],
+   "temuan": [
+    "Hoffmann-Trömner kiri (+), kanan (−)",
+    "Refleks lain kelompok 2: sisi kiri (+)"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-8-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c5",
+     "t": "Melakukan pemeriksaan refleks babinski",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c6",
+     "t": "Melakukan pemeriksaan refleks chaddock",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c7",
+     "t": "Melakukan pemeriksaan refleks oppenheim",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c8",
+     "t": "Melakukan pemeriksaan refleks gordon",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c9",
+     "t": "Melakukan pemeriksaan refleks gonda",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c10",
+     "t": "Melakukan pemeriksaan refleks scaeffer",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c11",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c12",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-8-c13",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-9",
+   "modul": "3.3",
+   "no": 9,
+   "nama": "Pemeriksaan rangsang meningeal",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai tanda rangsang meningeal: kaku kuduk, Brudzinski I dan II, Kernig, Laseque.",
+   "kesulitan": "Sedang",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 79",
+   "catatanSumber": null,
+   "instruksi": "Pasien demam, nyeri kepala, kaku kuduk. Lakukan pemeriksaan rangsang meningeal.",
+   "pasien": "Tn. Fajar, 19 tahun.",
+   "fakta": [
+    "Demam 3 hari, nyeri kepala hebat, muntah"
+   ],
+   "temuan": [
+    "Kaku kuduk (+)",
+    "Brudzinski I (+)",
+    "Kernig (+) — hambatan <135°",
+    "Tanda lain sesuai buku: (+)"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-9-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c5",
+     "t": "Melakukan pemeriksaan kaku kuduk",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c6",
+     "t": "Melakukan pemeriksaan brudzinski I",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c7",
+     "t": "Melakukan pemeriksaan brudzinski II",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c8",
+     "t": "Melakukan pemeriksaan kerniq",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c9",
+     "t": "Melakukan pemeriksaan laseque",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c10",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c11",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-9-c12",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  },
+  {
+   "id": "3.3-10",
+   "modul": "3.3",
+   "no": 10,
+   "nama": "Pemeriksaan motorik",
+   "tipe": "pemeriksaan",
+   "deskripsi": "Menilai postur dan habitus, gerakan involunter, tonus otot, dan kekuatan otot.",
+   "kesulitan": "Mudah",
+   "durasi": 10,
+   "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 83",
+   "catatanSumber": null,
+   "instruksi": "Pasien kelemahan anggota gerak. Lakukan pemeriksaan motorik dan laporkan.",
+   "pasien": "Tn. Bambang, 62 tahun.",
+   "fakta": [
+    "Lemah sisi kiri"
+   ],
+   "temuan": [
+    "Trofi eutrofi",
+    "Tonus kiri meningkat",
+    "Kekuatan: lengan kanan 5, kiri 3; tungkai kanan 5, kiri 3",
+    "Gerakan involunter tidak ada"
+   ],
+   "kasusSumber": "latihan",
+   "kasusCatatan": null,
+   "checklist": [
+    {
+     "id": "3.3-10-c1",
+     "t": "Memberikan salam dan memperkenalkan diri",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c2",
+     "t": "Menanyakan identitas pasien",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c3",
+     "t": "Menjelaskan tujuan pemeriksaan dan meminta persetujuan",
+     "kat": "Komunikasi & persetujuan",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c4",
+     "t": "Melakukan cuci tangan sebelum pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c5",
+     "t": "Meminta pasien berdiri dengan santai, amati bentuk tubuh dan tonus otot",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c6",
+     "t": "Amati ada tidaknya gerakan involunter",
+     "kat": "Teknik prosedur",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c7",
+     "t": "Melakukan pemeriksaan tonus otot",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c8",
+     "t": "Melakukan pemeriksaan kekuatan otot",
+     "kat": "Pemeriksaan fisik",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c9",
+     "t": "Melakukan interpretasi hasil pemeriksaan",
+     "kat": "Penalaran klinis & interpretasi",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c10",
+     "t": "Melakukan cuci tangan setelah pemeriksaan",
+     "kat": "Keselamatan & PPI",
+     "bobot": 1,
+     "sec": null
+    },
+    {
+     "id": "3.3-10-c11",
+     "t": "Mengakhiri sesi pemeriksaan, mengucapkan terimakasih dan salam",
+     "kat": "Pembukaan & penutupan",
+     "bobot": 1,
+     "sec": null
+    }
+   ],
+   "criticalErrors": [
+    {
+     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "src": "usulan"
+    },
+    {
+     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "src": "usulan"
+    }
+   ]
+  }
+ ]
+}
