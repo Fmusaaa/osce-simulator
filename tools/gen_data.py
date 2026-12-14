@@ -149,25 +149,24 @@ CE = {
 }
 SPEC_CE = {'3.1-5':['Recapping jarum atau membuang jarum tidak aman','Spesimen tanpa identitas'],'3.1-6':['Pot sputum tanpa label identitas'],'3.1-7':['Tidak memakai APD'],'3.2-9':['Menyampaikan berita buruk tanpa menanyakan persepsi dan kesiapan pasien']}
 
+sys.path.insert(0, 'tools')
+import cases as CS
+import re as _re
+VID = json.load(open('tools/vid33.json')) if __import__('os').path.exists('tools/vid33.json') else {}
 out = []
 for mod, arr in (('3.1',M31),('3.2',M32),('3.3',M33)):
     for s in arr:
         sid = f'{mod}-{s["no"]}'
-        if mod=='3.3':
-            k = 's'+str(s['no']); kk = dict(FA33[k]); kk.setdefault('temuan',[]); kk['src']='latihan'
-        else:
-            kk = K[sid]
         secs = s.get('sec',{})
-        items=[]
-        for i,t in enumerate(s['c']):
-            items.append(dict(id=f'{sid}-c{i+1}', t=t, kat=kat(t), bobot=1, sec=secs.get(str(i+1))))
-        ce = [dict(t=x, src='usulan') for x in CE[s['tipe']] + SPEC_CE.get(sid,[])]
+        items=[dict(id=f'{sid}-c{i+1}', t=t, kat=kat(t), bobot=1, sec=secs.get(str(i+1))) for i,t in enumerate(s['c'])]
+        ce = [dict(id=i, t=t, definisi=d, src='usulan') for (i,t,d) in CS.CE_TIPE[s['tipe']] + CS.CE_SPEC.get(sid,[])]
         src = {'3.1':'Buku Panduan Modul 3.1 TA 2026-2027','3.2':'Buku Panduan Mahasiswa Modul 3.2 2026','3.3':'Buku panduan keterampilan klinik Modul 3.3'}[mod]
+        kasus=[]
+        for v in CS.C[sid]:
+            v=dict(v); v['id']=sid+'-'+v['id']; kasus.append(v)
         out.append(dict(id=sid, modul=mod, no=s['no'], nama=s['n'], tipe=s['tipe'], deskripsi=s['d'], kesulitan=s['lv'], durasi=s['dur'],
             sumber=src + (f', hlm. {s["hal"]}' if s.get('hal') else ''), catatanSumber=s.get('cat'),
-            instruksi=kk['inst'], pasien=kk['pasien'], fakta=kk['fakta'], temuan=kk.get('temuan',[]),
-            kasusSumber=kk['src'], kasusCatatan=kk.get('srcNote'),
-            checklist=items, criticalErrors=ce))
+            checklist=items, criticalErrors=ce, kasus=kasus, video=VID.get('s'+str(s['no'])) if mod=='3.3' else []))
 json.dump(dict(versi=1, modul=[
   dict(id='3.1', nama='Modul 3.1', judul='Mekanisme Penyakit Infeksi dan Dasar Penatalaksanaannya'),
   dict(id='3.2', nama='Modul 3.2', judul='Mekanisme Penyakit Non Infeksi dan Dasar Penatalaksanaannya'),

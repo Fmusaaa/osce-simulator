@@ -8,7 +8,7 @@ export function ModuleList() {
     <div>
       <PageHead title="Modul" sub="Pilih modul untuk melihat 10 skill lab-nya." />
       <div className="grid gap-4 md:grid-cols-3">
-        {MODULS.map(m => {
+        {MODULS.filter(m => st.some(x => x.modul === m.id)).map(m => {
           const ms = st.filter(x => x.modul === m.id)
           const ok = ms.filter(x => s.status(x.id) === 'Sudah dikerjakan').length
           return (
@@ -16,7 +16,7 @@ export function ModuleList() {
               <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-navy-700 text-white"><BookOpen size={20} /></div>
               <div className="text-lg font-bold text-navy-900">{m.nama}</div>
               <div className="mb-4 text-sm text-slate-500">{m.judul}</div>
-              <Bar v={ok * 10} /><div className="mt-1 text-xs text-slate-500">{ok}/10 station lulus</div>
+              <Bar v={ok / ms.length * 100} /><div className="mt-1 text-xs text-slate-500">{ok}/{ms.length} station lulus</div>
             </a>
           )
         })}
@@ -45,7 +45,7 @@ export function SkillList({ mid }: { mid: string }) {
               <span className={'chip ' + (LV_CLS[x.kesulitan] || '')}>{x.kesulitan}</span>
               <span className="chip bg-slate-100 text-slate-600"><Clock size={12} />{s.settings.durasiOverride || x.durasi} menit</span>
               <span className="chip bg-slate-100 text-slate-600">{x.checklist.length} butir</span>
-              {x.kasusSumber === 'latihan' && <span className="chip bg-amber-50 text-amber-700">kasus latihan</span>}
+              <span className="chip bg-slate-100 text-slate-600">{x.kasus.length} kasus</span>{x.kasus.some(v => v.src === 'latihan') && <span className="chip bg-amber-50 text-amber-700">ada kasus latihan</span>}{x.custom && <span className="chip bg-sky-50 text-sky-800">dari materi</span>}
               {x.diedit && <span className="chip bg-navy-50 text-navy-700">diedit</span>}
             </div>
             <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3">

@@ -51,3 +51,18 @@ export function PageHead({ title, sub, back, right }: { title: string; sub?: str
 
 export const fmtTime = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 export const fmtDate = (t: number) => new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })
+
+export function Spark({ data, pass, w = 220, h = 56 }: { data: number[]; pass?: number; w?: number; h?: number }) {
+  if (!data.length) return null
+  const xs = (i: number) => data.length === 1 ? w / 2 : 6 + (i * (w - 12)) / (data.length - 1)
+  const ys = (v: number) => h - 6 - (v / 100) * (h - 12)
+  return (
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} className="overflow-visible" role="img" aria-label={'Perkembangan nilai: ' + data.join(', ')}>
+      {pass != null && <line x1={0} x2={w} y1={ys(pass)} y2={ys(pass)} stroke="#cbd5e1" strokeDasharray="3 3" />}
+      <polyline fill="none" stroke="#0d9488" strokeWidth={2} points={data.map((v, i) => `${xs(i)},${ys(v)}`).join(' ')} />
+      {data.map((v, i) => <circle key={i} cx={xs(i)} cy={ys(v)} r={3} fill={pass != null && v < pass ? '#e11d48' : '#1f3d63'}><title>{v}</title></circle>)}
+    </svg>
+  )
+}
+export const SRC_LABEL: Record<string, string> = { buku: 'Kasus buku panduan', latihan: 'Kasus latihan (belum divalidasi)', dosen: 'Kasus dari dosen', materi: 'Kasus dari materi (diverifikasi pengguna)' }
+export const SRC_CLS: Record<string, string> = { buku: 'bg-teal-50 text-teal-800', latihan: 'bg-amber-50 text-amber-800', dosen: 'bg-navy-50 text-navy-700', materi: 'bg-sky-50 text-sky-800' }

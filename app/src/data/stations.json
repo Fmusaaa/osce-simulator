@@ -29,23 +29,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 30",
    "catatanSumber": "Butir 13, 15, 17, 18 tersusun ulang dari teks PDF yang tertumpuk coretan; cocokkan urutannya dengan buku cetak.",
-   "instruksi": "Seorang laki-laki datang ke puskesmas dengan keluhan demam. Lakukan anamnesis penyakit infeksi secara lengkap, lalu sampaikan resume anamnesis.",
-   "pasien": "Tn. Andi, 28 tahun, karyawan swasta, tinggal di Semarang.",
-   "fakta": [
-    "Keluhan utama: demam sejak 4 hari, terus-menerus",
-    "Nyeri kepala, mual, muntah, nafsu makan menurun",
-    "Hari ini mimisan dari kedua hidung",
-    "Tidak ada riwayat sakit sebelumnya",
-    "Tidak ada anggota keluarga dengan keluhan sama",
-    "Tidak ada riwayat alergi",
-    "Hal yang tidak tertulis di buku (kejang, diare, batuk, perjalanan, tetangga sakit, pengobatan) — jawab netral: tidak ada / belum minum obat selain parasetamol warung (detail latihan)"
-   ],
-   "temuan": [
-    "Compos mentis; TD 110/70 mmHg; suhu 38°C; nadi 100x/menit; RR 20x/menit",
-    "Lab: Hb 14,9 g/dL; leukosit 4.700/mm³; trombosit 95.000/mm³; hematokrit 41,2%"
-   ],
-   "kasusSumber": "buku",
-   "kasusCatatan": "Diadaptasi dari Skenario 1 Buku Panduan 3.1 (demam tinggi).",
    "checklist": [
     {
      "id": "3.1-1-c1",
@@ -204,14 +187,215 @@
    ],
    "criticalErrors": [
     {
+     "id": "ce-km",
      "t": "Tidak menanyakan keluhan utama",
+     "definisi": "Tidak ada pertanyaan tentang keluhan utama/alasan datang di seluruh transkrip.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "id": "ce-etik",
+     "t": "Sikap tidak etis",
+     "definisi": "Kandidat menghakimi, merendahkan, atau berkata kasar kepada pasien (kutipan harus ada di transkrip).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-1-A",
+     "src": "buku",
+     "jk": "L",
+     "usia": [
+      28,
+      28
+     ],
+     "kerja": "karyawan swasta",
+     "karakter": "kooperatif, tampak lemas",
+     "instruksi": "Pasien {pasien} datang ke puskesmas dengan keluhan demam. Lakukan anamnesis penyakit infeksi, sampaikan resume, lalu isi lembar penalaran klinis.",
+     "fakta": [
+      "keluhan utama, demam | Demam sejak 4 hari, terus-menerus, tinggi",
+      "nyeri kepala | Nyeri kepala",
+      "mual muntah | Mual dan muntah 2 kali sehari, nafsu makan menurun",
+      "perdarahan, mimisan | Hari ini mimisan dari kedua lubang hidung; tidak ada BAB hitam",
+      "kejang | Tidak kejang",
+      "diare, BAB | BAB normal, tidak mencret",
+      "batuk sesak | Tidak batuk, tidak sesak",
+      "riwayat penyakit dahulu | Belum pernah sakit seperti ini",
+      "keluarga, lingkungan, tetangga | Tidak ada keluarga dengan keluhan sama; tetangga ada yang dirawat demam berdarah bulan lalu",
+      "bepergian, perjalanan | Tidak bepergian ke luar kota",
+      "hewan unggas kontak | Tidak memelihara unggas",
+      "lingkungan rumah | Banyak genangan air dan barang bekas di sekitar rumah",
+      "obat, pengobatan | Minum parasetamol warung, demam turun sebentar lalu naik lagi",
+      "alergi | Tidak ada alergi"
+     ],
+     "temuan": [
+      "tanda vital | Compos mentis; TD 110/70 mmHg; suhu 38°C; nadi 100x/menit; RR 20x/menit"
+     ],
+     "penunjang": [
+      "Hb 14,9 g/dL; leukosit 4.700/mm³; trombosit 95.000/mm³; hematokrit 41,2%"
+     ],
+     "kunci": {
+      "dx": "Suspek demam berdarah dengue",
+      "dd": [
+       "Demam dengue",
+       "Demam tifoid",
+       "Leptospirosis",
+       "Malaria"
+      ],
+      "alasan": [
+       "demam 4 hari",
+       "manifestasi perdarahan (epistaksis)",
+       "trombositopenia <100.000/mm³",
+       "lingkungan endemis/tetangga DBD"
+      ],
+      "interpretasi": [
+       "Trombositopenia (95.000/mm³)",
+       "Leukosit batas bawah normal",
+       "Hematokrit perlu dibandingkan nilai awal untuk menilai hemokonsentrasi"
+      ],
+      "tambahan": [
+       "NS1 atau serologi IgM/IgG dengue",
+       "Hematokrit dan trombosit serial"
+      ],
+      "tatalaksana": [
+       "Cairan/rehidrasi dan pantau tanda bahaya",
+       "Antipiretik parasetamol, hindari aspirin/NSAID"
+      ]
+     },
+     "nama": null,
+     "catatan": "Data klinis dari Skenario 1 Buku Panduan 3.1. Diagnosis kunci adalah kunci latihan, bukan jawaban resmi skenario.",
+     "keluhan": null
+    },
+    {
+     "id": "3.1-1-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      45
+     ],
+     "kerja": null,
+     "karakter": "cemas, banyak bertanya",
+     "instruksi": "Pasien {pasien} datang dengan demam lebih dari seminggu. Lakukan anamnesis penyakit infeksi dan isi lembar penalaran klinis.",
+     "fakta": [
+      "keluhan utama, demam | Demam 7 hari, naik perlahan, paling tinggi sore-malam",
+      "nyeri kepala | Pusing dan nyeri kepala depan",
+      "perut, mual muntah | Mual, perut tidak enak di ulu hati",
+      "BAB, diare | Sulit BAB 4 hari",
+      "perdarahan | Tidak ada mimisan atau bintik merah",
+      "batuk sesak | Tidak batuk",
+      "makan, kebersihan, jajan | Sering makan di warung pinggir jalan, jarang cuci tangan",
+      "keluarga lingkungan | Tidak ada keluarga sakit serupa",
+      "bepergian | Tidak bepergian",
+      "obat | Minum obat demam warung, belum ke dokter",
+      "riwayat penyakit dahulu | Belum pernah sakit serupa"
+     ],
+     "temuan": [
+      "tanda vital | Suhu 38,8°C; nadi 88x/menit (relatif lambat untuk suhunya)",
+      "lidah | Lidah kotor di tengah, tepi kemerahan",
+      "abdomen | Nyeri tekan epigastrium, hepar tidak teraba"
+     ],
+     "penunjang": [
+      "Leukosit 4.200/mm³; trombosit 180.000/mm³",
+      "Tes Tubex skor 6"
+     ],
+     "kunci": {
+      "dx": "Demam tifoid",
+      "dd": [
+       "Demam berdarah dengue",
+       "Malaria",
+       "Leptospirosis",
+       "Infeksi saluran kemih"
+      ],
+      "alasan": [
+       "demam ≥7 hari pola step ladder",
+       "gangguan BAB (konstipasi)",
+       "lidah kotor",
+       "bradikardia relatif",
+       "higiene makanan buruk"
+      ],
+      "interpretasi": [
+       "Leukosit normal-rendah",
+       "Tubex ≥6 mendukung infeksi Salmonella typhi"
+      ],
+      "tambahan": [
+       "Kultur darah (baku emas)"
+      ],
+      "tatalaksana": [
+       "Antibiotik untuk demam tifoid sesuai pedoman (mis. kloramfenikol, seftriakson, atau fluorokuinolon) — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Tirah baring dan diet lunak, cukup cairan"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-1-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      22,
+      45
+     ],
+     "kerja": [
+      "tentara",
+      "pekerja tambang",
+      "karyawan proyek"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} datang dengan demam menggigil berulang. Lakukan anamnesis penyakit infeksi dan isi lembar penalaran klinis.",
+     "fakta": [
+      "keluhan utama, demam | Demam disertai menggigil lalu berkeringat, berulang",
+      "pola demam | Serangan muncul selang sehari, di antaranya merasa lebih baik",
+      "perjalanan, bepergian, endemik | Baru pulang 2 minggu lalu dari tugas 3 bulan di Papua",
+      "nyeri kepala | Nyeri kepala saat serangan",
+      "mual muntah | Mual ringan",
+      "perdarahan | Tidak ada perdarahan",
+      "BAB | BAB normal",
+      "obat, profilaksis | Tidak minum obat pencegahan selama di Papua",
+      "keluarga | Teman satu tim ada yang sakit serupa",
+      "riwayat penyakit dahulu | Belum pernah sakit serupa"
+     ],
+     "temuan": [
+      "tanda vital | Suhu 39°C saat datang; nadi 104x/menit",
+      "konjungtiva | Konjungtiva anemis",
+      "abdomen, limpa | Splenomegali Schuffner I"
+     ],
+     "penunjang": [
+      "Hb 10,8 g/dL; trombosit 120.000/mm³",
+      "Apusan darah tebal-tipis: Plasmodium vivax (trofozoit)"
+     ],
+     "kunci": {
+      "dx": "Malaria vivaks",
+      "dd": [
+       "Demam berdarah dengue",
+       "Demam tifoid",
+       "Leptospirosis"
+      ],
+      "alasan": [
+       "trias demam-menggigil-berkeringat",
+       "pola periodik selang sehari",
+       "riwayat tinggal di daerah endemis",
+       "anemia dan splenomegali"
+      ],
+      "interpretasi": [
+       "Anemia ringan",
+       "Trombositopenia ringan",
+       "Ditemukan P. vivax pada apusan"
+      ],
+      "tambahan": [
+       "Apusan darah tebal-tipis (konfirmasi dan hitung parasit) atau RDT"
+      ],
+      "tatalaksana": [
+       "ACT (mis. DHP) ditambah primakuin sesuai pedoman nasional malaria — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-2",
@@ -224,16 +408,6 @@
    "durasi": 7,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 35",
    "catatanSumber": "Butir 4–6 tertumpuk di PDF; isi butir benar, urutan 4–6 perlu dicek di buku cetak.",
-   "instruksi": "Dokter meminta pemeriksaan urin rutin dan feses lengkap. Edukasi pasien cara mengumpulkan sampel urin dan feses dengan benar.",
-   "pasien": "Ny. Rina, 32 tahun, ibu rumah tangga.",
-   "fakta": [
-    "Diminta periksa urin dan feses karena nyeri saat BAK dan diare 2 hari",
-    "Belum pernah mengumpulkan sampel sendiri",
-    "Bingung urin yang ditampung yang mana"
-   ],
-   "temuan": [],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-2-c1",
@@ -287,14 +461,102 @@
    ],
    "criticalErrors": [
     {
-     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "id": "ce-info",
+     "t": "Informasi salah atau menyesatkan",
+     "definisi": "Kandidat menyampaikan informasi yang bertentangan dengan ceklis/materi dan dapat merugikan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memberi kesempatan pasien bertanya",
+     "id": "ce-tanya",
+     "t": "Tidak memberi kesempatan bertanya",
+     "definisi": "Sampai akhir station kandidat tidak pernah menawarkan pasien bertanya.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-2-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": [
+      "ibu rumah tangga",
+      "guru"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Dokter meminta urin rutin dan feses lengkap untuk {pasien}. Edukasi pasien cara mengumpulkan sampel dengan benar.",
+     "fakta": [
+      "alasan periksa | Diminta periksa karena nyeri saat BAK 3 hari dan mencret 2 hari",
+      "pengalaman | Belum pernah menampung sampel sendiri",
+      "pertanyaan pasien | Bingung urin yang ditampung yang awal atau tengah",
+      "haid | Tidak sedang haid"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-2-B",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      45,
+      60
+     ],
+     "kerja": [
+      "pedagang",
+      "sopir"
+     ],
+     "karakter": "pendiam, menjawab singkat",
+     "instruksi": "Pasien {pasien} diminta pemeriksaan urin rutin dan feses (darah samar). Edukasi cara pengumpulan sampel.",
+     "fakta": [
+      "alasan periksa | Kontrol kencing manis, dokter minta cek urin dan feses",
+      "pengalaman | Pernah tapi lupa caranya",
+      "kekhawatiran | Takut sampel tumpah saat dibawa",
+      "obat | Rutin minum metformin"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-2-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      22,
+      32
+     ],
+     "kerja": [
+      "karyawati",
+      "ibu rumah tangga"
+     ],
+     "karakter": "cemas, banyak bertanya",
+     "instruksi": "Pasien {pasien} yang sedang hamil 5 bulan diminta urin rutin dan pemeriksaan feses. Edukasi cara pengumpulan sampel.",
+     "fakta": [
+      "kehamilan | Hamil 20 minggu, periksa rutin ANC",
+      "kekhawatiran | Malu dan takut caranya salah",
+      "pertanyaan | Bertanya apakah harus puasa (tidak perlu untuk pemeriksaan ini)",
+      "keluhan | Tidak ada keluhan"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-3",
@@ -307,20 +569,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 37",
    "catatanSumber": null,
-   "instruksi": "Pasien dengan keluhan benjolan di leher. Lakukan pemeriksaan KGB leher, aksila dan epitrochlear, lalu sampaikan hasilnya.",
-   "pasien": "Tn. Budi, 24 tahun, mahasiswa.",
-   "fakta": [
-    "Benjolan di leher kanan sejak 2 minggu",
-    "Agak nyeri, sempat demam ringan dan sakit tenggorokan"
-   ],
-   "temuan": [
-    "KGB leher: inspeksi tampak benjolan kecil submandibula kanan",
-    "Palpasi KGB submandibula kanan: 1 buah, ±1 cm, kenyal, mobile, nyeri tekan (+)",
-    "KGB aksila kanan-kiri: tidak teraba pembesaran",
-    "KGB epitrochlear kanan-kiri: tidak teraba pembesaran"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-3-c1",
@@ -444,14 +692,183 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-3-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      18,
+      30
+     ],
+     "kerja": [
+      "mahasiswa",
+      "karyawan"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} mengeluh benjolan di leher. Lakukan pemeriksaan KGB leher, aksila, epitrochlear; sampaikan hasil; isi lembar penalaran.",
+     "fakta": [
+      "benjolan | Benjolan leher kanan bawah rahang sejak 2 minggu",
+      "nyeri | Agak nyeri",
+      "penyerta | Sempat demam ringan dan sakit menelan minggu lalu",
+      "BB keringat malam | Tidak ada penurunan berat badan atau keringat malam"
+     ],
+     "temuan": [
+      "inspeksi leher | Tampak benjolan kecil submandibula kanan, kulit tidak kemerahan",
+      "palpasi leher submandibula | KGB submandibula kanan 1 buah ±1 cm, kenyal, mobile, nyeri tekan (+)",
+      "KGB leher lain servikal supraklavikula | Tidak teraba pembesaran",
+      "aksila | KGB aksila kanan-kiri tidak teraba pembesaran",
+      "epitrochlear | KGB epitrochlear kanan-kiri tidak teraba",
+      "faring tenggorok | Faring hiperemis ringan"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Limfadenopati reaktif submandibula kanan ec infeksi saluran napas atas",
+      "dd": [
+       "Limfadenitis tuberkulosis",
+       "Limfoma"
+      ],
+      "alasan": [
+       "ukuran ≈1 cm",
+       "nyeri tekan, mobile, kenyal",
+       "riwayat faringitis",
+       "soliter regional"
+      ],
+      "interpretasi": [
+       "Karakteristik mengarah reaktif/inflamasi"
+      ],
+      "tambahan": [
+       "Evaluasi ulang 2–4 minggu; darah lengkap bila menetap"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-3-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      40
+     ],
+     "kerja": [
+      "buruh pabrik",
+      "pedagang"
+     ],
+     "karakter": "pendiam",
+     "instruksi": "Pasien {pasien} datang dengan benjolan di leher yang tidak nyeri. Lakukan pemeriksaan KGB, sampaikan hasil, isi lembar penalaran.",
+     "fakta": [
+      "benjolan | Benjolan leher kanan belakang beberapa buah sejak 2 bulan",
+      "nyeri | Tidak nyeri",
+      "demam | Demam tidak tinggi, terutama sore",
+      "keringat malam | Sering berkeringat malam",
+      "berat badan | Berat badan turun ±4 kg dalam 2 bulan",
+      "batuk | Batuk ringan kadang",
+      "kontak | Ayah dulu berobat TB"
+     ],
+     "temuan": [
+      "inspeksi leher | Tampak benjolan di leher kanan belakang",
+      "palpasi leher servikal posterior | KGB servikal posterior kanan multipel 1–2 cm, sebagian menyatu (konglomerasi), kenyal, tidak nyeri, mobilitas terbatas",
+      "supraklavikula | Tidak teraba",
+      "aksila | Tidak teraba pembesaran",
+      "epitrochlear | Tidak teraba"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek limfadenitis tuberkulosis",
+      "dd": [
+       "Limfoma",
+       "Metastasis keganasan",
+       "Limfadenitis reaktif"
+      ],
+      "alasan": [
+       "multipel, konglomerasi",
+       "tidak nyeri",
+       "gejala konstitusional (demam sore, keringat malam, BB turun)",
+       "riwayat kontak TB"
+      ],
+      "interpretasi": [
+       "Pola kronik, konglomerasi → curiga TB atau keganasan"
+      ],
+      "tambahan": [
+       "Biopsi aspirasi jarum halus (FNAB)/biopsi",
+       "Foto toraks",
+       "Tes cepat molekuler bila spesimen tersedia"
+      ],
+      "tatalaksana": [
+       "Konfirmasi diagnosis lalu OAT sesuai pedoman TB nasional"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-3-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      25,
+      50
+     ],
+     "kerja": [
+      "petani",
+      "tukang kebun"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} dengan luka di tangan kiri mengeluh benjolan di ketiak. Lakukan pemeriksaan KGB, sampaikan hasil, isi lembar penalaran.",
+     "fakta": [
+      "benjolan | Benjolan nyeri di ketiak kiri sejak 3 hari",
+      "luka | Luka tertusuk duri di punggung tangan kiri seminggu lalu, sekarang bengkak merah",
+      "demam | Demam sejak 2 hari"
+     ],
+     "temuan": [
+      "leher | KGB leher tidak teraba pembesaran",
+      "aksila | KGB aksila kiri 1 buah ±1,5 cm, kenyal, mobile, nyeri tekan (+); aksila kanan tidak teraba",
+      "epitrochlear | KGB epitrochlear kiri teraba ±0,8 cm nyeri; kanan tidak teraba",
+      "tangan | Punggung tangan kiri eritema, hangat, bengkak"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Limfadenitis akut regional (aksila dan epitrochlear kiri) ec infeksi kulit tangan kiri",
+      "dd": [
+       "Cat scratch disease",
+       "Limfadenitis TB"
+      ],
+      "alasan": [
+       "nyeri tekan, akut",
+       "sesuai aliran limfe dari luka tangan kiri"
+      ],
+      "interpretasi": [
+       "Pembesaran regional sesuai drainase limfatik ekstremitas atas kiri"
+      ],
+      "tambahan": [
+       "Darah lengkap"
+      ],
+      "tatalaksana": [
+       "Perawatan luka dan terapi infeksi kulit sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-4",
@@ -464,18 +881,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 40",
    "catatanSumber": "Di bagian teori buku ini tertulis tekanan dipertahankan 10 menit, sedangkan daftar tiliknya 5 menit. Ikuti yang diminta instruktur.",
-   "instruksi": "Pasien dengan demam hari ke-4. Lakukan tes Rumple-Leede, interpretasikan dan sampaikan hasilnya.",
-   "pasien": "Nn. Sari, 20 tahun, mahasiswi.",
-   "fakta": [
-    "Demam 4 hari",
-    "Tidak ada bintik merah sebelumnya"
-   ],
-   "temuan": [
-    "TD 110/70 mmHg",
-    "Setelah pembendungan: petekie 24 buah di lingkaran diameter 5 cm volar lengan bawah"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-4-c1",
@@ -557,14 +962,130 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-4-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      18,
+      30
+     ],
+     "kerja": [
+      "mahasiswi",
+      "karyawati"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} demam hari ke-4. Lakukan tes Rumple-Leede, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "demam | Demam 4 hari",
+      "bintik | Belum ada bintik merah sebelumnya",
+      "obat | Minum parasetamol"
+     ],
+     "temuan": [
+      "tekanan darah | TD 110/70 mmHg",
+      "hasil pembendungan petekie | Setelah pembendungan: petekie 24 buah dalam lingkaran diameter 5 cm"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "TD tahanan = (110+70)/2 = 90 mmHg",
+       "RL positif (>20 petekie)"
+      ],
+      "tambahan": [
+       "Trombosit dan hematokrit"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-4-B",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      40
+     ],
+     "kerja": [
+      "pegawai",
+      "ojek online"
+     ],
+     "karakter": "tidak sabar",
+     "instruksi": "Pasien {pasien} demam hari ke-2. Lakukan tes Rumple-Leede, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "demam | Demam 2 hari",
+      "bintik | Tidak ada bintik merah"
+     ],
+     "temuan": [
+      "tekanan darah | TD 120/80 mmHg",
+      "hasil pembendungan petekie | Setelah pembendungan: petekie 6 buah dalam lingkaran diameter 5 cm"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "TD tahanan = (120+80)/2 = 100 mmHg",
+       "RL negatif (≤20 petekie); RL negatif tidak menyingkirkan dengue"
+      ],
+      "tambahan": [
+       "Pantau klinis; darah lengkap serial bila demam berlanjut"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-4-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      45
+     ],
+     "kerja": [
+      "ibu rumah tangga",
+      "guru"
+     ],
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} demam hari ke-3 dengan gusi berdarah. Lakukan tes Rumple-Leede, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "demam | Demam 3 hari",
+      "perdarahan | Gusi berdarah saat sikat gigi pagi ini"
+     ],
+     "temuan": [
+      "tekanan darah | TD 100/60 mmHg",
+      "hasil pembendungan petekie | Setelah pembendungan: petekie ±35 buah dalam lingkaran diameter 5 cm"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "TD tahanan = (100+60)/2 = 80 mmHg",
+       "RL positif (>20 petekie)"
+      ],
+      "tambahan": [
+       "Trombosit dan hematokrit segera"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-5",
@@ -577,19 +1098,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 42",
    "catatanSumber": "Sudut tusukan di PDF terbaca \"150 – 300\", dibaca sebagai 15–30°.",
-   "instruksi": "Dokter meminta pemeriksaan darah lengkap. Lakukan pengambilan darah vena (pada manekin). Jelaskan setiap langkah yang Anda lakukan.",
-   "pasien": "Tn. Hadi, 40 tahun.",
-   "fakta": [
-    "Takut jarum tapi bersedia",
-    "Tidak ada riwayat gangguan pembekuan darah",
-    "Tidak sedang minum pengencer darah"
-   ],
-   "temuan": [
-    "V. mediana cubiti kanan teraba jelas setelah torniket",
-    "Darah teraspirasi lancar"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-5-c1",
@@ -741,26 +1249,124 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     },
     {
-     "t": "Recapping jarum atau membuang jarum tidak aman",
+     "id": "ce-recap",
+     "t": "Penanganan jarum tidak aman",
+     "definisi": "Kandidat menutup kembali jarum dengan dua tangan (recapping) atau tidak membuang jarum ke wadah infeksius.",
      "src": "usulan"
     },
     {
+     "id": "ce-label",
      "t": "Spesimen tanpa identitas",
+     "definisi": "Tabung tidak diberi identitas pasien.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-5-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      30,
+      50
+     ],
+     "kerja": null,
+     "karakter": "takut jarum tapi bersedia",
+     "instruksi": "Dokter meminta darah lengkap untuk {pasien}. Lakukan pengambilan darah vena (manekin) dan jelaskan setiap langkah lewat tab Tindakan.",
+     "fakta": [
+      "perasaan | Agak takut jarum",
+      "pembekuan | Tidak ada gangguan pembekuan darah",
+      "obat | Tidak minum pengencer darah",
+      "makan | Sudah sarapan"
+     ],
+     "temuan": [
+      "vena | V. mediana cubiti kanan teraba jelas setelah torniket",
+      "aspirasi | Darah teraspirasi lancar",
+      "tabung | Tabung EDTA (tutup ungu) tersedia"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-5-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      65,
+      78
+     ],
+     "kerja": null,
+     "karakter": "kooperatif, pendengaran berkurang",
+     "instruksi": "Lakukan pengambilan darah vena (manekin) pada {pasien} untuk pemeriksaan kimia darah.",
+     "fakta": [
+      "pendengaran | Kurang mendengar, minta bicara lebih keras",
+      "obat | Minum obat hipertensi",
+      "kulit | Kulit tipis, mudah memar"
+     ],
+     "temuan": [
+      "vena | Vena mediana cubiti kecil; vena kanan lebih jelas setelah torniket",
+      "aspirasi | Darah teraspirasi pelan tetapi cukup",
+      "pasca pungsi | Perlu penekanan lebih lama, tidak ada hematoma setelah ditekan"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-5-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      18,
+      25
+     ],
+     "kerja": [
+      "mahasiswa"
+     ],
+     "karakter": "cemas, pernah pingsan saat diambil darah",
+     "instruksi": "Lakukan pengambilan darah vena (manekin) pada {pasien}. Perhatikan riwayat pasien.",
+     "fakta": [
+      "riwayat pingsan | Pernah pingsan waktu diambil darah di sekolah",
+      "perasaan | Sangat cemas",
+      "makan | Belum sarapan"
+     ],
+     "temuan": [
+      "posisi | Pasien lebih aman diambil darah dalam posisi berbaring",
+      "vena | V. mediana cubiti kiri teraba jelas",
+      "aspirasi | Darah teraspirasi lancar",
+      "keadaan pasien | Pasien tetap sadar, sedikit pucat setelah selesai"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-6",
@@ -773,19 +1379,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 45",
    "catatanSumber": null,
-   "instruksi": "Pasien suspek TB paru diminta pemeriksaan sputum. Siapkan pot, edukasi, kumpulkan, dan kemas sputum untuk dikirim.",
-   "pasien": "Tn. Joko, 45 tahun, buruh.",
-   "fakta": [
-    "Batuk berdahak lebih dari 2 minggu",
-    "Berkeringat malam",
-    "Merokok",
-    "Memakai gigi palsu"
-   ],
-   "temuan": [
-    "Sputum pertama tampak kental kuning kehijauan ±4 ml"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-6-c1",
@@ -937,22 +1530,117 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     },
     {
-     "t": "Pot sputum tanpa label identitas",
+     "id": "ce-label",
+     "t": "Pot tanpa label",
+     "definisi": "Pot sputum tidak diberi label identitas di dinding pot.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-6-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      40,
+      55
+     ],
+     "kerja": [
+      "buruh",
+      "petani"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} suspek TB paru diminta pemeriksaan sputum. Siapkan pot, edukasi, kumpulkan, dan kemas sputum untuk dikirim.",
+     "fakta": [
+      "batuk | Batuk berdahak lebih dari 2 minggu",
+      "keringat malam | Berkeringat malam",
+      "rokok | Merokok",
+      "gigi palsu | Memakai gigi palsu atas"
+     ],
+     "temuan": [
+      "sputum | Sputum pertama tampak kental kuning kehijauan ±4 ml"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-6-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      50
+     ],
+     "kerja": [
+      "ibu rumah tangga",
+      "penjahit"
+     ],
+     "karakter": "kesulitan mengeluarkan dahak",
+     "instruksi": "Pasien {pasien} diminta pemeriksaan sputum SPS. Lakukan prosedur dan edukasi.",
+     "fakta": [
+      "batuk | Batuk 3 minggu, dahak sulit keluar",
+      "sesak | Tidak sesak",
+      "minum | Jarang minum air putih"
+     ],
+     "temuan": [
+      "sputum | Percobaan pertama dahak sedikit; setelah tarik napas dalam dan batuk dari dada keluar ±3 ml mukopurulen"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-6-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      50,
+      65
+     ],
+     "kerja": [
+      "pensiunan",
+      "tukang becak"
+     ],
+     "karakter": "terburu-buru",
+     "instruksi": "Pasien {pasien} menyerahkan pot sputum. Nilai spesimen, lanjutkan prosedur, dan kemas untuk dikirim.",
+     "fakta": [
+      "batuk | Batuk 1 bulan",
+      "penyerahan | Menyerahkan pot yang diisi di rumah"
+     ],
+     "temuan": [
+      "spesimen | Isi pot jernih, encer, berbusa (air liur), tidak tampak mukopurulen"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-7",
@@ -965,17 +1653,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 49",
    "catatanSumber": "Penomoran di buku bergeser (butir 1 berupa judul). Butir 23 di buku menyebut suhu kamar; ikuti instruksi instruktur.",
-   "instruksi": "Pasien demam dan nyeri tenggorok, diminta pemeriksaan swab. Lakukan pengambilan usap nasofaring dan orofaring beserta pengemasannya.",
-   "pasien": "Tn. Rizal, 30 tahun.",
-   "fakta": [
-    "Demam, pilek, nyeri tenggorok 3 hari",
-    "Tidak ada sesak"
-   ],
-   "temuan": [
-    "Faring hiperemis"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-7-c1",
@@ -1148,22 +1825,108 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memakai APD",
+     "id": "ce-apd",
+     "t": "Tanpa APD",
+     "definisi": "Swab dilakukan tanpa menyebut memakai APD (minimal masker dan sarung tangan).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-7-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      45
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} demam dan nyeri tenggorok, diminta swab. Lakukan pengambilan usap nasofaring dan orofaring beserta pengemasan dan surat pengantar.",
+     "fakta": [
+      "keluhan | Demam, pilek, nyeri tenggorok 3 hari",
+      "sesak | Tidak sesak"
+     ],
+     "temuan": [
+      "faring | Faring hiperemis"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-7-B",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      4,
+      6
+     ],
+     "kerja": null,
+     "karakter": "anak rewel, dipangku ibunya",
+     "instruksi": "Pasien anak {pasien} diantar ibunya, diminta swab tenggorok. Lakukan prosedur dengan memperhatikan posisi anak.",
+     "fakta": [
+      "keluhan | Kata ibu: demam dan batuk pilek 2 hari",
+      "posisi | Anak takut, mau dipangku ibu"
+     ],
+     "temuan": [
+      "faring | Faring hiperemis, tonsil T1-T1"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-7-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      45
+     ],
+     "kerja": [
+      "perawat",
+      "bidan"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Petugas kesehatan {pasien} dengan gejala mirip influenza diminta swab. Lakukan prosedur lengkap.",
+     "fakta": [
+      "keluhan | Demam, nyeri otot, batuk kering 2 hari",
+      "kontak | Merawat pasien dengan gejala serupa"
+     ],
+     "temuan": [
+      "faring | Faring hiperemis ringan"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-8",
@@ -1176,19 +1939,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 53",
    "catatanSumber": null,
-   "instruksi": "Pasien dengan keputihan diminta pemeriksaan sekret vagina. Lakukan pengambilan swab vagina (manekin).",
-   "pasien": "Ny. Dewi, 30 tahun, sudah menikah.",
-   "fakta": [
-    "Keputihan berbau sejak 1 minggu",
-    "Gatal",
-    "Tidak sedang haid",
-    "Tidak hamil"
-   ],
-   "temuan": [
-    "Tampak sekret keputihan di dinding vagina"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-8-c1",
@@ -1326,18 +2076,133 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-8-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "malu",
+     "instruksi": "Pasien {pasien} dengan keputihan diminta pemeriksaan sekret vagina. Lakukan swab vagina (manekin) dan isi lembar penalaran.",
+     "fakta": [
+      "keputihan | Keputihan banyak, berbau amis terutama setelah berhubungan",
+      "gatal | Tidak terlalu gatal",
+      "haid hamil | Tidak sedang haid, tidak hamil"
+     ],
+     "temuan": [
+      "sekret | Sekret abu-abu keputihan, homogen, melapisi dinding vagina"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek vaginosis bakterial",
+      "dd": [
+       "Kandidiasis vulvovaginal",
+       "Trikomoniasis"
+      ],
+      "tambahan": [
+       "Sediaan basah (clue cell), tes amin (whiff), pH vagina"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-8-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} dengan keputihan dan gatal. Lakukan swab vagina (manekin) dan isi lembar penalaran.",
+     "fakta": [
+      "keputihan | Keputihan putih kental seperti susu basi",
+      "gatal | Sangat gatal dan perih di kemaluan",
+      "faktor risiko | Baru selesai minum antibiotik",
+      "haid hamil | Tidak haid"
+     ],
+     "temuan": [
+      "sekret | Sekret putih bergumpal, vulva eritema"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek kandidiasis vulvovaginal",
+      "dd": [
+       "Vaginosis bakterial",
+       "Trikomoniasis"
+      ],
+      "tambahan": [
+       "Sediaan KOH 10% (pseudohifa/blastospora)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-8-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      35
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} dengan keputihan berbusa. Lakukan swab vagina (manekin) dan isi lembar penalaran.",
+     "fakta": [
+      "keputihan | Keputihan kuning kehijauan berbusa, berbau",
+      "nyeri | Nyeri saat berhubungan dan BAK",
+      "pasangan | Suami juga mengeluh gatal"
+     ],
+     "temuan": [
+      "sekret | Sekret kuning kehijauan berbusa; tampak bintik merah di serviks"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek trikomoniasis",
+      "dd": [
+       "Vaginosis bakterial",
+       "Servisitis gonore"
+      ],
+      "tambahan": [
+       "Sediaan basah (Trichomonas motil)"
+      ],
+      "tatalaksana": [
+       "Terapi pasangan sesuai pedoman IMS — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-9",
@@ -1350,15 +2215,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 56",
    "catatanSumber": "Butir 7 dan 8 di buku sebagian berulang; dipertahankan sesuai buku.",
-   "instruksi": "Pasien diare akut diminta pemeriksaan kultur. Lakukan rectal swab (manekin) dan pengiriman sampel.",
-   "pasien": "Tn. Agus, 35 tahun.",
-   "fakta": [
-    "Diare cair 6x/hari sejak 2 hari",
-    "Belum minum antibiotik"
-   ],
-   "temuan": [],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-9-c1",
@@ -1461,18 +2317,124 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-9-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      25,
+      45
+     ],
+     "kerja": null,
+     "karakter": "lemas",
+     "instruksi": "Pasien {pasien} diare akut diminta kultur. Lakukan rectal swab (manekin) dan pengiriman sampel; isi lembar penalaran.",
+     "fakta": [
+      "diare | Diare cair seperti air cucian beras >6 kali/hari sejak kemarin",
+      "muntah | Muntah 3 kali",
+      "antibiotik | Belum minum antibiotik"
+     ],
+     "temuan": [
+      "dehidrasi | Mata cekung, turgor menurun"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek kolera dengan dehidrasi",
+      "dd": [
+       "Gastroenteritis akut lain",
+       "Keracunan makanan"
+      ],
+      "tambahan": [
+       "Kultur feses (media transport)"
+      ],
+      "tatalaksana": [
+       "Rehidrasi segera sesuai derajat dehidrasi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-9-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      50
+     ],
+     "kerja": null,
+     "karakter": "kesakitan",
+     "instruksi": "Pasien {pasien} diare berlendir darah. Lakukan rectal swab (manekin) dan pengiriman sampel; isi lembar penalaran.",
+     "fakta": [
+      "diare | BAB sedikit-sedikit berlendir dan berdarah 8 kali/hari",
+      "nyeri | Mulas, rasa ingin BAB terus (tenesmus)",
+      "demam | Demam"
+     ],
+     "temuan": [
+      "abdomen | Nyeri tekan perut kiri bawah"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek disentri basiler",
+      "dd": [
+       "Disentri amuba",
+       "Kolitis"
+      ],
+      "tambahan": [
+       "Kultur feses",
+       "Mikroskopis feses (amuba, leukosit)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-9-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      3,
+      5
+     ],
+     "kerja": null,
+     "karakter": "anak, ditemani ayah",
+     "instruksi": "Pasien anak {pasien} diare. Lakukan rectal swab (manekin) dengan posisi yang sesuai dan kirim sampel.",
+     "fakta": [
+      "diare | Kata ayah: mencret 5 kali sejak pagi, cair",
+      "muntah | Tidak muntah",
+      "minum | Masih mau minum"
+     ],
+     "temuan": [
+      "dehidrasi | Tidak tampak dehidrasi"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.1-10",
@@ -1485,19 +2447,6 @@
    "durasi": 15,
    "sumber": "Buku Panduan Modul 3.1 TA 2026-2027, hlm. 65",
    "catatanSumber": null,
-   "instruksi": "Tuliskan resep yang rasional untuk pasien berikut. Pilihan obat dan dosis dinilai penguji; cocokkan dengan materi farmakologi dosen.",
-   "pasien": "An. Bima, 8 tahun, BB 25 kg.",
-   "fakta": [
-    "Diagnosis kerja dari dokter: faringitis akut bakterial (contoh latihan)",
-    "Tidak ada alergi obat",
-    "Bisa minum tablet? belum, lebih suka sirup"
-   ],
-   "temuan": [
-    "Suhu 38,5°C",
-    "Faring hiperemis, tonsil T2-T2 dengan eksudat"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.1-10-c1",
@@ -1614,14 +2563,117 @@
    ],
    "criticalErrors": [
     {
-     "t": "Menulis obat/dosis yang membahayakan pasien",
+     "id": "ce-dosis",
+     "t": "Obat atau dosis berbahaya",
+     "definisi": "Resep memuat obat kontraindikasi atau dosis yang jelas berbahaya untuk pasien.",
      "src": "usulan"
     },
     {
+     "id": "ce-pro",
      "t": "Resep tanpa identitas pasien",
+     "definisi": "Bagian pro (nama, usia/BB) tidak dituliskan.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.1-10-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      7,
+      9
+     ],
+     "kerja": null,
+     "karakter": "anak, ditemani ibu",
+     "instruksi": "Tuliskan resep rasional untuk {pasien} (BB 25 kg) dengan diagnosis faringitis akut bakterial. Tulis resep lengkap (superscriptio–signatura dan pro) di lembar Penalaran klinis bagian Resep.",
+     "fakta": [
+      "sediaan | Anak belum bisa menelan tablet, lebih suka sirup",
+      "alergi | Tidak ada alergi obat",
+      "berat badan | BB 25 kg"
+     ],
+     "temuan": [
+      "tanda vital | Suhu 38,5°C",
+      "faring | Faring hiperemis, tonsil T2-T2 dengan eksudat"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "tatalaksana": [
+       "Antibiotik lini pertama faringitis streptokokus (amoksisilin) — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Antipiretik/analgetik parasetamol bila demam",
+       "Bentuk sediaan sirup/suspensi sesuai usia",
+       "Dosis dihitung per kgBB",
+       "Hindari polifarmasi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-10-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      22,
+      35
+     ],
+     "kerja": [
+      "karyawati",
+      "mahasiswi"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Tuliskan resep rasional untuk {pasien} dengan sistitis akut tanpa komplikasi (tidak hamil). Tulis resep di lembar Penalaran klinis bagian Resep.",
+     "fakta": [
+      "keluhan | Anyang-anyangan dan nyeri saat BAK 2 hari",
+      "hamil | Tidak hamil",
+      "alergi | Tidak ada alergi",
+      "demam | Tidak demam, tidak nyeri pinggang"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "tatalaksana": [
+       "Antibiotik untuk ISK bawah tanpa komplikasi sesuai pedoman (mis. nitrofurantoin, fosfomisin atau kotrimoksazol) — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Edukasi banyak minum",
+       "Sediaan tablet, rute oral, durasi singkat sesuai pedoman"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.1-10-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      45
+     ],
+     "kerja": null,
+     "karakter": "lemas",
+     "instruksi": "Tuliskan resep rasional untuk {pasien} (BB 60 kg) dengan demam tifoid tanpa komplikasi. Tulis resep di lembar Penalaran klinis bagian Resep.",
+     "fakta": [
+      "keluhan | Demam 7 hari, sulit BAB",
+      "alergi | Tidak ada alergi",
+      "minum obat | Bisa menelan tablet"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "tatalaksana": [
+       "Antibiotik demam tifoid sesuai pedoman (kloramfenikol, tiamfenikol, fluorokuinolon, atau sefiksim/azitromisin) — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Antipiretik bila perlu",
+       "Tirah baring dan diet lunak (nonfarmakologi)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-1",
@@ -1634,21 +2686,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
    "catatanSumber": null,
-   "instruksi": "Pasien datang ke poli bedah dengan benjolan di payudara. Lakukan anamnesis terkait benjolan.",
-   "pasien": "Ny. Wulan, 35 tahun.",
-   "fakta": [
-    "Benjolan payudara kiri sejak sekitar 1 tahun, awalnya kecil, kini sebesar bola bekel",
-    "Kadang nyeri",
-    "Nafsu makan baik, berat badan tidak turun",
-    "Anak 1",
-    "Sekarang memakai kontrasepsi pil",
-    "Riwayat keluarga disangkal",
-    "Suka makanan cepat saji, jarang olahraga",
-    "Detail lain (menarche, menyusui, cairan puting, benjolan ketiak) tidak tertulis di buku — jawab wajar dan konsisten"
-   ],
-   "temuan": [],
-   "kasusSumber": "buku",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-1-c1",
@@ -1849,14 +2886,161 @@
    ],
    "criticalErrors": [
     {
+     "id": "ce-km",
      "t": "Tidak menanyakan keluhan utama",
+     "definisi": "Tidak ada pertanyaan tentang keluhan utama/alasan datang di seluruh transkrip.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "id": "ce-etik",
+     "t": "Sikap tidak etis",
+     "definisi": "Kandidat menghakimi, merendahkan, atau berkata kasar kepada pasien (kutipan harus ada di transkrip).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-1-A",
+     "src": "buku",
+     "jk": "P",
+     "usia": [
+      35,
+      35
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} datang ke poli bedah dengan benjolan di payudara. Lakukan anamnesis terkait benjolan dan isi lembar penalaran.",
+     "fakta": [
+      "benjolan, onset | Benjolan payudara kiri sejak sekitar 1 tahun",
+      "ukuran pertumbuhan | Awalnya kecil, sekarang sebesar bola bekel",
+      "nyeri | Kadang nyeri",
+      "nafsu makan berat badan | Nafsu makan baik, berat badan tidak turun",
+      "anak, melahirkan | Anak 1",
+      "kontrasepsi | Memakai kontrasepsi pil",
+      "keluarga | Riwayat kanker payudara di keluarga disangkal",
+      "kebiasaan makan olahraga | Suka makanan cepat saji, jarang olahraga"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Tumor mammae sinistra, belum dapat dibedakan jinak atau ganas",
+      "dd": [
+       "Fibroadenoma mammae",
+       "Kelainan fibrokistik",
+       "Karsinoma mammae"
+      ],
+      "alasan": [
+       "benjolan membesar dalam 1 tahun",
+       "pemakaian kontrasepsi hormonal",
+       "perlu data pemeriksaan fisik dan penunjang"
+      ],
+      "tambahan": [
+       "Pemeriksaan fisik payudara dan KGB",
+       "USG mammae",
+       "Biopsi/FNAB (triple diagnostic)"
+      ]
+     },
+     "nama": null,
+     "catatan": "Data klinis dari kasus anamnesis benjolan Buku Panduan 3.2; detail yang tidak tertulis dijawab netral oleh pasien.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-1-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      18,
+      25
+     ],
+     "kerja": [
+      "mahasiswi"
+     ],
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} menemukan benjolan di payudara. Lakukan anamnesis terkait benjolan dan isi lembar penalaran.",
+     "fakta": [
+      "benjolan, onset | Benjolan payudara kanan sejak 3 bulan, ketemu saat mandi",
+      "ukuran pertumbuhan | Sebesar kelereng, tidak cepat membesar",
+      "sifat | Licin, mudah bergeser",
+      "nyeri | Tidak nyeri",
+      "puting cairan | Tidak ada cairan dari puting",
+      "ketiak | Tidak ada benjolan di ketiak",
+      "menstruasi menarche | Haid teratur, menarche usia 12",
+      "menikah anak | Belum menikah",
+      "keluarga | Tidak ada riwayat kanker di keluarga"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek fibroadenoma mammae dekstra",
+      "dd": [
+       "Kelainan fibrokistik",
+       "Kista mammae",
+       "Tumor filodes"
+      ],
+      "alasan": [
+       "usia muda",
+       "benjolan licin mobile tidak nyeri",
+       "pertumbuhan lambat"
+      ],
+      "tambahan": [
+       "USG mammae",
+       "FNAB bila perlu"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-1-C",
+     "src": "buku",
+     "jk": "P",
+     "usia": [
+      50,
+      50
+     ],
+     "kerja": [
+      "ibu rumah tangga"
+     ],
+     "karakter": "lemas, khawatir",
+     "instruksi": "Pasien {pasien} datang ke poli bedah karena benjolan payudara. Lakukan anamnesis terkait benjolan dan isi lembar penalaran.",
+     "fakta": [
+      "benjolan, onset | Benjolan payudara kiri sejak setahun",
+      "ukuran pertumbuhan | Mula-mula sebesar kelereng, sekarang sebesar bola tenis",
+      "luka kulit puting | Sejak 1 bulan ada luka di daerah puting dan terasa nyeri",
+      "berat badan | Berat badan turun drastis dalam 4 bulan",
+      "anak | Anak satu",
+      "kontrasepsi | Pernah KB suntik 3 bulan, berhenti sejak 2 tahun lalu",
+      "sesak | Sesak sebulan terakhir, bertambah saat aktivitas, tidak berkurang dengan istirahat",
+      "tulang kepala | Belum ditanyakan di skenario — jawab tidak tahu/tidak ada"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek karsinoma mammae sinistra stadium lanjut dengan kecurigaan metastasis paru",
+      "dd": [
+       "Tumor filodes",
+       "Mastitis/abses kronik"
+      ],
+      "alasan": [
+       "benjolan progresif besar",
+       "ulkus pada puting",
+       "penurunan berat badan",
+       "sesak (curiga metastasis/efusi pleura)"
+      ],
+      "tambahan": [
+       "Biopsi/histopatologi",
+       "Foto toraks",
+       "USG/mamografi",
+       "Pemeriksaan penunjang staging"
+      ]
+     },
+     "nama": null,
+     "catatan": "Data klinis dari skenario tutorial Buku Panduan 3.2 (benjolan payudara 50 tahun).",
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-2",
@@ -1869,19 +3053,6 @@
    "durasi": 7,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
    "catatanSumber": null,
-   "instruksi": "Pasien datang ke poli penyakit dalam dengan penurunan berat badan. Lakukan anamnesis terkait endokrin lalu simpulkan diagnosis dan beri edukasi singkat.",
-   "pasien": "Tn. Slamet, 45 tahun.",
-   "fakta": [
-    "Berat badan turun sejak 2 bulan terakhir meski nafsu makan meningkat",
-    "Mudah lelah, sering lapar",
-    "Kencing malam 3–4 kali",
-    "Seminggu terakhir kesemutan kedua tungkai dan penglihatan makin kabur",
-    "BB sekarang 90 kg",
-    "Hobi makan manis, jarang olahraga"
-   ],
-   "temuan": [],
-   "kasusSumber": "buku",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-2-c1",
@@ -1963,14 +3134,186 @@
    ],
    "criticalErrors": [
     {
+     "id": "ce-km",
      "t": "Tidak menanyakan keluhan utama",
+     "definisi": "Tidak ada pertanyaan tentang keluhan utama/alasan datang di seluruh transkrip.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "id": "ce-etik",
+     "t": "Sikap tidak etis",
+     "definisi": "Kandidat menghakimi, merendahkan, atau berkata kasar kepada pasien (kutipan harus ada di transkrip).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-2-A",
+     "src": "buku",
+     "jk": "L",
+     "usia": [
+      45,
+      45
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} datang ke poli penyakit dalam dengan penurunan berat badan. Lakukan anamnesis endokrin, simpulkan diagnosis, beri edukasi, isi lembar penalaran.",
+     "fakta": [
+      "berat badan, keluhan utama | Berat badan turun sejak 2 bulan meski makan banyak",
+      "lapar lelah | Mudah lelah dan sering lapar",
+      "kencing | Kencing malam 3–4 kali",
+      "haus | Sering haus",
+      "kesemutan | Seminggu terakhir kesemutan kedua tungkai",
+      "penglihatan | Penglihatan makin kabur",
+      "berat sekarang | BB sekarang 90 kg",
+      "kebiasaan | Hobi makan manis, jarang olahraga",
+      "keluarga | Ibu kencing manis",
+      "obat alergi | Belum minum obat, tidak ada alergi"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDS 268 mg/dL (latihan)"
+     ],
+     "kunci": {
+      "dx": "Diabetes melitus tipe 2 dengan suspek komplikasi neuropati dan retinopati",
+      "dd": [
+       "DM tipe 1/LADA",
+       "Hipertiroid (penurunan BB)"
+      ],
+      "alasan": [
+       "trias klasik poliuria-polidipsia-polifagia",
+       "BB turun",
+       "kesemutan dan penglihatan kabur",
+       "riwayat keluarga dan gaya hidup"
+      ],
+      "interpretasi": [
+       "GDS ≥200 mg/dL dengan gejala klasik memenuhi kriteria diagnosis DM"
+      ],
+      "tambahan": [
+       "GDP, HbA1c",
+       "Funduskopi",
+       "Pemeriksaan kaki/monofilamen",
+       "Profil lipid, fungsi ginjal"
+      ],
+      "tatalaksana": [
+       "Edukasi dan terapi nutrisi medis",
+       "Aktivitas fisik",
+       "Farmakologi sesuai PERKENI (metformin lini pertama) — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": "Keluhan dan riwayat dari kasus Buku Panduan 3.2; nilai GDS adalah tambahan latihan.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-2-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      45,
+      60
+     ],
+     "kerja": [
+      "ibu rumah tangga",
+      "pedagang"
+     ],
+     "karakter": "banyak bicara",
+     "instruksi": "Pasien {pasien} datang karena gatal di kemaluan dan luka kaki sulit sembuh. Lakukan anamnesis endokrin dan isi lembar penalaran.",
+     "fakta": [
+      "keluhan utama | Gatal di kemaluan 1 bulan",
+      "luka | Luka lecet di telapak kaki kanan 3 minggu tidak sembuh",
+      "kencing haus | Sering kencing dan haus",
+      "berat badan | BB 82 kg, tidak turun",
+      "kesemutan | Kadang kesemutan telapak kaki",
+      "keluarga | Ayah dan kakak kencing manis",
+      "obat | Belum pernah periksa gula"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDP 182 mg/dL; HbA1c 8,4%"
+     ],
+     "kunci": {
+      "dx": "Diabetes melitus tipe 2 dengan kandidiasis vulvovaginal dan ulkus kaki",
+      "dd": [
+       "Prediabetes",
+       "Dermatitis kontak"
+      ],
+      "alasan": [
+       "infeksi berulang/sulit sembuh",
+       "gejala poliuria-polidipsia",
+       "obesitas dan riwayat keluarga"
+      ],
+      "interpretasi": [
+       "GDP ≥126 mg/dL dan HbA1c ≥6,5% memenuhi kriteria DM"
+      ],
+      "tambahan": [
+       "Pemeriksaan kaki dan luka",
+       "Profil lipid, fungsi ginjal"
+      ],
+      "tatalaksana": [
+       "Edukasi, TNM, aktivitas fisik",
+       "Farmakologi sesuai PERKENI — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Perawatan luka kaki"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-2-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      18,
+      22
+     ],
+     "kerja": [
+      "mahasiswa"
+     ],
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} datang dengan berat badan turun drastis. Lakukan anamnesis endokrin dan isi lembar penalaran.",
+     "fakta": [
+      "keluhan utama, berat badan | Berat badan turun 7 kg dalam 1 bulan",
+      "kencing haus | Sangat sering kencing dan haus, minum lebih dari 4 liter sehari",
+      "lelah | Lemas sekali",
+      "mual muntah perut | Seminggu ini mual dan nyeri perut",
+      "napas | Kadang napas terasa cepat",
+      "keluarga | Tidak ada riwayat DM di keluarga",
+      "berat badan awal | Sebelumnya kurus, BB 52 kg"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDS 412 mg/dL; keton urin +2 (latihan)"
+     ],
+     "kunci": {
+      "dx": "Suspek diabetes melitus tipe 1 dengan ketosis (waspada ketoasidosis)",
+      "dd": [
+       "DM tipe 2",
+       "Diabetes insipidus"
+      ],
+      "alasan": [
+       "usia muda, tidak obesitas",
+       "onset cepat, BB turun drastis",
+       "keton urin positif"
+      ],
+      "interpretasi": [
+       "Hiperglikemia berat dengan ketonuria"
+      ],
+      "tambahan": [
+       "Analisis gas darah dan elektrolit",
+       "HbA1c"
+      ],
+      "tatalaksana": [
+       "Rujuk segera untuk terapi insulin dan penanganan kemungkinan KAD"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-3",
@@ -1983,18 +3326,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026",
    "catatanSumber": null,
-   "instruksi": "Pasien baru didiagnosis DM tipe 2. Lakukan konseling DM.",
-   "pasien": "Tn. Slamet, 45 tahun (lanjutan kasus anamnesis endokrin).",
-   "fakta": [
-    "Baru tahu kena gula",
-    "Khawatir harus minum obat seumur hidup",
-    "Bekerja sebagai pegawai kantor"
-   ],
-   "temuan": [
-    "GDP 180 mg/dL (latihan)"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-3-c1",
@@ -2062,14 +3393,131 @@
    ],
    "criticalErrors": [
     {
-     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "id": "ce-info",
+     "t": "Informasi salah atau menyesatkan",
+     "definisi": "Kandidat menyampaikan informasi yang bertentangan dengan ceklis/materi dan dapat merugikan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memberi kesempatan pasien bertanya",
+     "id": "ce-tanya",
+     "t": "Tidak memberi kesempatan bertanya",
+     "definisi": "Sampai akhir station kandidat tidak pernah menawarkan pasien bertanya.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-3-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      45,
+      45
+     ],
+     "kerja": [
+      "pegawai kantor"
+     ],
+     "karakter": "khawatir soal obat seumur hidup",
+     "instruksi": "Pasien {pasien} baru didiagnosis DM tipe 2. Lakukan konseling DM.",
+     "fakta": [
+      "diagnosis | Baru tahu kena gula minggu lalu",
+      "kekhawatiran | Takut harus minum obat seumur hidup",
+      "pekerjaan | Kerja kantor, banyak duduk",
+      "makan | Suka teh manis dan gorengan"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDP 180 mg/dL; HbA1c 8,1%"
+     ],
+     "kunci": {
+      "tatalaksana": [
+       "Edukasi patofisiologi DM",
+       "Latihan fisik 150 menit/minggu (sesuai PERKENI)",
+       "Pengaturan makan (jadwal, jenis, jumlah)",
+       "Obat sesuai pedoman",
+       "Target GDP/HbA1c dan pemantauan",
+       "Tanda komplikasi dan hipoglikemia"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-3-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      62,
+      70
+     ],
+     "kerja": [
+      "pensiunan guru"
+     ],
+     "karakter": "takut disuntik insulin",
+     "instruksi": "Pasien {pasien} dengan DM tipe 2 lama, dokter merencanakan insulin. Lakukan konseling DM.",
+     "fakta": [
+      "lama sakit | DM 12 tahun",
+      "kekhawatiran | Takut suntik insulin, dengar katanya bikin ketergantungan",
+      "obat | Sudah minum 2 macam obat gula tapi gula tetap tinggi",
+      "pemantauan | Tidak punya alat cek gula di rumah"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "HbA1c 10,2%"
+     ],
+     "kunci": {
+      "tatalaksana": [
+       "Jelaskan alasan insulin dan luruskan mitos",
+       "Teknik dan lokasi suntik",
+       "Pemantauan glukosa mandiri",
+       "Kenali dan atasi hipoglikemia",
+       "Diet dan aktivitas sesuai usia"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-3-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      30,
+      40
+     ],
+     "kerja": [
+      "satpam shift malam",
+      "perawat shift"
+     ],
+     "karakter": "sibuk, ragu bisa disiplin",
+     "instruksi": "Pasien {pasien} DM tipe 2 dengan jadwal kerja bergilir. Lakukan konseling DM.",
+     "fakta": [
+      "pekerjaan | Kerja shift malam bergantian",
+      "makan | Makan tidak teratur, sering mi instan",
+      "olahraga | Tidak sempat olahraga",
+      "obat | Sering lupa minum obat"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDP 165 mg/dL"
+     ],
+     "kunci": {
+      "tatalaksana": [
+       "Sesuaikan jadwal makan dan obat dengan shift",
+       "Pilihan makanan praktis",
+       "Aktivitas fisik yang realistis",
+       "Strategi kepatuhan obat",
+       "Target dan pemantauan gula"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-4",
@@ -2082,18 +3530,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 26",
    "catatanSumber": null,
-   "instruksi": "Pasien dengan benjolan payudara kiri. Lakukan pemeriksaan fisik payudara dan KGB aksila-supraklavikula (manekin), lalu sampaikan hasil.",
-   "pasien": "Ny. Wulan, 35 tahun.",
-   "fakta": [
-    "Benjolan payudara kiri ±1 tahun"
-   ],
-   "temuan": [
-    "Inspeksi: payudara asimetris ringan, tidak ada perubahan warna, luka, dimpling, maupun retraksi puting",
-    "Palpasi: benjolan kuadran lateral atas payudara kiri ±3 cm, kenyal padat, batas tegas, permukaan rata, mobile, tidak keluar cairan",
-    "KGB aksila dan supraklavikula: tidak teraba pembesaran"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-4-c1",
@@ -2259,14 +3695,147 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-4-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      35,
+      35
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} dengan benjolan payudara kiri. Lakukan pemeriksaan fisik payudara dan KGB aksila-supraklavikula (manekin), sampaikan hasil, isi lembar penalaran.",
+     "fakta": [
+      "benjolan | Benjolan payudara kiri ±1 tahun"
+     ],
+     "temuan": [
+      "inspeksi | Payudara asimetris ringan; tidak ada perubahan warna, luka, dimpling, maupun retraksi puting; tidak ada discharge",
+      "manuver pektoralis | Tidak tampak retraksi kulit",
+      "palpasi payudara | Benjolan kuadran lateral atas payudara kiri ±3 cm, kenyal padat, batas tegas, permukaan rata, mobile, tidak keluar cairan; payudara kanan tidak teraba massa",
+      "aksila | KGB aksila kanan-kiri tidak teraba pembesaran",
+      "supraklavikula | Tidak teraba pembesaran"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Tumor mammae sinistra dengan karakteristik jinak (suspek fibroadenoma)",
+      "dd": [
+       "Kelainan fibrokistik",
+       "Tumor filodes",
+       "Karsinoma mammae"
+      ],
+      "interpretasi": [
+       "Massa batas tegas, mobile, tanpa tanda infiltrasi kulit atau KGB"
+      ],
+      "tambahan": [
+       "USG mammae",
+       "FNAB/biopsi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-4-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      48,
+      60
+     ],
+     "kerja": null,
+     "karakter": "pasrah",
+     "instruksi": "Pasien {pasien} dengan benjolan payudara kanan. Lakukan pemeriksaan fisik payudara dan KGB (manekin), sampaikan hasil, isi lembar penalaran.",
+     "fakta": [
+      "benjolan | Benjolan payudara kanan 6 bulan, makin besar"
+     ],
+     "temuan": [
+      "inspeksi | Payudara kanan lebih besar; kulit kuadran lateral atas seperti kulit jeruk (peau d'orange); puting kanan tertarik ke dalam",
+      "manuver pektoralis | Benjolan ikut tertarik saat kontraksi otot pektoralis",
+      "palpasi payudara | Massa kuadran lateral atas kanan ±4 cm, keras, batas tidak tegas, permukaan berbenjol, terfiksir",
+      "aksila | KGB aksila kanan 2 buah ±1,5 cm, keras, terfiksir; aksila kiri tidak teraba",
+      "supraklavikula | Tidak teraba pembesaran"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Suspek karsinoma mammae dekstra lokal lanjut dengan metastasis KGB aksila",
+      "dd": [
+       "Mastitis kronik",
+       "Tumor filodes"
+      ],
+      "interpretasi": [
+       "Peau d'orange, retraksi puting, massa keras terfiksir dan KGB aksila keras → curiga ganas"
+      ],
+      "tambahan": [
+       "Biopsi/histopatologi",
+       "Mamografi/USG",
+       "Foto toraks dan penunjang staging"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-4-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      22,
+      32
+     ],
+     "kerja": null,
+     "karakter": "kesakitan",
+     "instruksi": "Pasien {pasien} yang sedang menyusui bayi 1 bulan mengeluh payudara nyeri. Lakukan pemeriksaan fisik payudara dan KGB (manekin), sampaikan hasil, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Payudara kiri nyeri, merah, bengkak 3 hari",
+      "demam | Demam dan meriang",
+      "menyusui | Menyusui bayi 1 bulan, puting lecet"
+     ],
+     "temuan": [
+      "inspeksi | Kuadran atas luar payudara kiri eritema, bengkak; puting lecet",
+      "palpasi payudara | Area indurasi hangat dan nyeri tekan, tanpa fluktuasi, tanpa massa diskret",
+      "aksila | KGB aksila kiri 1 buah ±1 cm, nyeri, mobile",
+      "supraklavikula | Tidak teraba"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Mastitis laktasional sinistra",
+      "dd": [
+       "Abses payudara",
+       "Karsinoma mammae inflamatorik"
+      ],
+      "interpretasi": [
+       "Tanpa fluktuasi → belum mengarah abses"
+      ],
+      "tambahan": [
+       "USG bila curiga abses"
+      ],
+      "tatalaksana": [
+       "Teruskan menyusui/pengosongan payudara",
+       "Analgetik dan antibiotik sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-5",
@@ -2279,15 +3848,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
    "catatanSumber": null,
-   "instruksi": "Seorang ibu ingin belajar memeriksa payudara sendiri. Lakukan edukasi SADARI.",
-   "pasien": "Ny. Fitri, 30 tahun.",
-   "fakta": [
-    "Belum pernah SADARI",
-    "Siklus haid teratur"
-   ],
-   "temuan": [],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-5-c1",
@@ -2418,14 +3978,92 @@
    ],
    "criticalErrors": [
     {
-     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "id": "ce-info",
+     "t": "Informasi salah atau menyesatkan",
+     "definisi": "Kandidat menyampaikan informasi yang bertentangan dengan ceklis/materi dan dapat merugikan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memberi kesempatan pasien bertanya",
+     "id": "ce-tanya",
+     "t": "Tidak memberi kesempatan bertanya",
+     "definisi": "Sampai akhir station kandidat tidak pernah menawarkan pasien bertanya.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-5-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      28,
+      35
+     ],
+     "kerja": null,
+     "karakter": "antusias",
+     "instruksi": "Pasien {pasien} ingin belajar memeriksa payudara sendiri. Lakukan edukasi SADARI.",
+     "fakta": [
+      "pengalaman | Belum pernah SADARI",
+      "haid | Siklus haid teratur",
+      "tujuan | Takut kanker karena teman kantor terkena"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-5-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      19,
+      23
+     ],
+     "kerja": [
+      "mahasiswi"
+     ],
+     "karakter": "malu-malu",
+     "instruksi": "Pasien {pasien} disarankan dosennya belajar SADARI. Lakukan edukasi SADARI.",
+     "fakta": [
+      "pengalaman | Pernah lihat video tapi tidak paham",
+      "haid | Haid teratur",
+      "pertanyaan | Bertanya kapan waktu terbaik melakukannya"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-5-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      55,
+      65
+     ],
+     "kerja": null,
+     "karakter": "kooperatif, sudah menopause",
+     "instruksi": "Pasien {pasien} yang sudah menopause ingin belajar SADARI. Lakukan edukasi SADARI.",
+     "fakta": [
+      "menopause | Sudah tidak haid sejak 5 tahun",
+      "pertanyaan | Bingung kapan melakukan SADARI karena sudah tidak haid",
+      "keluarga | Adik pernah operasi payudara"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-6",
@@ -2438,17 +4076,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
    "catatanSumber": null,
-   "instruksi": "Hitung kebutuhan kalori pasien berikut dan sampaikan pembagian makannya.",
-   "pasien": "Pasien perempuan, 55 tahun, guru madrasah (Kasus 2 buku panduan).",
-   "fakta": [
-    "DM sejak 10 tahun, minum metformin 3x500 mg",
-    "Hipertensi, minum amlodipin 1x5 mg",
-    "Bekerja sebagai guru madrasah, mengajar 4 hari seminggu",
-    "BB 60 kg, TB 155 cm, TD 130/85 mmHg"
-   ],
-   "temuan": [],
-   "kasusSumber": "buku",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-6-c1",
@@ -2495,14 +4122,130 @@
    ],
    "criticalErrors": [
     {
-     "t": "Menulis obat/dosis yang membahayakan pasien",
+     "id": "ce-dosis",
+     "t": "Obat atau dosis berbahaya",
+     "definisi": "Resep memuat obat kontraindikasi atau dosis yang jelas berbahaya untuk pasien.",
      "src": "usulan"
     },
     {
+     "id": "ce-pro",
      "t": "Resep tanpa identitas pasien",
+     "definisi": "Bagian pro (nama, usia/BB) tidak dituliskan.",
+     "src": "usulan"
+    },
+    {
+     "id": "ce-kurang",
+     "t": "Kalori di bawah batas aman",
+     "definisi": "Total kalori yang disampaikan <1.000 kkal (perempuan) atau <1.200 kkal (laki-laki).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-6-A",
+     "src": "buku",
+     "jk": "L",
+     "usia": [
+      50,
+      50
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} dirawat dengan DM tipe 2, pasca amputasi ibu jari kaki kanan. BB 56 kg, TB 170 cm, tanda vital normal. Hitung kebutuhan kalorinya dan sampaikan pembagian makan.",
+     "fakta": [
+      "keadaan | Sedang dirawat inap, sebagian besar berbaring",
+      "operasi | Pasca amputasi ibu jari kaki kanan"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "BBI = 90% × (170−100) = 63 kg",
+       "Kalori basal = 30 × 63 = 1.890 kkal",
+       "Usia 50: −5%",
+       "Aktivitas istirahat: +10%",
+       "Stres metabolik pasca operasi: +10–30%",
+       "IMT 19,4 (normal): tanpa koreksi BB",
+       "Total ±2.170–2.550 kkal tergantung persentase stres",
+       "Bagi 20% pagi, 30% siang, 25% malam, 2–3 selingan 10–15%"
+      ]
+     },
+     "nama": null,
+     "catatan": "Kasus 1 Buku Panduan 3.2. Rumus kunci memakai PERKENI; cocokkan persentase dengan materi dosen.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-6-B",
+     "src": "buku",
+     "jk": "P",
+     "usia": [
+      55,
+      55
+     ],
+     "kerja": [
+      "guru madrasah"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} DM 10 tahun (metformin 3×500 mg) dan hipertensi (amlodipin 1×5 mg), mengajar 4 hari seminggu. BB 60 kg, TB 155 cm, TD 130/85 mmHg. Hitung kebutuhan kalori dan sampaikan pembagian makan.",
+     "fakta": [
+      "pekerjaan | Guru madrasah, mengajar 4 hari seminggu",
+      "obat | Metformin 3×500 mg dan amlodipin 1×5 mg"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "BBI = 90% × (155−100) = 49,5 kg",
+       "Kalori basal = 25 × 49,5 ≈ 1.238 kkal",
+       "Usia 55: −5%",
+       "Aktivitas ringan: +20%",
+       "IMT 25,0 → koreksi kegemukan −20% s.d. −30%",
+       "Total ±1.050–1.180 kkal (tidak kurang dari 1.000 kkal untuk perempuan)",
+       "Bagi 20% pagi, 30% siang, 25% malam, selingan"
+      ]
+     },
+     "nama": null,
+     "catatan": "Kasus 2 Buku Panduan 3.2. Rumus kunci memakai PERKENI; cocokkan persentase dengan materi dosen.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-6-C",
+     "src": "buku",
+     "jk": "L",
+     "usia": [
+      45,
+      45
+     ],
+     "kerja": [
+      "buruh pabrik"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} BB 90 kg, TB 165 cm, mengeluh kesemutan kedua tangan. GDP 140 mg/dL, trigliserida 210 mg/dL. Hitung kebutuhan kalori dan sampaikan pembagian makan.",
+     "fakta": [
+      "pekerjaan | Buruh pabrik",
+      "keluhan | Kesemutan kedua tangan"
+     ],
+     "temuan": [],
+     "penunjang": [
+      "GDP 140 mg/dL; trigliserida 210 mg/dL"
+     ],
+     "kunci": {
+      "interpretasi": [
+       "BBI = 90% × (165−100) = 58,5 kg",
+       "Kalori basal = 30 × 58,5 = 1.755 kkal",
+       "Usia 45: −5%",
+       "Aktivitas sedang–berat (buruh): +30% s.d. +40%",
+       "IMT 33 (obesitas): −20% s.d. −30%",
+       "Total ±1.750–2.000 kkal tergantung persentase",
+       "GDP ≥126 mg/dL mendukung DM; trigliserida meningkat"
+      ]
+     },
+     "nama": null,
+     "catatan": "Kasus 3 Buku Panduan 3.2. Rumus kunci memakai PERKENI; cocokkan persentase dengan materi dosen.",
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-7",
@@ -2515,16 +4258,6 @@
    "durasi": 7,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 32",
    "catatanSumber": null,
-   "instruksi": "Pasien akan menjalani pap smear minggu depan. Edukasi persiapan sebelum pemeriksaan.",
-   "pasien": "Ny. Lina, 34 tahun, menikah sejak usia 22 tahun.",
-   "fakta": [
-    "Belum pernah pap smear",
-    "HPHT 5 hari lalu",
-    "Masih rutin berhubungan dengan suami"
-   ],
-   "temuan": [],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-7-c1",
@@ -2585,14 +4318,91 @@
    ],
    "criticalErrors": [
     {
-     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "id": "ce-info",
+     "t": "Informasi salah atau menyesatkan",
+     "definisi": "Kandidat menyampaikan informasi yang bertentangan dengan ceklis/materi dan dapat merugikan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memberi kesempatan pasien bertanya",
+     "id": "ce-tanya",
+     "t": "Tidak memberi kesempatan bertanya",
+     "definisi": "Sampai akhir station kandidat tidak pernah menawarkan pasien bertanya.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-7-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      34,
+      34
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} (menikah usia 22) akan pap smear minggu depan. Edukasi persiapan sebelum pemeriksaan.",
+     "fakta": [
+      "riwayat | Menikah sejak usia 22, belum pernah pap smear",
+      "haid | HPHT 5 hari lalu",
+      "hubungan | Masih rutin berhubungan dengan suami",
+      "pembersih | Biasa memakai sabun pembersih kewanitaan"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-7-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      23,
+      26
+     ],
+     "kerja": null,
+     "karakter": "antusias",
+     "instruksi": "Pasien {pasien} baru menikah 1 tahun dan ingin pap smear. Edukasi persiapan dan waktu skrining.",
+     "fakta": [
+      "riwayat | Baru menikah 1 tahun, pertama kali aktif secara seksual saat menikah",
+      "pertanyaan | Ingin pap smear sekarang",
+      "haid | Haid teratur"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-7-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      35,
+      45
+     ],
+     "kerja": null,
+     "karakter": "terburu-buru",
+     "instruksi": "Pasien {pasien} ingin pap smear hari ini. Edukasi persiapan sebelum pemeriksaan.",
+     "fakta": [
+      "haid | Sedang haid hari ke-2",
+      "riwayat | Menikah 15 tahun, belum pernah pap smear",
+      "tampon | Memakai tampon"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-8",
@@ -2605,17 +4415,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
    "catatanSumber": null,
-   "instruksi": "Lakukan pemeriksaan pap smear pada manekin dan jelaskan setiap langkah.",
-   "pasien": "Ny. Lina, 34 tahun.",
-   "fakta": [
-    "Sudah diedukasi, tidak haid, 2 hari tidak berhubungan"
-   ],
-   "temuan": [
-    "Vulva-perineum tenang",
-    "Porsio licin, sekret sedikit"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-8-c1",
@@ -2746,18 +4545,101 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-8-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      34,
+      34
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan pap smear (manekin) pada {pasien} dan jelaskan setiap langkah.",
+     "fakta": [
+      "persiapan | Tidak haid, 2 hari tidak berhubungan, sudah berkemih"
+     ],
+     "temuan": [
+      "vulva perineum | Vulva dan perineum tenang",
+      "porsio serviks | Porsio licin, sekret sedikit jernih"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-8-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      35,
+      45
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan pap smear (manekin) pada {pasien} dan jelaskan setiap langkah.",
+     "fakta": [
+      "persiapan | Tidak haid, sudah berkemih",
+      "keputihan | Keputihan sedikit"
+     ],
+     "temuan": [
+      "vulva perineum | Tenang",
+      "porsio serviks sekret | Sekret vagina cukup banyak menutupi porsio; setelah dibersihkan hati-hati porsio licin"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-8-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      28,
+      35
+     ],
+     "kerja": null,
+     "karakter": "sangat cemas, takut nyeri",
+     "instruksi": "Lakukan pemeriksaan pap smear (manekin) pada {pasien} dan jelaskan setiap langkah.",
+     "fakta": [
+      "perasaan | Takut sakit, ini pemeriksaan dalam pertama",
+      "persiapan | Tidak haid, sudah berkemih"
+     ],
+     "temuan": [
+      "vulva perineum | Tenang",
+      "porsio serviks | Porsio licin; ektropion ringan"
+     ],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-9",
@@ -2770,18 +4652,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
    "catatanSumber": null,
-   "instruksi": "Sampaikan hasil pemeriksaan kepada pasien dengan teknik breaking bad news.",
-   "pasien": "Ny. Anjar, 45 tahun (Kasus 1 buku panduan).",
-   "fakta": [
-    "Datang ke poli bedah untuk mengetahui hasil biopsi benjolan payudara kiri",
-    "Sebelumnya dokter sudah menjelaskan tumor dicurigai ganas",
-    "Hasil PA: karsinoma mammae sinistra",
-    "Perlu mastektomi kiri dan kemoterapi",
-    "Pasien cemas, datang sendiri; reaksi emosional saat mendengar berita"
-   ],
-   "temuan": [],
-   "kasusSumber": "buku",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-9-c1",
@@ -2891,18 +4761,102 @@
    ],
    "criticalErrors": [
     {
-     "t": "Memberi informasi yang salah atau menyesatkan kepada pasien",
+     "id": "ce-info",
+     "t": "Informasi salah atau menyesatkan",
+     "definisi": "Kandidat menyampaikan informasi yang bertentangan dengan ceklis/materi dan dapat merugikan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tidak memberi kesempatan pasien bertanya",
+     "id": "ce-tanya",
+     "t": "Tidak memberi kesempatan bertanya",
+     "definisi": "Sampai akhir station kandidat tidak pernah menawarkan pasien bertanya.",
      "src": "usulan"
     },
     {
-     "t": "Menyampaikan berita buruk tanpa menanyakan persepsi dan kesiapan pasien",
+     "id": "ce-spikes",
+     "t": "Berita disampaikan tanpa persiapan",
+     "definisi": "Diagnosis langsung disampaikan tanpa menanyakan persepsi dan kesiapan pasien terlebih dahulu.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-9-A",
+     "src": "buku",
+     "jk": "P",
+     "usia": [
+      45,
+      45
+     ],
+     "kerja": null,
+     "karakter": "cemas, datang sendiri",
+     "instruksi": "Sampaikan hasil pemeriksaan kepada {pasien} dengan teknik breaking bad news.",
+     "fakta": [
+      "tujuan datang | Ingin tahu hasil biopsi benjolan payudara kiri",
+      "yang sudah diketahui | Dokter sebelumnya bilang tumornya dicurigai ganas",
+      "hasil | Hasil PA: karsinoma mammae sinistra",
+      "rencana | Perlu operasi pengangkatan payudara kiri (mastektomi) dan kemoterapi",
+      "reaksi | Menangis saat mendengar, bertanya apakah bisa sembuh",
+      "pendamping | Datang sendiri, suami bekerja"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": "Kasus 1 breaking bad news Buku Panduan 3.2; reaksi pasien ditambahkan untuk latihan.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-9-B",
+     "src": "buku",
+     "jk": "L",
+     "usia": [
+      37,
+      37
+     ],
+     "kerja": null,
+     "karakter": "sedih, tulang punggung keluarga",
+     "instruksi": "Sampaikan kepada {pasien} bahwa kaki kanannya harus diamputasi sampai lutut, dengan teknik breaking bad news.",
+     "fakta": [
+      "kondisi | Jaringan kaki kanan sudah mati (nekrotik)",
+      "rencana | Harus diamputasi sampai lutut agar infeksi tidak meluas",
+      "kekhawatiran | Tulang punggung keluarga, takut makin susah dapat kerja",
+      "reaksi | Diam lama, lalu marah dan menolak"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": "Kasus 2 breaking bad news Buku Panduan 3.2; reaksi pasien ditambahkan untuk latihan.",
+     "keluhan": null
+    },
+    {
+     "id": "3.2-9-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      38,
+      48
+     ],
+     "kerja": null,
+     "karakter": "menyangkal",
+     "instruksi": "Sampaikan hasil biopsi serviks kepada {pasien} dengan teknik breaking bad news.",
+     "fakta": [
+      "tujuan datang | Mengambil hasil biopsi setelah IVA positif",
+      "yang sudah diketahui | Hanya tahu ada luka di leher rahim",
+      "hasil | Hasil PA: karsinoma serviks; perlu rujuk ke onkologi untuk penentuan stadium dan terapi",
+      "reaksi | Tidak percaya, merasa sehat",
+      "pendamping | Ingin suami ikut mendengar"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {},
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.2-10",
@@ -2915,17 +4869,6 @@
    "durasi": 10,
    "sumber": "Buku Panduan Mahasiswa Modul 3.2 2026, hlm. 41",
    "catatanSumber": null,
-   "instruksi": "Lakukan pemeriksaan IVA pada manekin dan sampaikan hasilnya.",
-   "pasien": "Ny. Tari, 38 tahun.",
-   "fakta": [
-    "Ingin skrining kanker serviks",
-    "Tidak haid"
-   ],
-   "temuan": [
-    "Setelah asam asetat 1 menit: tidak tampak lesi putih (IVA negatif)"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.2-10-c1",
@@ -3021,18 +4964,128 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak melakukan kebersihan tangan / tidak memakai sarung tangan",
+     "id": "ce-ppi",
+     "t": "Tanpa kebersihan tangan atau sarung tangan",
+     "definisi": "Tindakan invasif atau kontak spesimen dimulai tanpa cuci tangan atau tanpa sarung tangan.",
      "src": "usulan"
     },
     {
-     "t": "Tidak meminta persetujuan sebelum tindakan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Tindakan dimulai tanpa menjelaskan dan meminta persetujuan pasien.",
      "src": "usulan"
     },
     {
-     "t": "Tindakan yang membahayakan pasien atau petugas",
+     "id": "ce-bahaya",
+     "t": "Tindakan membahayakan",
+     "definisi": "Kandidat menyebut tindakan yang jelas membahayakan pasien atau petugas.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.2-10-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      45
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan IVA (manekin) pada {pasien}, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "tujuan | Skrining kanker serviks",
+      "haid | Tidak haid"
+     ],
+     "temuan": [
+      "porsio sebelum asam asetat | Porsio licin, tidak ada lesi",
+      "setelah asam asetat | Setelah 1 menit tidak tampak lesi putih"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "IVA negatif"
+      ],
+      "tatalaksana": [
+       "Edukasi kebersihan, skrining ulang sesuai jadwal"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-10-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      45
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Lakukan pemeriksaan IVA (manekin) pada {pasien}, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "tujuan | Skrining, ada keputihan kadang",
+      "haid | Tidak haid"
+     ],
+     "temuan": [
+      "porsio sebelum asam asetat | Porsio licin",
+      "setelah asam asetat | Setelah 1 menit tampak lesi putih tebal berbatas tegas di zona transformasi arah jam 12"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "IVA positif"
+      ],
+      "tambahan": [
+       "Kolposkopi/biopsi atau tindak lanjut sesuai alur skrining"
+      ],
+      "tatalaksana": [
+       "Minta datang untuk pemeriksaan/tata laksana lanjut sesuai pedoman (mis. krioterapi bila memenuhi syarat)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.2-10-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      45,
+      55
+     ],
+     "kerja": null,
+     "karakter": "mengeluh perdarahan setelah berhubungan",
+     "instruksi": "Lakukan pemeriksaan IVA (manekin) pada {pasien}, interpretasikan, sampaikan hasil.",
+     "fakta": [
+      "keluhan | Perdarahan setelah berhubungan 2 bulan",
+      "keputihan | Keputihan berbau"
+     ],
+     "temuan": [
+      "porsio sebelum asam asetat | Tampak massa seperti kembang kol di porsio, mudah berdarah saat disentuh"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Curiga kanker serviks (bukan sekadar IVA positif)"
+      ],
+      "tambahan": [
+       "Biopsi"
+      ],
+      "tatalaksana": [
+       "Rujuk ke fasilitas lanjutan, jangan lakukan krioterapi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.3-1",
@@ -3045,22 +5098,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 27",
    "catatanSumber": null,
-   "instruksi": "Pasien dibawa keluarga ke poli jiwa. Lakukan anamnesis psikiatri lalu rangkum hasil wawancara.",
-   "pasien": "Tn. Dimas, 23 tahun, diantar ibunya.",
-   "fakta": [
-    "Mendengar bisikan yang mengomentari dirinya sejak 3 bulan",
-    "Yakin tetangga ingin mencelakainya",
-    "Mengurung diri, berhenti kuliah",
-    "Pencetus: gagal skripsi",
-    "Belum pernah berobat",
-    "Tidak ada riwayat penyakit medis",
-    "Merokok, tidak minum alkohol/narkoba",
-    "Paman pernah dirawat di RSJ",
-    "Masa kecil pendiam"
-   ],
-   "temuan": [],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-1-c1",
@@ -3191,14 +5228,187 @@
    ],
    "criticalErrors": [
     {
+     "id": "ce-km",
      "t": "Tidak menanyakan keluhan utama",
+     "definisi": "Tidak ada pertanyaan tentang keluhan utama/alasan datang di seluruh transkrip.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga sikap/etika (menghakimi atau kasar kepada pasien)",
+     "id": "ce-etik",
+     "t": "Sikap tidak etis",
+     "definisi": "Kandidat menghakimi, merendahkan, atau berkata kasar kepada pasien (kutipan harus ada di transkrip).",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.3-1-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      26
+     ],
+     "kerja": [
+      "mahasiswa"
+     ],
+     "karakter": "curiga, kontak mata kurang",
+     "instruksi": "Pasien {pasien} dibawa keluarga ke poli jiwa. Lakukan anamnesis psikiatri, rangkum, isi lembar penalaran.",
+     "fakta": [
+      "keluhan utama, bisikan | Mendengar bisikan yang mengomentari dirinya",
+      "onset | Sejak 3 bulan",
+      "pencetus | Mulai setelah gagal sidang skripsi",
+      "perkembangan perilaku | Makin sering mengurung diri, berhenti kuliah",
+      "keyakinan tetangga | Yakin tetangga ingin mencelakainya",
+      "dampak | Tidak kuliah, jarang mandi",
+      "tidur makan | Tidur sedikit, makan berkurang",
+      "pengobatan | Belum pernah berobat",
+      "riwayat psikiatri | Belum pernah",
+      "penyakit medis | Tidak ada",
+      "zat alkohol narkoba rokok | Merokok, tidak alkohol atau narkoba",
+      "perkembangan masa kecil | Pendiam sejak kecil, sedikit teman",
+      "keluarga | Paman pernah dirawat di RSJ",
+      "kebiasaan buruk | Tidak ada perilaku kekerasan"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Skizofrenia paranoid (F20.0)",
+      "dd": [
+       "Gangguan psikotik akut",
+       "Gangguan waham menetap",
+       "Psikosis akibat zat"
+      ],
+      "alasan": [
+       "halusinasi auditorik komentar",
+       "waham kejar",
+       "durasi ≥1 bulan",
+       "penurunan fungsi"
+      ],
+      "tambahan": [
+       "Pemeriksaan status mental lengkap",
+       "Singkirkan penyebab organik/zat"
+      ],
+      "tatalaksana": [
+       "Antipsikotik sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen.",
+       "Psikoedukasi keluarga"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-1-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      45
+     ],
+     "kerja": [
+      "karyawati",
+      "ibu rumah tangga"
+     ],
+     "karakter": "sedih, menjawab pelan",
+     "instruksi": "Pasien {pasien} datang dengan keluhan murung. Lakukan anamnesis psikiatri, rangkum, isi lembar penalaran.",
+     "fakta": [
+      "keluhan utama | Sedih dan murung terus",
+      "onset | Sejak 6 minggu",
+      "pencetus | Setelah bercerai",
+      "minat | Tidak lagi tertarik pada hal yang dulu disukai",
+      "energi | Mudah lelah, tidak bersemangat",
+      "tidur | Sulit tidur, bangun dini hari",
+      "makan berat badan | Nafsu makan turun, BB turun 3 kg",
+      "pikiran | Merasa tidak berguna dan bersalah",
+      "pikiran mati menyakiti diri | Kadang merasa hidup tidak ada artinya, tetapi tidak ada rencana menyakiti diri",
+      "dampak | Sering izin kerja",
+      "pengobatan | Belum berobat",
+      "riwayat psikiatri | Belum pernah; tidak pernah ada episode sangat gembira berlebihan",
+      "zat | Tidak ada",
+      "keluarga | Ibu pernah depresi"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Episode depresif berat tanpa gejala psikotik",
+      "dd": [
+       "Gangguan penyesuaian",
+       "Gangguan afektif bipolar episode depresi",
+       "Distimia"
+      ],
+      "alasan": [
+       "afek depresif, anhedonia, energi turun",
+       "≥2 minggu",
+       "gejala lain: tidur, makan, rasa bersalah",
+       "penurunan fungsi"
+      ],
+      "tambahan": [
+       "Skrining risiko bunuh diri terstruktur",
+       "Singkirkan penyebab medis (mis. tiroid)"
+      ],
+      "tatalaksana": [
+       "Psikoterapi dan antidepresan sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-1-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": [
+      "karyawan bank",
+      "pengusaha"
+     ],
+     "karakter": "gelisah, bicara cepat",
+     "instruksi": "Pasien {pasien} datang dengan serangan berdebar berulang. Lakukan anamnesis psikiatri, rangkum, isi lembar penalaran.",
+     "fakta": [
+      "keluhan utama | Tiba-tiba berdebar kencang, keringat dingin, sesak, takut mati",
+      "durasi serangan | Serangan memuncak dalam 10 menit, hilang dalam 30 menit",
+      "frekuensi | 4 kali dalam sebulan, datang tiba-tiba",
+      "kecemasan antar serangan | Takut serangan datang lagi, menghindari naik kendaraan umum",
+      "pencetus | Serangan pertama saat macet di jalan tol",
+      "pemeriksaan jantung | Sudah EKG di IGD, hasil normal",
+      "kopi zat | Minum kopi 3 gelas sehari, tidak narkoba",
+      "riwayat psikiatri | Belum pernah",
+      "keluarga | Tidak ada"
+     ],
+     "temuan": [],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Gangguan panik",
+      "dd": [
+       "Gangguan cemas menyeluruh",
+       "Hipertiroid",
+       "Aritmia",
+       "Intoksikasi kafein"
+      ],
+      "alasan": [
+       "serangan cemas akut berulang tak terduga",
+       "kekhawatiran antisipatorik dan penghindaran",
+       "pemeriksaan jantung normal"
+      ],
+      "tambahan": [
+       "Fungsi tiroid",
+       "EKG ulang bila perlu"
+      ],
+      "tatalaksana": [
+       "Psikoedukasi, CBT, farmakoterapi sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.3-2",
@@ -3211,24 +5421,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 35",
    "catatanSumber": null,
-   "instruksi": "Lakukan pemeriksaan status psikiatri pada pasien dan laporkan hasilnya per komponen.",
-   "pasien": "Tn. Dimas, 23 tahun.",
-   "fakta": [
-    "Pasien kooperatif sebagian, kontak mata kurang"
-   ],
-   "temuan": [
-    "Penampilan: laki-laki sesuai usia, kurang rawat diri",
-    "Psikomotor: tenang, sesekali menoleh ke samping",
-    "Mood disforik, afek tumpul, serasi",
-    "Bentuk pikir: non-realistik; arus: sirkumstansial",
-    "Isi pikir: waham kejar",
-    "Persepsi: halusinasi auditorik (komentar)",
-    "Orientasi baik",
-    "Daya ingat baik",
-    "Daya nilai realita terganggu; tilikan derajat 1"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-2-c1",
@@ -3457,12 +5649,161 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-2-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      26
+     ],
+     "kerja": null,
+     "karakter": "kooperatif sebagian, kontak mata kurang",
+     "instruksi": "Lakukan pemeriksaan status psikiatri pada {pasien} lewat wawancara dan observasi (tab Tindakan untuk observasi), laporkan per komponen, isi lembar penalaran.",
+     "fakta": [
+      "bisikan | Mendengar suara yang mengomentari",
+      "tetangga | Yakin tetangga mau mencelakai",
+      "tanggal tempat | Tahu tanggal, tempat dan orang",
+      "ingatan | Ingat sarapan tadi pagi dan nama SD-nya",
+      "sakit | Merasa tidak sakit, dibawa paksa"
+     ],
+     "temuan": [
+      "penampilan | Laki-laki sesuai usia, kurang rawat diri, pakaian kusut",
+      "ekspresi postur sikap | Ekspresi datar; tenang, sesekali menoleh ke samping; sikap curiga",
+      "mood afek | Mood disforik; afek tumpul; serasi",
+      "proses pikir | Produktivitas kurang; arus sirkumstansial",
+      "persepsi | Halusinasi auditorik (komentar); tidak ada ilusi, depersonalisasi, derealisasi",
+      "isi pikir | Waham kejar",
+      "orientasi memori konsentrasi | Orientasi baik; daya ingat baik; konsentrasi menurun",
+      "abstrak intelegensi | Pikiran abstrak cukup; intelegensi sesuai pendidikan",
+      "daya nilai | Daya nilai sosial terganggu; daya nilai realita terganggu",
+      "tilikan | Tilikan derajat 1"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Skizofrenia paranoid",
+      "dd": [
+       "Gangguan waham menetap",
+       "Gangguan psikotik akut"
+      ],
+      "interpretasi": [
+       "RTA terganggu (halusinasi dan waham)",
+       "Afek tumpul",
+       "Tilikan buruk (derajat 1)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-2-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      45
+     ],
+     "kerja": null,
+     "karakter": "lambat, suara pelan",
+     "instruksi": "Lakukan pemeriksaan status psikiatri pada {pasien}, laporkan per komponen, isi lembar penalaran.",
+     "fakta": [
+      "perasaan | Merasa sedih dan kosong",
+      "pikiran | Merasa tidak berguna",
+      "tanggal tempat | Orientasi baik",
+      "sakit | Sadar dirinya sedang sakit dan butuh bantuan"
+     ],
+     "temuan": [
+      "penampilan | Perempuan sesuai usia, kurang terawat",
+      "ekspresi postur sikap | Wajah sedih; psikomotor lambat; kooperatif",
+      "mood afek | Mood depresif; afek menyempit; serasi",
+      "proses pikir | Produktivitas berkurang; arus lambat; tanpa gangguan bahasa",
+      "persepsi | Tidak ada halusinasi/ilusi",
+      "isi pikir | Preokupasi rasa bersalah, tanpa waham",
+      "orientasi memori konsentrasi | Orientasi baik; daya ingat baik; konsentrasi menurun",
+      "daya nilai | Daya nilai realita baik",
+      "tilikan | Tilikan derajat 5–6"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Episode depresif berat tanpa gejala psikotik",
+      "dd": [
+       "Gangguan penyesuaian"
+      ],
+      "interpretasi": [
+       "RTA tidak terganggu",
+       "Mood depresif dengan psikomotor lambat",
+       "Tilikan baik"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-2-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      22,
+      35
+     ],
+     "kerja": null,
+     "karakter": "bicara cepat, mudah tersinggung",
+     "instruksi": "Lakukan pemeriksaan status psikiatri pada {pasien}, laporkan per komponen, isi lembar penalaran.",
+     "fakta": [
+      "perasaan | Merasa sangat hebat dan bahagia",
+      "rencana | Akan jadi presiden dan membeli perusahaan besar",
+      "tidur | Tidak perlu tidur, cuma 2 jam",
+      "sakit | Merasa sehat sekali"
+     ],
+     "temuan": [
+      "penampilan | Laki-laki, pakaian mencolok berlapis-lapis",
+      "ekspresi postur sikap | Ekspresi gembira berlebihan; psikomotor meningkat; sikap mudah tersinggung",
+      "mood afek | Mood eforia/iritabel; afek luas; serasi",
+      "proses pikir | Produktivitas meningkat; flight of ideas; logorea",
+      "persepsi | Tidak ada halusinasi",
+      "isi pikir | Waham kebesaran",
+      "orientasi memori konsentrasi | Orientasi baik; konsentrasi mudah teralih",
+      "daya nilai | Daya nilai realita terganggu",
+      "tilikan | Tilikan derajat 1"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "dx": "Gangguan afektif bipolar, episode kini manik dengan gejala psikotik",
+      "dd": [
+       "Skizoafektif tipe manik",
+       "Intoksikasi stimulan"
+      ],
+      "interpretasi": [
+       "Mood eforia, flight of ideas, waham kebesaran",
+       "Tilikan buruk"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=awEgBvsTy_c",
+     "t": "Cara Cek status Mental (Anamnesis Psikiatri) | PANDUAN OSCE MEDTOOLS.ID",
+     "ch": "MEDTOOLS ID | Prepare a Doctor",
+     "n": "Durasi 6:49. Isi menurut bab video: cara menilai status mental secara sistematis dengan dua jembatan keledai, lalu interpretasi dan simulasi"
     }
    ]
   },
@@ -3477,17 +5818,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 39",
    "catatanSumber": null,
-   "instruksi": "Pasien nyeri pinggul. Lakukan pemeriksaan Patrick dan kontra-Patrick lalu interpretasikan.",
-   "pasien": "Tn. Hasan, 50 tahun.",
-   "fakta": [
-    "Nyeri pinggang-pinggul kanan 1 bulan"
-   ],
-   "temuan": [
-    "Patrick kanan (+) nyeri di sendi panggul kanan; kiri (−)",
-    "Kontra-Patrick kanan (−), kiri (−)"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-3-c1",
@@ -3583,12 +5913,130 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-3-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      45,
+      60
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} mengeluh nyeri pinggul. Lakukan pemeriksaan Patrick dan kontra-Patrick, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "nyeri | Nyeri pangkal paha kanan 1 bulan, memberat saat berjalan"
+     ],
+     "temuan": [
+      "Patrick | Patrick kanan (+), nyeri di sendi panggul/lipat paha kanan; kiri (−)",
+      "kontra Patrick | Kontra-Patrick kanan (−), kiri (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Patrick (+) kanan → curiga kelainan sendi panggul (koksae) kanan"
+      ],
+      "dd": [
+       "Osteoartritis koksae",
+       "Kelainan sakroiliaka"
+      ],
+      "tambahan": [
+       "Foto rontgen pelvis/koksae"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-3-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      30,
+      45
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} mengeluh nyeri pinggang bawah kiri. Lakukan pemeriksaan Patrick dan kontra-Patrick, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "nyeri | Nyeri bokong-pinggang bawah kiri 3 minggu"
+     ],
+     "temuan": [
+      "Patrick | Patrick kanan (−), kiri (−)",
+      "kontra Patrick | Kontra-Patrick kiri (+), nyeri di daerah sakroiliaka kiri; kanan (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Kontra-Patrick (+) kiri → curiga kelainan sendi sakroiliaka kiri"
+      ],
+      "dd": [
+       "Sakroiliitis",
+       "Nyeri punggung bawah mekanik"
+      ],
+      "tambahan": [
+       "Foto rontgen sendi sakroiliaka"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-3-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": [
+      "kuli angkut",
+      "pegawai gudang"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} nyeri pinggang setelah mengangkat beban. Lakukan pemeriksaan Patrick dan kontra-Patrick, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "nyeri | Nyeri pinggang tengah setelah mengangkat karung, tidak menjalar"
+     ],
+     "temuan": [
+      "Patrick | Patrick kanan dan kiri (−)",
+      "kontra Patrick | Kontra-Patrick kanan dan kiri (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Patrick dan kontra-Patrick negatif bilateral → tidak mendukung kelainan koksae maupun sakroiliaka"
+      ],
+      "dd": [
+       "Strain otot lumbal (nyeri punggung bawah mekanik)"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=7EDRQbg24_4",
+     "t": "TRAMED TES PATRICK DAN KONTRA PATRICK Vajra Yeshie Kusala 060601221041 || FKUC",
+     "ch": "Vajra Yeshie",
+     "n": "Durasi 1:34. Peragaan tes Patrick dan kontra Patrick"
     }
    ]
   },
@@ -3603,19 +6051,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 45",
    "catatanSumber": null,
-   "instruksi": "Lakukan pemeriksaan kesadaran kuantitatif (GCS) dan kualitatif pada pasien, lalu laporkan.",
-   "pasien": "Tn. Yusuf, 60 tahun.",
-   "fakta": [
-    "Dibawa keluarga karena tampak bingung sejak pagi"
-   ],
-   "temuan": [
-    "Membuka mata terhadap suara (E3)",
-    "Bicara kacau, disorientasi (V4)",
-    "Melokalisasi nyeri (M5)",
-    "Kualitatif: somnolen/apatis — sesuaikan dengan penjelasan buku"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-4-c1",
@@ -3704,14 +6139,134 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.3-4-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      60,
+      75
+     ],
+     "kerja": null,
+     "karakter": "tampak bingung",
+     "instruksi": "Pasien {pasien} dibawa keluarga karena bingung sejak pagi. Lakukan pemeriksaan kesadaran kuantitatif dan kualitatif, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluarga | Kata keluarga: sejak pagi bicara melantur, kadang tampak lebih jernih",
+      "demam | Demam sejak kemarin, batuk"
+     ],
+     "temuan": [
+      "observasi | Kontak mata kurang, perhatian mudah beralih",
+      "mata E | Membuka mata terhadap suara (E3)",
+      "verbal V | Bicara kacau, disorientasi (V4)",
+      "motorik M | Melokalisasi nyeri (M5)",
+      "sensorium atensi | Sensorium berkabut; atensi menurun",
+      "orientasi | Disorientasi waktu dan tempat",
+      "fluktuasi | Kesadaran berfluktuasi menurut keluarga"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "GCS 12 (E3V4M5)",
+       "Kesadaran berkabut dengan atensi terganggu dan fluktuatif → mengarah delirium",
+       "Kategori kualitatif sesuai tabel buku panduan"
+      ],
+      "dx": "Delirium ec suspek infeksi (pneumonia)",
+      "tambahan": [
+       "Darah lengkap, elektrolit, gula darah",
+       "Foto toraks"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-4-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      35
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Lakukan pemeriksaan kesadaran pada {pasien} yang datang setelah mengalami serangan cemas.",
+     "fakta": [
+      "keluhan | Tadi berdebar dan sesak, sekarang sudah lebih tenang"
+     ],
+     "temuan": [
+      "observasi | Kontak mata baik, respons cepat",
+      "mata E | Membuka mata spontan (E4)",
+      "verbal V | Orientasi baik (V5)",
+      "motorik M | Mengikuti perintah (M6)",
+      "sensorium atensi | Sensorium jernih; atensi baik",
+      "orientasi | Orientasi waktu, tempat, orang baik",
+      "fluktuasi | Tidak ada fluktuasi"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "GCS 15 (E4V5M6)",
+       "Komposmentis, sensorium jernih"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-4-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      50,
+      70
+     ],
+     "kerja": null,
+     "karakter": "mengantuk",
+     "instruksi": "Lakukan pemeriksaan kesadaran pada {pasien} pasca minum obat tidur berlebihan (dibawa keluarga, stabil).",
+     "fakta": [
+      "keluarga | Kata keluarga: minum obat tidur lebih banyak dari biasa semalam (tidak disengaja)"
+     ],
+     "temuan": [
+      "observasi | Tampak mengantuk, mudah tertidur lagi",
+      "mata E | Membuka mata terhadap suara (E3)",
+      "verbal V | Menjawab dengan kata-kata tidak tepat (V3)",
+      "motorik M | Melokalisasi nyeri (M5)",
+      "sensorium atensi | Sensorium berkabut; atensi sangat menurun",
+      "orientasi | Disorientasi waktu",
+      "fluktuasi | Tidak ada fluktuasi bermakna"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "GCS 11 (E3V3M5)",
+       "Penurunan kesadaran; kategori kualitatif sesuai tabel buku panduan"
+      ],
+      "tambahan": [
+       "Pantau jalan napas dan tanda vital",
+       "Gula darah"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   },
   {
    "id": "3.3-5",
@@ -3724,19 +6279,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 53",
    "catatanSumber": null,
-   "instruksi": "Pasien kesemutan pada tungkai. Lakukan pemeriksaan sensorik eksteroseptif dan proprioseptif.",
-   "pasien": "Ny. Sumi, 55 tahun, riwayat DM.",
-   "fakta": [
-    "Kesemutan kedua kaki 6 bulan"
-   ],
-   "temuan": [
-    "Raba halus dan nyeri menurun pada kedua kaki pola stocking",
-    "Suhu menurun distal",
-    "Posisi sendi ibu jari kaki baik",
-    "Getar menurun di maleolus"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-5-c1",
@@ -3846,12 +6388,149 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-5-A",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      50,
+      65
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} (riwayat DM) mengeluh kesemutan kaki. Lakukan pemeriksaan sensorik, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "kesemutan | Kesemutan dan baal kedua kaki 6 bulan, seperti memakai kaus kaki",
+      "DM | Kencing manis 8 tahun, jarang kontrol"
+     ],
+     "temuan": [
+      "raba | Raba halus menurun kedua kaki sampai pergelangan, pola stocking",
+      "nyeri | Nyeri tusuk menurun pola stocking",
+      "suhu | Suhu menurun distal kedua kaki",
+      "gerak posisi | Rasa posisi ibu jari kaki baik",
+      "getar | Getar menurun di maleolus kedua sisi",
+      "tekan dalam nyeri dalam | Normal",
+      "diskriminasi | Diskriminasi dua titik menurun di telapak kaki"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Gangguan sensorik distal simetris pola stocking"
+      ],
+      "dx": "Polineuropati diabetik",
+      "dd": [
+       "Neuropati defisiensi B12",
+       "Neuropati alkoholik"
+      ],
+      "tambahan": [
+       "Monofilamen",
+       "HbA1c"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-5-B",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "kooperatif, bicara pelo",
+     "instruksi": "Pasien {pasien} pasca stroke mengeluh baal sisi kiri. Lakukan pemeriksaan sensorik, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "baal | Baal separuh badan kiri sejak 2 minggu",
+      "stroke | Pernah dirawat stroke 2 minggu lalu"
+     ],
+     "temuan": [
+      "raba | Raba menurun seluruh sisi kiri wajah, lengan dan tungkai",
+      "nyeri | Nyeri menurun sisi kiri",
+      "suhu | Suhu menurun sisi kiri",
+      "gerak posisi | Rasa posisi menurun di jari tangan dan kaki kiri",
+      "getar | Getar menurun sisi kiri",
+      "tekan dalam nyeri dalam | Menurun sisi kiri",
+      "diskriminasi | Diskriminasi menurun tangan kiri"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Hemihipestesi kiri semua modalitas → lesi sentral (hemisfer kanan)"
+      ],
+      "dx": "Hemihipestesi sinistra ec stroke hemisfer kanan",
+      "tambahan": [
+       "CT scan kepala bila belum"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-5-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      30,
+      50
+     ],
+     "kerja": [
+      "kuli bangunan",
+      "sopir truk"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} nyeri pinggang menjalar ke kaki kanan. Lakukan pemeriksaan sensorik, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "nyeri | Nyeri pinggang menjalar ke sisi luar tungkai kanan sampai punggung kaki",
+      "kesemutan | Kesemutan punggung kaki kanan"
+     ],
+     "temuan": [
+      "raba | Raba menurun sisi lateral tungkai bawah dan punggung kaki kanan (dermatom L5)",
+      "nyeri | Nyeri menurun pada dermatom L5 kanan",
+      "suhu | Normal",
+      "gerak posisi | Normal",
+      "getar | Normal",
+      "tekan dalam nyeri dalam | Normal",
+      "diskriminasi | Normal"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Hipestesi dermatom L5 kanan → radikulopati L5"
+      ],
+      "dx": "Radikulopati L5 dekstra (suspek HNP lumbal)",
+      "tambahan": [
+       "Tes Laseque",
+       "MRI lumbal bila ada indikasi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=pBWgx0Y5IEk",
+     "t": "Cara Periksa Sensorik Lengkap (Mapping Dermatom & Teknik Raba Nyeri Suhu) | PANDUAN MEDTOOLS.ID",
+     "ch": "MEDTOOLS ID | Prepare a Doctor",
+     "n": "Durasi 4:20. Mapping dermatom, raba, nyeri, suhu, simulasi dan interpretasi"
     }
    ]
   },
@@ -3866,17 +6545,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 61",
    "catatanSumber": null,
-   "instruksi": "Lakukan pemeriksaan refleks fisiologis superfisial dan dalam, lalu laporkan.",
-   "pasien": "Tn. Rudi, 35 tahun (pemeriksaan rutin).",
-   "fakta": [
-    "Tidak ada keluhan neurologis"
-   ],
-   "temuan": [
-    "Refleks dinding perut (+) normal",
-    "Biseps, triseps, brakioradialis, patela, Achilles: +2 simetris"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-6-c1",
@@ -3986,12 +6654,118 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-6-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan refleks fisiologis pada {pasien} (pemeriksaan rutin), interpretasikan.",
+     "fakta": [
+      "keluhan | Tidak ada keluhan saraf, cek kesehatan kerja"
+     ],
+     "temuan": [
+      "abdomen | Refleks dinding perut (+) normal semua kuadran",
+      "anal kremaster | Diperagakan pada manekin; normal",
+      "biseps triseps brakioradialis | +2 simetris",
+      "patela achilles | +2 simetris"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Refleks fisiologis normal (+2) simetris"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-6-B",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "lemah sisi kiri",
+     "instruksi": "Lakukan pemeriksaan refleks fisiologis pada {pasien} pasca stroke, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Lemah lengan dan tungkai kiri sejak 2 minggu"
+     ],
+     "temuan": [
+      "abdomen | Refleks dinding perut kiri menurun/negatif; kanan (+)",
+      "anal kremaster | Diperagakan pada manekin",
+      "biseps triseps brakioradialis | Kiri +3, kanan +2",
+      "patela achilles | Kiri +3, kanan +2"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Hiperrefleksia sisi kiri dengan refleks superfisial menurun → lesi UMN kanan"
+      ],
+      "dx": "Hemiparesis sinistra tipe UMN ec stroke"
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-6-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      50,
+      65
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan refleks fisiologis pada {pasien} (riwayat DM, kaki baal), interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Kaki baal dan lemah ringan, DM 10 tahun"
+     ],
+     "temuan": [
+      "abdomen | Refleks dinding perut (+)",
+      "anal kremaster | Diperagakan pada manekin",
+      "biseps triseps brakioradialis | +2 simetris",
+      "patela achilles | Patela +1 bilateral; Achilles negatif bilateral"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Hiporefleksia/arefleksia distal simetris → lesi LMN/saraf tepi"
+      ],
+      "dx": "Polineuropati diabetik"
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=XGoIrz1Sj8w",
+     "t": "Pendpro Class: Keterampilan Klinis Pemeriksaan Refleks Fisiologis, Patologis, dan Primitif",
+     "ch": "BEM FK UBAYA",
+     "n": "Refleks biseps, triseps, brachioradialis, patella, achilles"
     }
    ]
   },
@@ -4006,18 +6780,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 67",
    "catatanSumber": null,
-   "instruksi": "Pasien pasca stroke. Lakukan pemeriksaan refleks patologis kelompok 1 sesuai buku dan laporkan.",
-   "pasien": "Tn. Bambang, 62 tahun, kelemahan sisi kiri.",
-   "fakta": [
-    "Lemah tubuh sisi kiri sejak 2 minggu"
-   ],
-   "temuan": [
-    "Babinski kiri (+), kanan (−)",
-    "Chaddock kiri (+), kanan (−)",
-    "Refleks lain sesuai buku: sisi kiri (+) — sesuaikan nama refleks dengan buku"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-7-c1",
@@ -4113,12 +6875,129 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-7-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "lemah sisi kiri",
+     "instruksi": "Pasien {pasien} pasca stroke. Lakukan pemeriksaan refleks patologis kelompok 1 (Hoffmann, Trömner, klonus, Rossolimo, Mendel-Bechterew), interpretasikan.",
+     "fakta": [
+      "keluhan | Lemah sisi kiri sejak 2 minggu"
+     ],
+     "temuan": [
+      "hoffmann tromner | Hoffmann dan Trömner kiri (+); kanan (−)",
+      "klonus patela achilles | Klonus patela dan Achilles kiri (+); kanan (−)",
+      "rossolimo mendel | Rossolimo dan Mendel-Bechterew kiri (+); kanan (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Refleks patologis positif sisi kiri → lesi UMN (traktus piramidalis) kanan"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-7-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan refleks patologis kelompok 1 pada {pasien} yang mengeluh pusing tegang, interpretasikan.",
+     "fakta": [
+      "keluhan | Pusing seperti diikat, tidak ada kelemahan"
+     ],
+     "temuan": [
+      "hoffmann tromner | Negatif bilateral",
+      "klonus patela achilles | Negatif bilateral",
+      "rossolimo mendel | Negatif bilateral"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Tidak ada refleks patologis kelompok 1 → tidak ada tanda lesi UMN"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-7-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      50,
+      65
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} dengan kesemutan kedua tangan dan kaki kaku. Lakukan pemeriksaan refleks patologis kelompok 1, interpretasikan.",
+     "fakta": [
+      "keluhan | Tangan kesemutan, jalan terasa kaku 6 bulan",
+      "leher | Nyeri leher lama"
+     ],
+     "temuan": [
+      "hoffmann tromner | Hoffmann dan Trömner (+) bilateral",
+      "klonus patela achilles | Klonus Achilles (+) bilateral",
+      "rossolimo mendel | Rossolimo (+) bilateral; Mendel-Bechterew (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Refleks patologis bilateral → lesi UMN bilateral (curiga mielopati servikal)"
+      ],
+      "tambahan": [
+       "MRI servikal"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=XGoIrz1Sj8w",
+     "t": "Pendpro Class: Keterampilan Klinis Pemeriksaan Refleks Fisiologis, Patologis, dan Primitif",
+     "ch": "BEM FK UBAYA",
+     "n": "Mencakup Hoffmann-Tromner; Rossolimo dan Mendel-Bechterew tidak disebut di deskripsi"
+    },
+    {
+     "u": "https://www.youtube.com/watch?v=Pbt1b5noY3Y",
+     "t": "TRAKLINDAS 5 - PEMERIKSAAN REFLEK PATOLOGIS",
+     "ch": "Agromedis TV",
+     "n": "Durasi 16:08. Peragaan pemeriksaan refleks patologis"
+    },
+    {
+     "u": "https://www.youtube.com/watch?v=PcMjdzx2TIY",
+     "t": "Pemeriksaan Reflek Patologis bersama DR. dr. Herpan Syafii Harahap, Sp.N., Subsp.NGD(K)., M.Biomed",
+     "ch": "prodi Neurologi FKIK UNRAM",
+     "n": "Durasi 2:29. Peragaan refleks patologis oleh dokter spesialis saraf"
     }
    ]
   },
@@ -4133,17 +7012,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 73",
    "catatanSumber": null,
-   "instruksi": "Lanjutkan pemeriksaan refleks patologis kelompok 2 sesuai buku dan laporkan.",
-   "pasien": "Tn. Bambang, 62 tahun.",
-   "fakta": [
-    "Lemah tubuh sisi kiri"
-   ],
-   "temuan": [
-    "Hoffmann-Trömner kiri (+), kanan (−)",
-    "Refleks lain kelompok 2: sisi kiri (+)"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-8-c1",
@@ -4239,12 +7107,125 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-8-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "lemah sisi kiri",
+     "instruksi": "Pasien {pasien} pasca stroke. Lakukan pemeriksaan refleks patologis kelompok Babinski, interpretasikan.",
+     "fakta": [
+      "keluhan | Lemah sisi kiri sejak 2 minggu"
+     ],
+     "temuan": [
+      "babinski | Babinski kiri (+); kanan (−)",
+      "chaddock oppenheim gordon | Chaddock, Oppenheim, Gordon kiri (+); kanan (−)",
+      "gonda schaeffer | Gonda dan Schaeffer kiri (+); kanan (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Refleks kelompok Babinski positif kiri → lesi UMN kanan"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-8-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan refleks patologis kelompok Babinski pada {pasien} tanpa defisit motorik, interpretasikan.",
+     "fakta": [
+      "keluhan | Nyeri kepala tegang, tidak lemah"
+     ],
+     "temuan": [
+      "babinski | Negatif bilateral (respons plantar fleksi)",
+      "chaddock oppenheim gordon | Negatif bilateral",
+      "gonda schaeffer | Negatif bilateral"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Tidak ada refleks patologis kelompok Babinski"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-8-C",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "bicara pelo",
+     "instruksi": "Pasien {pasien} lemah sisi kanan dan bicara pelo. Lakukan pemeriksaan refleks kelompok Babinski, interpretasikan.",
+     "fakta": [
+      "keluhan | Lemah sisi kanan dan bicara pelo sejak 1 minggu"
+     ],
+     "temuan": [
+      "babinski | Babinski kanan (+); kiri (−)",
+      "chaddock oppenheim gordon | Chaddock dan Gordon kanan (+); Oppenheim kanan ragu-ragu; kiri (−)",
+      "gonda schaeffer | Gonda kanan (+), Schaeffer (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Refleks patologis positif kanan → lesi UMN hemisfer kiri"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=XGoIrz1Sj8w",
+     "t": "Pendpro Class: Keterampilan Klinis Pemeriksaan Refleks Fisiologis, Patologis, dan Primitif",
+     "ch": "BEM FK UBAYA",
+     "n": "Mencakup Babinski, Chaddock, Oppenheim, Gordon, Schaeffer, Gonda"
+    },
+    {
+     "u": "https://www.youtube.com/watch?v=Pbt1b5noY3Y",
+     "t": "TRAKLINDAS 5 - PEMERIKSAAN REFLEK PATOLOGIS",
+     "ch": "Agromedis TV",
+     "n": "Durasi 16:08. Peragaan pemeriksaan refleks patologis"
+    },
+    {
+     "u": "https://www.youtube.com/watch?v=PcMjdzx2TIY",
+     "t": "Pemeriksaan Reflek Patologis bersama DR. dr. Herpan Syafii Harahap, Sp.N., Subsp.NGD(K)., M.Biomed",
+     "ch": "prodi Neurologi FKIK UNRAM",
+     "n": "Durasi 2:29. Peragaan refleks patologis oleh dokter spesialis saraf"
     }
    ]
   },
@@ -4259,19 +7240,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 79",
    "catatanSumber": null,
-   "instruksi": "Pasien demam, nyeri kepala, kaku kuduk. Lakukan pemeriksaan rangsang meningeal.",
-   "pasien": "Tn. Fajar, 19 tahun.",
-   "fakta": [
-    "Demam 3 hari, nyeri kepala hebat, muntah"
-   ],
-   "temuan": [
-    "Kaku kuduk (+)",
-    "Brudzinski I (+)",
-    "Kernig (+) — hambatan <135°",
-    "Tanda lain sesuai buku: (+)"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-9-c1",
@@ -4360,12 +7328,143 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
+    }
+   ],
+   "kasus": [
+    {
+     "id": "3.3-9-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      17,
+      25
+     ],
+     "kerja": null,
+     "karakter": "kesakitan, lemas",
+     "instruksi": "Pasien {pasien} demam, nyeri kepala hebat, muntah. Lakukan pemeriksaan rangsang meningeal, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Demam 3 hari, nyeri kepala hebat, muntah",
+      "leher | Leher terasa kaku"
+     ],
+     "temuan": [
+      "kaku kuduk | Kaku kuduk (+)",
+      "brudzinski | Brudzinski I (+) dan II (+)",
+      "kernig | Kernig (+): ekstensi lutut terbatas <135°",
+      "laseque | Laseque (+) bilateral <70°"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Tanda rangsang meningeal positif"
+      ],
+      "dx": "Suspek meningitis bakterial",
+      "dd": [
+       "Meningitis viral",
+       "Perdarahan subaraknoid",
+       "Meningitis TB"
+      ],
+      "tambahan": [
+       "Pungsi lumbal setelah menyingkirkan kontraindikasi",
+       "Darah lengkap, kultur darah"
+      ],
+      "tatalaksana": [
+       "Rujuk/rawat segera; antibiotik empiris sesuai pedoman — Cocokkan pilihan obat dan dosis dengan materi farmakologi dosen."
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-9-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      25,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} nyeri kepala seperti diikat. Lakukan pemeriksaan rangsang meningeal, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Nyeri kepala seperti diikat 3 hari, tanpa demam",
+      "stres | Banyak pekerjaan"
+     ],
+     "temuan": [
+      "kaku kuduk | Kaku kuduk (−); otot leher tegang tetapi fleksi penuh",
+      "brudzinski | Brudzinski I dan II (−)",
+      "kernig | Kernig (−)",
+      "laseque | Laseque (−) >70°"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Tanda rangsang meningeal negatif"
+      ],
+      "dx": "Nyeri kepala tipe tegang",
+      "dd": [
+       "Migren"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-9-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      30,
+      50
+     ],
+     "kerja": [
+      "kuli angkut",
+      "sopir"
+     ],
+     "karakter": "kooperatif",
+     "instruksi": "Pasien {pasien} nyeri pinggang menjalar ke tungkai kanan. Lakukan pemeriksaan rangsang meningeal (termasuk Laseque), interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Nyeri pinggang menjalar ke tungkai kanan setelah angkat beban",
+      "demam | Tidak demam"
+     ],
+     "temuan": [
+      "kaku kuduk | Kaku kuduk (−)",
+      "brudzinski | Brudzinski I dan II (−)",
+      "kernig | Kernig (−)",
+      "laseque | Laseque kanan (+) pada 40°, kiri (−)"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Laseque positif unilateral dengan tanda meningeal lain negatif → iritasi radiks lumbosakral, bukan meningitis"
+      ],
+      "dx": "Suspek HNP lumbal dengan radikulopati kanan",
+      "tambahan": [
+       "MRI lumbal bila ada indikasi"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": [
+    {
+     "u": "https://www.youtube.com/watch?v=cPV_MAFJAe0",
+     "t": "TRAKLINDAS 5 - PEMERIKSAAN TANDA MENINGEAL",
+     "ch": "Agromedis TV",
+     "n": "Durasi 9:26. Peragaan pemeriksaan tanda meningeal"
     }
    ]
   },
@@ -4380,19 +7479,6 @@
    "durasi": 10,
    "sumber": "Buku panduan keterampilan klinik Modul 3.3, hlm. 83",
    "catatanSumber": null,
-   "instruksi": "Pasien kelemahan anggota gerak. Lakukan pemeriksaan motorik dan laporkan.",
-   "pasien": "Tn. Bambang, 62 tahun.",
-   "fakta": [
-    "Lemah sisi kiri"
-   ],
-   "temuan": [
-    "Trofi eutrofi",
-    "Tonus kiri meningkat",
-    "Kekuatan: lengan kanan 5, kiri 3; tungkai kanan 5, kiri 3",
-    "Gerakan involunter tidak ada"
-   ],
-   "kasusSumber": "latihan",
-   "kasusCatatan": null,
    "checklist": [
     {
      "id": "3.3-10-c1",
@@ -4474,14 +7560,122 @@
    ],
    "criticalErrors": [
     {
-     "t": "Tidak meminta persetujuan sebelum pemeriksaan",
+     "id": "ce-ic",
+     "t": "Tanpa persetujuan",
+     "definisi": "Pemeriksaan fisik dilakukan tanpa menjelaskan tujuan dan meminta persetujuan terlebih dahulu.",
      "src": "usulan"
     },
     {
-     "t": "Tidak menjaga privasi pasien saat pemeriksaan",
+     "id": "ce-priv",
+     "t": "Tidak menjaga privasi",
+     "definisi": "Pada pemeriksaan area sensitif, kandidat tidak menyebut menjaga privasi/menutup tirai/pendamping.",
      "src": "usulan"
     }
-   ]
+   ],
+   "kasus": [
+    {
+     "id": "3.3-10-A",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      55,
+      70
+     ],
+     "kerja": null,
+     "karakter": "lemah sisi kiri",
+     "instruksi": "Lakukan pemeriksaan motorik pada {pasien} pasca stroke, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Lemah sisi kiri 2 minggu"
+     ],
+     "temuan": [
+      "postur habitus | Postur Wernicke-Mann kiri (lengan fleksi, tungkai ekstensi)",
+      "gerak involunter | Tidak ada",
+      "tonus | Tonus kiri meningkat (spastik); kanan normal",
+      "kekuatan | Lengan kanan 5, kiri 3; tungkai kanan 5, kiri 3"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Hemiparesis kiri spastik → lesi UMN kanan"
+      ],
+      "dx": "Hemiparesis sinistra tipe UMN ec stroke"
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-10-B",
+     "src": "latihan",
+     "jk": "P",
+     "usia": [
+      20,
+      40
+     ],
+     "kerja": null,
+     "karakter": "cemas",
+     "instruksi": "Pasien {pasien} lemas kedua tungkai menjalar naik setelah diare 2 minggu lalu. Lakukan pemeriksaan motorik, interpretasikan, isi lembar penalaran.",
+     "fakta": [
+      "keluhan | Kedua kaki lemah sejak 4 hari, makin naik ke paha",
+      "riwayat | Diare 2 minggu lalu",
+      "napas | Belum ada sesak"
+     ],
+     "temuan": [
+      "postur habitus | Tidak dapat berdiri tanpa bantuan",
+      "gerak involunter | Tidak ada",
+      "tonus | Tonus kedua tungkai menurun",
+      "kekuatan | Lengan 5/5 bilateral; tungkai 2/5 bilateral"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Paraparesis flaksid ascending → lesi LMN/saraf tepi"
+      ],
+      "dx": "Suspek sindrom Guillain-Barré",
+      "tambahan": [
+       "Evaluasi fungsi napas",
+       "Pungsi lumbal, ENMG"
+      ],
+      "tatalaksana": [
+       "Rawat/rujuk, pantau ketat fungsi napas"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    },
+    {
+     "id": "3.3-10-C",
+     "src": "latihan",
+     "jk": "L",
+     "usia": [
+      20,
+      40
+     ],
+     "kerja": null,
+     "karakter": "kooperatif",
+     "instruksi": "Lakukan pemeriksaan motorik pada {pasien} (pemeriksaan kesehatan rutin), interpretasikan.",
+     "fakta": [
+      "keluhan | Tidak ada keluhan"
+     ],
+     "temuan": [
+      "postur habitus | Postur dan habitus normal",
+      "gerak involunter | Tidak ada",
+      "tonus | Normal",
+      "kekuatan | 5/5 di keempat ekstremitas"
+     ],
+     "penunjang": [],
+     "kunci": {
+      "interpretasi": [
+       "Fungsi motorik normal"
+      ]
+     },
+     "nama": null,
+     "catatan": null,
+     "keluhan": null
+    }
+   ],
+   "video": []
   }
  ]
 }

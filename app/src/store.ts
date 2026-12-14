@@ -1,19 +1,31 @@
 // Penyimpanan: db artifact per pengguna (data/users/<id>) bila tersedia, cadangan localStorage.
 import base from './data/stations.json'
-import type { Attempt, Modul, Settings, Station, Status } from './types'
+import type { Attempt, Draft, Modul, Settings, Station, Status } from './types'
 import { DEFAULT_SETTINGS } from './types'
 
-export const MODULS: Modul[] = base.modul
-export const BASE: Station[] = base.stations as Station[]
+export const MODULS: Modul[] = [...base.modul, { id: 'materi', nama: 'Dari materi', judul: 'Station hasil impor materi yang sudah diverifikasi' }]
+export const BASE: Station[] = base.stations as unknown as Station[]
 
 const LS = 'osce-sim-v1'
-type Local = { settings: Settings; ov: Record<string, Station>; att: Attempt[]; studied: string[] }
+type Local = { settings: Settings; ov: Record<string, Station>; cs: Record<string, Station>; att: Attempt[]; studied: string[]; drafts: Record<string, Draft> }
+const empty = (): Local => ({ settings: { ...DEFAULT_SETTINGS }, ov: {}, cs: {}, att: [], studied: [], drafts: {} })
+
+/** Normalisasi percobaan versi lama (sebelum engine kasus) agar riwayat tidak hilang. */
+export function normAttempt(a: any): Attempt {
+  return {
+    ...a,
+    kasus: a.kasus || { vid: '?', seed: 0, src: 'latihan', nama: '-', sapaan: '', jk: 'L', usia: 0, kerja: '', karakter: '', label: 'Kasus versi lama', instruksi: '', fakta: [], temuan: [], penunjang: [], kunci: {} },
+    rubrik: a.rubrik || 'lama', actions: a.actions || [], bukti: a.bukti || {}, ceAlasan: a.ceAlasan || {},
+    lembar: a.lembar || {}, rScores: a.rScores || {}, rAlasan: a.rAlasan || {}, rSkor: a.rSkor ?? null, faktaTergali: a.faktaTergali || [],
+    penilai: a.penilai === 'mandiri' ? 'otomatis' : a.penilai || 'otomatis',
+  }
+}
 function loadLocal(): Local {
   try {
     const r = JSON.parse(localStorage.getItem(LS) || 'null')
-    if (r) return { settings: { ...DEFAULT_SETTINGS, ...r.settings }, ov: r.ov || {}, att: r.att || [], studied: r.studied || [] }
+    if (r) return { settings: { ...DEFAULT_SETTINGS, ...r.settings }, ov: r.ov || {}, cs: r.cs || {}, att: (r.att || []).map(normAttempt), studied: r.studied || [], drafts: r.drafts || {} }
   } catch { /* storage tidak tersedia */ }
-  return { settings: { ...DEFAULT_SETTINGS }, ov: {}, att: [], studied: [] }
+  return empty()
 }
 function saveLocal(s: Local) { try { localStorage.setItem(LS, JSON.stringify(s)) } catch { /* abaikan */ } }
 
@@ -35,25 +47,25 @@ class Store {
       if (!db || !user) return
       const uid = await user.id(); if (!uid) return
       const snap = await db.collection('data/users/' + uid).get()
-      if (snap?.metadata?.fromCache) return // jangan menimpa apa pun dari cache
+      if (snap?.metadata?.fromCache) return
       this.db = db; this.uid = uid; this.mode = 'cloud'
-      const remote: Local = { settings: { ...DEFAULT_SETTINGS }, ov: {}, att: [], studied: [] }
-      let any = false
+      const remote = empty(); let any = false
       for (const d of snap.docs) {
         any = true; const v = d.data(); const id: string = d.id
         if (id === 'settings') remote.settings = { ...DEFAULT_SETTINGS, ...v.v }
         else if (id === 'studied') remote.studied = v.v || []
         else if (id.startsWith('ov_')) remote.ov[v.v.id] = v.v
-        else if (id.startsWith('att_')) remote.att.push(v.v)
+        else if (id.startsWith('cs_')) remote.cs[v.v.id] = v.v
+        else if (id.startsWith('dr_')) remote.drafts[v.v.id] = v.v
+        else if (id.startsWith('att_')) remote.att.push(normAttempt(v.v))
       }
       if (!any) {
-        // pertama kali di cloud: pindahkan data lokal milik pengguna ini (bukan data awal)
         await this.w('settings', this.s.settings); await this.w('studied', this.s.studied)
         for (const o of Object.values(this.s.ov)) await this.w('ov_' + o.id, o)
+        for (const o of Object.values(this.s.cs)) await this.w('cs_' + o.id, o)
+        for (const o of Object.values(this.s.drafts)) await this.w('dr_' + o.id, o)
         for (const a of this.s.att) await this.w('att_' + a.id, a)
-      } else {
-        remote.att.sort((a, b) => a.start - b.start); this.s = remote
-      }
+      } else { remote.att.sort((a, b) => a.start - b.start); this.s = remote }
       this.emit()
     } catch { this.mode = 'lokal' }
   }
@@ -69,10 +81,18 @@ class Store {
   get settings() { return this.s.settings }
   setSettings(p: Partial<Settings>) { this.s.settings = { ...this.s.settings, ...p }; this.emit(); this.w('settings', this.s.settings) }
 
-  stations(): Station[] { return BASE.map(b => this.s.ov[b.id] || b) }
-  station(id: string) { return this.s.ov[id] || BASE.find(b => b.id === id) }
-  saveStation(st: Station) { const v = { ...st, diedit: true }; this.s.ov[st.id] = v; this.emit(); this.w('ov_' + st.id, v) }
-  resetStation(id: string) { delete this.s.ov[id]; this.emit(); this.del('ov_' + id) }
+  stations(): Station[] { return [...BASE.map(b => this.s.ov[b.id] || b), ...Object.values(this.s.cs).sort((a, b) => a.no - b.no)] }
+  station(id: string): Station | undefined { return this.s.ov[id] || this.s.cs[id] || BASE.find(b => b.id === id) }
+  saveStation(st: Station) {
+    if (st.custom) { this.s.cs = { ...this.s.cs, [st.id]: st }; this.emit(); this.w('cs_' + st.id, st); return }
+    const v = { ...st, diedit: true }; this.s.ov = { ...this.s.ov, [st.id]: v }; this.emit(); this.w('ov_' + st.id, v)
+  }
+  resetStation(id: string) { const o = { ...this.s.ov }; delete o[id]; this.s.ov = o; this.emit(); this.del('ov_' + id) }
+  deleteCustom(id: string) { const o = { ...this.s.cs }; delete o[id]; this.s.cs = o; this.emit(); this.del('cs_' + id) }
+
+  drafts() { return Object.values(this.s.drafts).sort((a, b) => b.dibuat - a.dibuat) }
+  saveDraft(d: Draft) { this.s.drafts = { ...this.s.drafts, [d.id]: d }; this.emit(); this.w('dr_' + d.id, d) }
+  deleteDraft(id: string) { const o = { ...this.s.drafts }; delete o[id]; this.s.drafts = o; this.emit(); this.del('dr_' + id) }
 
   markStudied(id: string) { if (!this.s.studied.includes(id)) { this.s.studied = [...this.s.studied, id]; this.emit(); this.w('studied', this.s.studied) } }
   attempts(sid?: string) { return sid ? this.s.att.filter(a => a.sid === sid) : this.s.att }
@@ -82,11 +102,12 @@ class Store {
   status(sid: string): Status {
     const at = this.attempts(sid)
     const uj = at.filter(a => a.mode === 'ujian')
-    if (uj.length) { const last = uj[uj.length - 1]; return last.lulus ? 'Sudah dikerjakan' : 'Perlu remedial' }
+    if (uj.length) return uj[uj.length - 1].lulus ? 'Sudah dikerjakan' : 'Perlu remedial'
     if (at.length || this.s.studied.includes(sid)) return 'Sedang dipelajari'
     return 'Belum dikerjakan'
   }
   best(sid: string) { const a = this.attempts(sid); return a.length ? Math.max(...a.map(x => x.skor)) : null }
+  varianTerpakai(sid: string) { return this.attempts(sid).map(a => a.kasus.vid) }
 }
 export const store = new Store()
 

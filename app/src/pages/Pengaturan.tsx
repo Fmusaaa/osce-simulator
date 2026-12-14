@@ -1,12 +1,13 @@
 import { Cloud, Download, HardDrive, Upload } from 'lucide-react'
 import { useRef, useState } from 'react'
+import { normAttempt } from '../store'
 import { PageHead, useAiState, useStore } from '../ui'
 
 export default function Pengaturan() {
   const s = useStore(); const ai = useAiState(); const st = s.settings
   const f = useRef<HTMLInputElement>(null); const [msg, setMsg] = useState('')
   function exportAll() {
-    const blob = new Blob([JSON.stringify({ app: 'osce-sim', v: 1, settings: st, ov: s.s.ov, att: s.s.att, studied: s.s.studied }, null, 1)], { type: 'application/json' })
+    const blob = new Blob([JSON.stringify({ app: 'osce-sim', v: 1, settings: st, ov: s.s.ov, cs: s.s.cs, drafts: s.s.drafts, att: s.s.att, studied: s.s.studied }, null, 1)], { type: 'application/json' })
     const u = URL.createObjectURL(blob); const el = document.createElement('a'); el.href = u; el.download = 'osce-simulator-cadangan.json'; el.click(); URL.revokeObjectURL(u)
   }
   async function importAll(file: File) {
@@ -15,7 +16,9 @@ export default function Pengaturan() {
       if (j.app !== 'osce-sim') throw new Error('bukan file cadangan simulator ini')
       s.setSettings(j.settings || {})
       for (const o of Object.values(j.ov || {}) as any[]) s.saveStation(o)
-      for (const a of j.att || []) s.addAttempt(a)
+      for (const o of Object.values(j.cs || {}) as any[]) s.saveStation({ ...o, custom: true })
+      for (const o of Object.values(j.drafts || {}) as any[]) s.saveDraft(o)
+      for (const a of j.att || []) s.addAttempt(normAttempt(a))
       setMsg(`Dipulihkan: ${(j.att || []).length} percobaan, ${Object.keys(j.ov || {}).length} station yang diedit.`)
     } catch (e: any) { setMsg('Gagal memulihkan: ' + e.message) }
   }
@@ -36,7 +39,7 @@ export default function Pengaturan() {
             <option value="">Ikuti durasi tiap station</option><option value="7">7 menit</option><option value="10">10 menit</option><option value="15">15 menit</option>
           </select>
         </div>
-        <label className="flex items-start gap-3"><input type="checkbox" className="mt-1 accent-teal-600" checked={st.aiPasien} onChange={e => s.setSettings({ aiPasien: e.target.checked })} /><span className="text-sm text-slate-700"><b>Pasien virtual memakai AI</b><br /><span className="text-xs text-slate-500">Matikan untuk mode hemat: pasien menjawab sederhana dari fakta kasus. Status AI sekarang: {ai === 'ada' ? 'tersedia' : ai === 'ditolak' ? 'izin ditolak' : ai === 'cek' ? 'mengecek' : 'tidak tersedia'}.</span></span></label>
+        <label className="flex items-start gap-3"><input type="checkbox" className="mt-1 accent-teal-600" checked={st.aiPasien} onChange={e => s.setSettings({ aiPasien: e.target.checked })} /><span className="text-sm text-slate-700"><b>Pasien virtual memakai AI</b><br /><span className="text-xs text-slate-500">Matikan untuk mode hemat: pasien menjawab sederhana dari fakta kasus. Status AI sekarang: {ai === 'ada' ? 'tersedia' : ai === 'ditolak' ? 'izin ditolak' : ai === 'sibuk' ? 'dibatasi sementara' : ai === 'cek' ? 'mengecek' : 'tidak tersedia'}.</span></span></label>
       </div>
 
       <div className="card mt-4 space-y-3 p-5">

@@ -1,4 +1,4 @@
-import { BookOpen, Database, History, LayoutDashboard, Settings, Stethoscope } from 'lucide-react'
+import { BarChart3, BookOpen, Database, History, LayoutDashboard, Settings, Stethoscope } from 'lucide-react'
 import { useEffect } from 'react'
 import { getSample } from './ai'
 import { store } from './store'
@@ -10,11 +10,13 @@ import Sim from './pages/Sim'
 import Hasil from './pages/Hasil'
 import Riwayat from './pages/Riwayat'
 import Pengaturan from './pages/Pengaturan'
-import { KelolaEdit, KelolaList } from './pages/Kelola'
+import { KelolaEdit, KelolaList, Materi } from './pages/Kelola'
+import Analitik from './pages/Analitik'
 
 const NAV = [
   { p: '/', l: 'Dashboard', i: LayoutDashboard },
   { p: '/modul', l: 'Modul', i: BookOpen },
+  { p: '/analitik', l: 'Analitik', i: BarChart3 },
   { p: '/riwayat', l: 'Riwayat', i: History },
   { p: '/kelola', l: 'Kelola data', i: Database },
   { p: '/pengaturan', l: 'Pengaturan', i: Settings },
@@ -26,10 +28,11 @@ function Page({ r }: { r: string }) {
     case undefined: return <Dashboard />
     case 'modul': return seg[1] ? <SkillList mid={seg[1]} /> : <ModuleList />
     case 'station': return <Briefing sid={seg[1]} />
-    case 'sim': return <Sim key={r} sid={seg[1]} mode={seg[2] === 'ujian' ? 'ujian' : 'latihan'} dur={Number(seg[3]) || 10} />
+    case 'sim': return <Sim key={r} sid={seg[1]} mode={seg[2] === 'ujian' ? 'ujian' : 'latihan'} dur={Number(seg[3]) || 10} vid={decodeURIComponent(seg[4] || '')} seed={Number(seg[5]) || 1} />
     case 'hasil': return <Hasil key={seg[1]} aid={seg[1]} manual={seg[2] === 'nilai'} />
     case 'riwayat': return <Riwayat />
-    case 'kelola': return seg[1] ? <KelolaEdit key={seg[1]} sid={seg[1]} /> : <KelolaList />
+    case 'kelola': return seg[1] === 'materi' ? <Materi /> : seg[1] ? <KelolaEdit key={seg[1]} sid={seg[1]} /> : <KelolaList />
+    case 'analitik': return <Analitik />
     case 'pengaturan': return <Pengaturan />
     default: return <p>Halaman tidak ditemukan.</p>
   }
@@ -53,7 +56,7 @@ export default function App() {
       </header>
       <main className={'mx-auto max-w-6xl px-4 sm:px-6 ' + (inSim ? 'pb-4 pt-0' : 'py-6 pb-24 md:pb-10')}><Page r={r} /></main>
       {!inSim && (
-        <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-slate-200 bg-white md:hidden">
+        <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-6 border-t border-slate-200 bg-white md:hidden">
           {NAV.map(n => <a key={n.p} href={'#' + n.p} className={'flex flex-col items-center gap-0.5 py-2 text-[10px] ' + (active(n.p) ? 'text-teal-700' : 'text-slate-500')}><n.i size={19} />{n.l.split(' ')[0]}</a>)}
         </nav>
       )}

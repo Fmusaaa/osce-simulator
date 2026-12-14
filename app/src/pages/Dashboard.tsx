@@ -11,7 +11,7 @@ export default function Dashboard() {
   const bestAll = att.length ? att.reduce((a, b) => (b.skor > a.skor ? b : a)) : null
   const last = [...att].reverse().slice(0, 6)
   const cards = [
-    { i: ClipboardCheck, l: 'Total station', v: String(st.length), sub: '3 modul × 10 skill lab' },
+    { i: ClipboardCheck, l: 'Total station', v: String(st.length), sub: st.length > 30 ? `30 inti + ${st.length - 30} dari materi` : '3 modul × 10 skill lab' },
     { i: Activity, l: 'Total percobaan', v: String(att.length), sub: att.filter(a => a.mode === 'ujian').length + ' mode ujian' },
     { i: Target, l: 'Rata-rata nilai', v: avg == null ? '—' : avg.toFixed(1), sub: 'Ambang lulus ' + pass },
     { i: Trophy, l: 'Station lulus', v: `${done}/${st.length}`, sub: rem.length + ' perlu remedial' },
@@ -33,15 +33,15 @@ export default function Dashboard() {
         <div className="card p-4 lg:col-span-2">
           <h2 className="mb-3 font-semibold text-navy-900">Progres per modul</h2>
           <div className="space-y-4">
-            {MODULS.map(m => {
+            {MODULS.filter(m => st.some(x => x.modul === m.id)).map(m => {
               const ms = st.filter(x => x.modul === m.id)
               const ok = ms.filter(x => s.status(x.id) === 'Sudah dikerjakan').length
               const touched = ms.filter(x => s.status(x.id) !== 'Belum dikerjakan').length
               return (
                 <a key={m.id} href={'#/modul/' + m.id} className="block rounded-lg p-2 hover:bg-slate-50">
-                  <div className="mb-1 flex justify-between text-sm"><span className="font-medium text-slate-800">{m.nama} <span className="font-normal text-slate-500">· {m.judul}</span></span><span className="tabular-nums text-slate-600">{ok}/10 lulus</span></div>
-                  <Bar v={ok * 10} />
-                  <div className="mt-1 text-xs text-slate-500">{touched}/10 sudah disentuh</div>
+                  <div className="mb-1 flex justify-between text-sm"><span className="font-medium text-slate-800">{m.nama} <span className="font-normal text-slate-500">· {m.judul}</span></span><span className="tabular-nums text-slate-600">{ok}/{ms.length} lulus</span></div>
+                  <Bar v={ok / ms.length * 100} />
+                  <div className="mt-1 text-xs text-slate-500">{touched}/{ms.length} sudah disentuh</div>
                 </a>
               )
             })}
